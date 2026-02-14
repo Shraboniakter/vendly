@@ -31,4 +31,11 @@ class ColorManager {
   // ===== Feedback Colors =====
   static const Color errorColor = Color(0xFFE25839);
 
+
+  //========================== new ==========================
+
+  static const Color white = Color(0xFFE25839);
+
+
+
 }
