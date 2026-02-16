@@ -54,170 +54,174 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                 ),
               ),
             ),
-            Container(
-                height:638.h,
-                width:double.maxFinite,
-                decoration:BoxDecoration(
-                  color:ColorManager.white,
-                  borderRadius:BorderRadius.only(
-                    topLeft:Radius.circular(28.r),
-                    topRight:Radius.circular(28.r)
-                  )
-                ),
-              child:Padding(
-                padding:EdgeInsets.symmetric(horizontal:20,vertical:40),
-                child: Column(
-                  crossAxisAlignment:CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      "Email",
-                      style: getMedium500Style16(
-                        color: ColorManager.b,
-                      ),
-                    ),
-                    SizedBox(height: 8.h),
-                    CustomFromField(
-                      filled:true,
-                      hintText: "Enter your email address..",
-                    ),
-                    SizedBox(height: 16.h),
-                    Text(
-                      "Password",
-                      style: getMedium500Style16(
-                        color: ColorManager.b,
-                      ),
-                    ),
-                    SizedBox(height: 8.h),
-                    CustomFromField(
-                      filled:true,
-                      isSecured: password,
-                      hintText: "Enter your password..",
-                      suffixIcon: IconButton(
-                        onPressed: () {
-                          ref
-                              .read(signInPasswordProvider.notifier)
-                              .state =
-                          !password;
-                        },
-                        icon: Icon(
-                          password
-                              ? Icons.visibility_off_outlined
-                              : Icons.visibility,
-                          size: 20.sp,
-                          color: ColorManager.black300,
-                        ),
-                      ),
-                    ),
-                    Align(
-                      alignment: Alignment.centerRight,
-                      child: TextButton(
-                        onPressed: () {
-                          Navigator.pushNamed(
-                            context,
-                            RouteName.forgotPasswordScreen,
-                          );
-                        },
-                        child: Text(
-                          "Forgot password?",
-                          style: getMedium500Style16(color: ColorManager.red),
-                        ),
-                      ),
-                    ),
-                    CustomButton(
-                      height:56.h,
-                      onTap: () {
-                      //  Navigator.pushNamed(context, RouteName.volunteerBottomNavBar,);
-                      },
-                      text:"Continue with Email",
-                    ),
-                    SizedBox(height:28.h),
-                    Row(
-                      mainAxisAlignment:MainAxisAlignment.center,
-                      crossAxisAlignment:CrossAxisAlignment.center,
-                      children: [
-                        Container(
-                          height:1.h,
-                          width:62.w,
-                          color:ColorManager.black200,
-                        ),
-                        SizedBox(width:12.w),
-                        Text(
-                          "Or continue with",
-                          style: getMedium500Style14(
-                            color: ColorManager.black300,
-                          ),
-                        ),
-                        SizedBox(width:12.w),
-                        Container(
-                          height:1.h,
-                          width:62.w,
-                          color:ColorManager.black200,
-                        ),
-                      ],
-                    ),
-                    SizedBox(height:28.h),
-                    Container(
-                      height:56.h,
-                      width:double.maxFinite,
-                      decoration:BoxDecoration(
-                          borderRadius:BorderRadius.circular(24.r),
-                          border:Border.all(width:1.w,color:ColorManager.black50)
-                      ),
-                      child: Row(
-                        mainAxisAlignment:MainAxisAlignment.center,
-                        children: [
-                          Image(image:AssetImage(ImageManager.google),height:24.h,width:24.w,),
-                          SizedBox(width:12.w,),
-                          Text(
-                            "Continue with Google",
-                            style: getMedium500Style16(color: ColorManager.b),
-                          ),
-                        ],
-                      ),
-                    ),
-                    SizedBox(height:16.h),
-                    Container(
-                      height:56.h,
-                      width:double.maxFinite,
-                      decoration:BoxDecoration(
-                          borderRadius:BorderRadius.circular(24.r),
-                        border:Border.all(width:1.w,color:ColorManager.black50)
-                      ),
-                      child: Row(
-                        mainAxisAlignment:MainAxisAlignment.center,
-                        children: [
-                          Image(image:AssetImage(ImageManager.apple),height:24.h,width:24.w,),
-                          SizedBox(width:12.w,),
-                          Text(
-                            "Continue with Apple",
-                            style: getMedium500Style16(color: ColorManager.b),
-                          ),
-                        ],
-                      ),
-                    ),
-                    SizedBox(height:32.h),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
+            Expanded(
+              child: Container(
+                 // height:638.h,
+                  width:double.maxFinite,
+                  decoration:BoxDecoration(
+                    color:ColorManager.white,
+                    borderRadius:BorderRadius.only(
+                      topLeft:Radius.circular(28.r),
+                      topRight:Radius.circular(28.r)
+                    )
+                  ),
+                child:Padding(
+                  padding:EdgeInsets.symmetric(horizontal:20,vertical:40),
+                  child: SingleChildScrollView(
+                    scrollDirection:Axis.vertical,
+                    child: Column(
+                      crossAxisAlignment:CrossAxisAlignment.start,
                       children: [
                         Text(
-                          "Don’t have an account? ",
-                          style: getRegular400Style16(color: ColorManager.black300),
+                          "Email",
+                          style: getMedium500Style16(
+                            color: ColorManager.b,
+                          ),
                         ),
-                        TextButton(
-                          onPressed: () {
-                            Navigator.pushNamed(context, RouteName.signUpScreen);
+                        SizedBox(height: 8.h),
+                        CustomFromField(
+                          filled:true,
+                          hintText: "Enter your email address..",
+                        ),
+                        SizedBox(height: 16.h),
+                        Text(
+                          "Password",
+                          style: getMedium500Style16(
+                            color: ColorManager.b,
+                          ),
+                        ),
+                        SizedBox(height: 8.h),
+                        CustomFromField(
+                          filled:true,
+                          isSecured: password,
+                          hintText: "Enter your password..",
+                          suffixIcon: IconButton(
+                            onPressed: () {
+                              ref.read(signInPasswordProvider.notifier).state = !password;
+                            },
+                            icon: Icon(
+                              password
+                                  ? Icons.visibility_off_outlined
+                                  : Icons.visibility,
+                              size: 20.sp,
+                              color: ColorManager.black300,
+                            ),
+                          ),
+                        ),
+                        SizedBox(height:5.h),
+                        Align(
+                          alignment: Alignment.centerRight,
+                          child: TextButton(
+                            onPressed: () {
+                              Navigator.pushNamed(
+                                context,
+                                RouteName.forgotPasswordScreen,
+                              );
+                            },
+                            child: Text(
+                              "Forgot password?",
+                              style: getMedium500Style16(color: ColorManager.red),
+                            ),
+                          ),
+                        ),
+                        SizedBox(height:5.h),
+                        CustomButton(
+                          height:56.h,
+                          onTap: () {
+                          //  Navigator.pushNamed(context, RouteName.volunteerBottomNavBar,);
                           },
-                          child: Text(
-                            "Sign Up",
-                            style: getSemiBold600Style16(color: ColorManager.purpleShade),
+                          text:"Continue with Email",
+                        ),
+                        SizedBox(height:28.h),
+                        Row(
+                          mainAxisAlignment:MainAxisAlignment.center,
+                          crossAxisAlignment:CrossAxisAlignment.center,
+                          children: [
+                            Container(
+                              height:1.h,
+                              width:62.w,
+                              color:ColorManager.black200,
+                            ),
+                            SizedBox(width:12.w),
+                            Text(
+                              "Or continue with",
+                              style: getMedium500Style14(
+                                color: ColorManager.black300,
+                              ),
+                            ),
+                            SizedBox(width:12.w),
+                            Container(
+                              height:1.h,
+                              width:62.w,
+                              color:ColorManager.black200,
+                            ),
+                          ],
+                        ),
+                        SizedBox(height:28.h),
+                        Container(
+                          height:56.h,
+                          width:double.maxFinite,
+                          decoration:BoxDecoration(
+                              borderRadius:BorderRadius.circular(24.r),
+                              border:Border.all(width:1.w,color:ColorManager.black50)
                           ),
+                          child: Row(
+                            mainAxisAlignment:MainAxisAlignment.center,
+                            children: [
+                              Image(image:AssetImage(ImageManager.google),height:24.h,width:24.w,),
+                              SizedBox(width:12.w,),
+                              Text(
+                                "Continue with Google",
+                                style: getMedium500Style16(color: ColorManager.b),
+                              ),
+                            ],
+                          ),
+                        ),
+                        SizedBox(height:16.h),
+                        Container(
+                          height:56.h,
+                          width:double.maxFinite,
+                          decoration:BoxDecoration(
+                              borderRadius:BorderRadius.circular(24.r),
+                            border:Border.all(width:1.w,color:ColorManager.black50)
+                          ),
+                          child: Row(
+                            mainAxisAlignment:MainAxisAlignment.center,
+                            children: [
+                              Image(image:AssetImage(ImageManager.apple),height:24.h,width:24.w,),
+                              SizedBox(width:12.w,),
+                              Text(
+                                "Continue with Apple",
+                                style: getMedium500Style16(color: ColorManager.b),
+                              ),
+                            ],
+                          ),
+                        ),
+                        SizedBox(height:32.h),
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Text(
+                              "Don’t have an account? ",
+                              style: getRegular400Style16(color: ColorManager.black300),
+                            ),
+                            TextButton(
+                              onPressed: () {
+                                Navigator.pushNamed(context, RouteName.signUpScreen);
+                              },
+                              child: Text(
+                                "Sign Up",
+                                style: getSemiBold600Style16(color: ColorManager.purpleShade),
+                              ),
+                            ),
+                          ],
                         ),
                       ],
                     ),
-                  ],
+                  ),
                 ),
-              ),
-              ),
+                ),
+            ),
           ],
         ),
       ),

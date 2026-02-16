@@ -106,8 +106,9 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                   padding:EdgeInsets.only(top:134.w),
                   child: CustomButton(
                     onTap:(){
-                      Navigator.pushNamed(context, RouteName.signInScreen);
+                      Navigator.pushNamed(context, RouteName.chooseLocationScreen);
                     },
+                    height:56.h,
                     text:"Continue",),
                 )
               ],

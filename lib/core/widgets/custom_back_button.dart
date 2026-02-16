@@ -5,8 +5,8 @@ Padding CustomBackButton(BuildContext context) {
   return Padding(
     padding: const EdgeInsets.all(8.0),
     child: Container(
-      height: 60.h,
-      width: 60.w,
+      height:48.h,
+      width:48.w,
       decoration: BoxDecoration(
         color: Color(0xFFEEF2F6),
         shape: BoxShape.circle,
@@ -14,9 +14,9 @@ Padding CustomBackButton(BuildContext context) {
 
       child: IconButton(
         icon: const Icon(
-          Icons.arrow_back_ios_new_outlined,
+          Icons.arrow_back,
           color: Colors.black,
-          size: 15,
+          size:16,
         ),
         onPressed: () => Navigator.pop(context),
       ),
