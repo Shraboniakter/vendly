@@ -16,7 +16,6 @@ class OnboardingScreen extends StatefulWidget {
 }
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
-
   //  ============================ controller =================================
   late PageController controller;
   @override
@@ -89,7 +88,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         // ============================= skip Button ==========================
                         TextButton(
                           onPressed: () {
-                            Navigator.pushNamed(context, RouteName.userSelection);
+                            Navigator.pushNamed(
+                              context,
+                              RouteName.userSelection,
+                            );
                           },
                           child: Text(
                             "Skip",
@@ -121,32 +123,35 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       children: [
                         Text(
                           title[index],
-                          textAlign:TextAlign.center,
+                          textAlign: TextAlign.center,
                           style: getSemiBold600Style28(color: ColorManager.b),
                         ),
-                        SizedBox(height: 6.h),
+                        6.verticalSpace,
                         Text(
                           subtitle[index],
-                          textAlign:TextAlign.center,
+                          textAlign: TextAlign.center,
                           style: getBold700Style18(
                             color: ColorManager.black300,
                           ),
                         ),
-                       SizedBox(height:26.h),
-                       // ============================ button ===========================
-                       CustomButton(
-                         onTap: () {
-                           if (index < img.length - 1) {
-                             controller.nextPage(
-                               duration: Duration(milliseconds: 300),
-                               curve: Curves.easeIn,
-                             );
-                           } else {
-                             Navigator.pushNamed(context, RouteName.userSelection);
-                           }
-                         },
-                         text:buttonText[index],
-                       )
+                        26.verticalSpace,
+                        // ============================ button ===========================
+                        CustomButton(
+                          onTap: () {
+                            if (index < img.length - 1) {
+                              controller.nextPage(
+                                duration: Duration(milliseconds: 300),
+                                curve: Curves.easeIn,
+                              );
+                            } else {
+                              Navigator.pushNamed(
+                                context,
+                                RouteName.userSelection,
+                              );
+                            }
+                          },
+                          text: buttonText[index],
+                        ),
                       ],
                     ),
                   ),
