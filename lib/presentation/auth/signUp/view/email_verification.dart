@@ -5,7 +5,6 @@ import 'package:pinput/pinput.dart';
 
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
-import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
 
 class EmailVerification extends StatefulWidget {

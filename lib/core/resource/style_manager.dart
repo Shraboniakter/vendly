@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 import 'font_manager.dart';
 
@@ -8,7 +9,11 @@ TextStyle _getTextStyle(
   FontWeight fontWeight,
   Color color,
 ) {
-  return TextStyle(fontSize: fontSize, fontFamily: fontFamily, color: color);
+  return GoogleFonts.plusJakartaSans(
+    fontSize: fontSize,
+    fontWeight: fontWeight,
+    color: color,
+  );
 }
 
 //light text style
@@ -28,6 +33,7 @@ TextStyle getRegular400Style12({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getRegular400Style14({
   double fontSize = FontSize.s14,
   FontWeight fontWeight = FontWeightManager.regular400,
@@ -35,6 +41,7 @@ TextStyle getRegular400Style14({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getRegular400Style16({
   double fontSize = FontSize.s16,
   FontWeight fontWeight = FontWeightManager.regular400,
@@ -51,6 +58,7 @@ TextStyle getMedium500Style12({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getMedium500Style14({
   double fontSize = FontSize.s14,
   FontWeight fontWeight = FontWeightManager.medium500,
@@ -58,6 +66,7 @@ TextStyle getMedium500Style14({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getMedium500Style16({
   double fontSize = FontSize.s16,
   FontWeight fontWeight = FontWeightManager.medium500,
@@ -65,6 +74,7 @@ TextStyle getMedium500Style16({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getMedium500Style18({
   double fontSize = FontSize.s18,
   FontWeight fontWeight = FontWeightManager.medium500,
@@ -81,6 +91,7 @@ TextStyle getSemiBold600Style12({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getSemiBold600Style16({
   double fontSize = FontSize.s16,
   FontWeight fontWeight = FontWeightManager.semiBold600,
@@ -88,6 +99,7 @@ TextStyle getSemiBold600Style16({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getSemiBold600Style18({
   double fontSize = FontSize.s18,
   FontWeight fontWeight = FontWeightManager.semiBold600,
@@ -95,6 +107,7 @@ TextStyle getSemiBold600Style18({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getSemiBold600Style20({
   double fontSize = FontSize.s20,
   FontWeight fontWeight = FontWeightManager.semiBold600,
@@ -102,6 +115,7 @@ TextStyle getSemiBold600Style20({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getSemiBold600Style24({
   double fontSize = FontSize.s24,
   FontWeight fontWeight = FontWeightManager.semiBold600,
@@ -109,6 +123,7 @@ TextStyle getSemiBold600Style24({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+
 TextStyle getSemiBold600Style28({
   double fontSize = FontSize.s28,
   FontWeight fontWeight = FontWeightManager.semiBold600,
@@ -120,7 +135,7 @@ TextStyle getSemiBold600Style28({
 //bold text style
 TextStyle getBold700Style18({
   double fontSize = FontSize.s18,
-  FontWeight fontWeight = FontWeightManager.bold700,
+  FontWeight fontWeight = FontWeightManager.bold,
   required Color color,
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);

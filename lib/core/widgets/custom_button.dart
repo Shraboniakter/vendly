@@ -30,13 +30,18 @@ class CustomButton extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        alignment: alignment??Alignment.center,
-        height: height??46.h,
+        alignment: alignment ?? Alignment.center,
+        height: height ?? 46.h,
         width: width ?? double.maxFinite,
-        decoration: decoration??BoxDecoration(
-          borderRadius:BorderRadius.circular(24.r),
-        image:DecorationImage(image:AssetImage(ImageManager.splash),fit:BoxFit.fill)
-        ),
+        decoration:
+            decoration ??
+            BoxDecoration(
+              borderRadius: BorderRadius.circular(24.r),
+              image: DecorationImage(
+                image: AssetImage(ImageManager.splash),
+                fit: BoxFit.fill,
+              ),
+            ),
         child: Text(
           text ?? "",
           style: getMedium500Style16(color: ColorManager.white),
