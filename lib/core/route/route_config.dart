@@ -5,12 +5,28 @@ class AppRouter {
     switch (routeSettings.name) {
       case RouteName.splashRoute:
         return MaterialPageRoute(builder: (_) => const SplashScreen());
-
+      case RouteName.onboardingScreen:
+        return MaterialPageRoute(builder: (_) => const OnboardingScreen());
+      case RouteName.userSelection:
+        return MaterialPageRoute(builder: (_) => const UserSelection());
+      case RouteName.signInScreen:
+        return MaterialPageRoute(builder: (_) => const SignInScreen());
+      case RouteName.signUpScreen:
+        return MaterialPageRoute(builder: (_) => const SignUpScreen());
+      case RouteName.emailVerification:
+        return MaterialPageRoute(builder: (_) => const EmailVerification());
+      case RouteName.forgotPasswordScreen:
+        return MaterialPageRoute(builder: (_) => const ForgotPasswordScreen());
+      case RouteName.forgotPasswordOtpScreen:
+        return MaterialPageRoute(
+          builder: (_) => const ForgotPasswordOtpScreen(),
+        );
 
       default:
         return unDefineRoute();
     }
   }
+
   static Route<dynamic> unDefineRoute() {
     return MaterialPageRoute(
       builder: (_) => Scaffold(

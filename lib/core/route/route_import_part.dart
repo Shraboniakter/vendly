@@ -1,4 +1,11 @@
 import 'package:flutter/material.dart';
+import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.dart';
+import '../../presentation/auth/forgot_password/view/forgot_password_screen.dart';
+import '../../presentation/auth/signIn/view/sign_in_screen.dart';
+import '../../presentation/auth/signUp/view/email_verification.dart';
+import '../../presentation/auth/signUp/view/sign_up_screen.dart';
+import '../../presentation/auth/userSelection/view/user_selection.dart';
+import '../../presentation/onboarding/view/onboarding_screen.dart';
 import '../../presentation/splash/view/splash_screen.dart';
 import 'route_name.dart';
 part 'route_config.dart';
