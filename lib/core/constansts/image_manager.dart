@@ -10,5 +10,9 @@ class ImageManager {
   static const String checkbox1 = '$baseUrl/Language Checkbox (1).png';
   static const String google = '$baseUrl/google-symbol 1 (1).png';
   static const String apple = '$baseUrl/Icon - Apple (2).png';
+  static const String success = '$baseUrl/Frame (47).png';
+  static const String search = '$baseUrl/search-01-solid-standard 1.png';
+  static const String location = '$baseUrl/location-10 (2).png';
+  static const String map = '$baseUrl/Map.png';
 
 }

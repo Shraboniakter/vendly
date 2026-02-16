@@ -7,5 +7,9 @@ class RouteName {
   static const String emailVerification = "/EmailVerification";
   static const String forgotPasswordScreen = "/ForgotPasswordScreen";
   static const String forgotPasswordOtpScreen = "/ForgotPasswordOtpScreen";
+  static const String setNewPasswordScreen = "/SetNewPasswordScreen";
+  static const String resetSuccessScreen = "/ResetSuccessScreen";
+  static const String newPasswordScreen = "/NewPasswordScreen";
+  static const String chooseLocationScreen = "/ChooseLocationScreen";
 
 }

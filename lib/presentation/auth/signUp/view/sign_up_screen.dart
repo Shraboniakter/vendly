@@ -22,6 +22,8 @@ class _SignUpScreenState extends State<SignUpScreen> {
       backgroundColor:ColorManager.white,
       appBar:AppBar(
         backgroundColor:ColorManager.white,
+        surfaceTintColor: Colors.transparent,
+        elevation: 0,
         centerTitle:true,
         leading: SizedBox(
           height: 54.h,
@@ -117,7 +119,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
               CustomButton(
                 height:56.h,
                 onTap: () {
-                    Navigator.pushNamed(context, RouteName.emailVerification,);
+                    Navigator.pushNamed(context, RouteName.newPasswordScreen,);
                 },
                 text:"Create New Account",
               ),

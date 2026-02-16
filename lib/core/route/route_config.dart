@@ -18,9 +18,15 @@ class AppRouter {
       case RouteName.forgotPasswordScreen:
         return MaterialPageRoute(builder: (_) => const ForgotPasswordScreen());
       case RouteName.forgotPasswordOtpScreen:
-        return MaterialPageRoute(
-          builder: (_) => const ForgotPasswordOtpScreen(),
-        );
+        return MaterialPageRoute(builder: (_) => const ForgotPasswordOtpScreen(),);
+      case RouteName.setNewPasswordScreen:
+        return MaterialPageRoute(builder: (_) => const SetNewPasswordScreen(),);
+      case RouteName.resetSuccessScreen:
+        return MaterialPageRoute(builder: (_) => const ResetSuccessScreen(),);
+      case RouteName.newPasswordScreen:
+        return MaterialPageRoute(builder: (_) => const NewPasswordScreen(),);
+      case RouteName.chooseLocationScreen:
+        return MaterialPageRoute(builder: (_) => const ChooseLocationScreen(),);
 
       default:
         return unDefineRoute();
