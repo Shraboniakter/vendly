@@ -1,0 +1,120 @@
+import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
+import 'package:david_nlm_orderid/core/widgets/custom_button.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+import '../../../../core/constansts/color_manger.dart';
+import '../../../../core/resource/style_manager.dart';
+import '../../../../core/route/route_name.dart';
+import '../viewmodel/user_selection_viewmodel.dart';
+
+class UserSelection extends ConsumerStatefulWidget {
+  const UserSelection({super.key});
+
+  @override
+  ConsumerState<UserSelection> createState() => _UserSelectionState();
+}
+
+class _UserSelectionState extends ConsumerState<UserSelection> {
+  List<String> selectionName = ["Customer", "Vendor", "Event Planner"];
+  @override
+  Widget build(BuildContext context) {
+    final selectedIndex = ref.watch(userSelection);
+
+    return Scaffold(
+      body: SingleChildScrollView(
+        scrollDirection:Axis.vertical,
+        child: SafeArea(
+          child: Padding(
+            padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 28.w),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  "To Get Started, Please Select Your Role",
+                  textAlign: TextAlign.center,
+                  style: getSemiBold600Style28(color: ColorManager.b),
+                ),
+                SizedBox(height: 28.h),
+                Text(
+                  "I am a",
+                  style: getMedium500Style16(color: ColorManager.b),
+                ),
+                SizedBox(height:6.h,),
+                ListView.builder(
+                  padding:EdgeInsets.zero,
+                  shrinkWrap:true,
+                  physics:NeverScrollableScrollPhysics(),
+                  itemCount: selectionName.length,
+                  itemBuilder: (context, index) {
+                    final selection = selectedIndex == index;
+                    return GestureDetector(
+                      onTap: () {
+                        ref.read(userSelection.notifier).state = index;
+
+                      },
+                      child: Padding(
+                        padding:EdgeInsets.symmetric(vertical:6.w),
+                        child: Container(
+                          height: 46.h,
+                          width: double.maxFinite,
+                          decoration: BoxDecoration(
+                            color: ColorManager.normal25,
+                            borderRadius: BorderRadius.circular(24.r),
+                            border: Border.all(
+                              color: selection
+                                  ? ColorManager.purpleShade
+                                  : Colors.transparent,
+                              width: 1.w,
+                            ),
+                          ),
+                          child: Padding(
+                            padding: EdgeInsets.symmetric(
+                              horizontal: 16.w,
+                              vertical: 10.w,
+                            ),
+                            child: Row(
+                              children: [
+                                Image(
+                                  image: AssetImage(
+                                    selection
+                                        ? ImageManager.checkbox
+                                        : ImageManager.checkbox1,
+                                  ),
+                                  height: 24.h,
+                                  width: 24.w,
+                                ),
+                                SizedBox(width: 10.w),
+                                Text(
+                                  selectionName[index],
+                                  style: getMedium500Style16(
+                                    color: selection
+                                        ? ColorManager.b
+                                        : ColorManager.black300,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                    );
+                  },
+                ),
+                Padding(
+                  padding:EdgeInsets.only(top:134.w),
+                  child: CustomButton(
+                    onTap:(){
+                      Navigator.pushNamed(context, RouteName.signInScreen);
+                    },
+                    text:"Continue",),
+                )
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

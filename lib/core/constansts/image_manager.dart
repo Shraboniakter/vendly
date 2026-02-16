@@ -8,5 +8,7 @@ class ImageManager {
   static const String onboarding3 = '$baseUrl/Rectangle 34624793 (3).png';
   static const String checkbox = '$baseUrl/Language Checkbox.png';
   static const String checkbox1 = '$baseUrl/Language Checkbox (1).png';
+  static const String google = '$baseUrl/google-symbol 1 (1).png';
+  static const String apple = '$baseUrl/Icon - Apple (2).png';
 
 }

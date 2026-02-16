@@ -34,7 +34,14 @@ class ColorManager {
 
   //========================== new ==========================
 
-  static const Color white = Color(0xFFE25839);
+  static const Color white = Color(0xFFFFFFFF);
+  static const Color purpleShade = Color(0xff795FF4);
+  static const Color b = Color(0xff070707);
+  static const Color black300 = Color(0xff777980);
+  static const Color normal25 = Color(0xffF6F8FA);
+  static const Color black200 = Color(0xffA5A5AB);
+  static const Color red = Color(0xffEB3D4D);
+  static const Color black50 = Color(0xffE9E9EA);
 
 
 
