@@ -52,7 +52,7 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                         ),
                         Text(
                           "Choose Location",
-                          style: getSemiBold600Style18(color: ColorManager.b),
+                          style: getSemiBold600Style18(color: ColorManager.black700),
                         ),
                         GestureDetector(
                           onTap: () {},
@@ -109,7 +109,7 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                               Container(
                                 height:18.h,
                                 width:1.w,
-                                color:ColorManager.b,
+                                color:ColorManager.black700,
                               ),
                               SizedBox(width:8.w),
                              Image(image:AssetImage(ImageManager.filterImage),height:18.h,width:18.w,)
@@ -119,7 +119,7 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                       SizedBox(height:24.h),
                       Text(
                         "Popular Location",
-                        style: getSemiBold600Style18(color: ColorManager.b),
+                        style: getSemiBold600Style18(color: ColorManager.black700),
                       ),
                       ListView.separated(
                         itemCount:3,
@@ -145,7 +145,7 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                                     children: [
                                       Text(
                                         "Los Angeles",
-                                        style: getMedium500Style14(color: ColorManager.b),
+                                        style: getMedium500Style14(color: ColorManager.black700),
                                       ),
                                       Text(
                                         "Popular Location",
@@ -157,7 +157,7 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                               ),
                               Text(
                                 "3.21 KM",
-                                style: getMedium500Style12(color: ColorManager.b),
+                                style: getMedium500Style12(color: ColorManager.black700),
                               ),
                             ],
                           );

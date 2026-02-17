@@ -34,7 +34,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   title:Text(
                     "Hello Nazanin!",
                     style: getSemiBold600Style20(
-                      color: ColorManager.b,
+                      color: ColorManager.black700,
                     ),
                   ),
                   subtitle:Row(

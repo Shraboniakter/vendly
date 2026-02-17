@@ -33,7 +33,7 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
           width: 54.w,
           child: CustomBackButton(context),
         ),
-        title:Text("Sign Up", style: getSemiBold600Style18(color: ColorManager.b),),
+        title:Text("Sign Up", style: getSemiBold600Style18(color: ColorManager.black700),),
       ),
       body:SingleChildScrollView(
         scrollDirection:Axis.vertical,
@@ -51,7 +51,7 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                       Text(
                         "New Password",
                         style: getSemiBold600Style24(
-                          color: ColorManager.b,
+                          color: ColorManager.black700,
                         ),
                       ),
                       SizedBox(height:8.h),
@@ -69,7 +69,7 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                 Text(
                   "New Password",
                   style: getMedium500Style16(
-                    color: ColorManager.b,
+                    color: ColorManager.black700,
                   ),
                 ),
                 SizedBox(height: 8.h),
@@ -94,7 +94,7 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                 Text(
                   "Confirm Password",
                   style: getMedium500Style16(
-                    color: ColorManager.b,
+                    color: ColorManager.black700,
                   ),
                 ),
                 SizedBox(height: 8.h),

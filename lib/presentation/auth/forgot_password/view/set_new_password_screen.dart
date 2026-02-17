@@ -45,7 +45,7 @@ class _SetNewPasswordScreenState extends ConsumerState<SetNewPasswordScreen> {
                       Text(
                         "Reset Password",
                         style: getSemiBold600Style24(
-                          color: ColorManager.b,
+                          color: ColorManager.black700,
                         ),
                       ),
                       SizedBox(height:8.h),
@@ -62,7 +62,7 @@ class _SetNewPasswordScreenState extends ConsumerState<SetNewPasswordScreen> {
                 Text(
                   "New Password",
                   style: getMedium500Style16(
-                    color: ColorManager.b,
+                    color: ColorManager.black700,
                   ),
                 ),
                 SizedBox(height: 8.h),
@@ -87,7 +87,7 @@ class _SetNewPasswordScreenState extends ConsumerState<SetNewPasswordScreen> {
                 Text(
                   "Confirm Password",
                   style: getMedium500Style16(
-                    color: ColorManager.b,
+                    color: ColorManager.black700,
                   ),
                 ),
                 SizedBox(height: 8.h),
