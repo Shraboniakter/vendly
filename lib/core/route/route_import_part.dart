@@ -3,6 +3,7 @@ import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.
 import '../../presentation/auth/forgot_password/view/forgot_password_screen.dart';
 import '../../presentation/auth/forgot_password/view/reset_success_screen.dart';
 import '../../presentation/auth/forgot_password/view/set_new_password_screen.dart';
+import '../../presentation/auth/location/view/choose_location_map_screen.dart';
 import '../../presentation/auth/location/view/choose_location_screen.dart';
 import '../../presentation/auth/signIn/view/sign_in_screen.dart';
 import '../../presentation/auth/signUp/view/email_verification.dart';

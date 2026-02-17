@@ -30,19 +30,31 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body:Container(
-        height:double.maxFinite,
-        width:double.maxFinite,
-        decoration:BoxDecoration(
-          image:DecorationImage(image:AssetImage(ImageManager.splash),fit:BoxFit.fill),
+      body: Container(
+        height: double.maxFinite,
+        width: double.maxFinite,
+        decoration: BoxDecoration(
+          image: DecorationImage(
+            image: AssetImage(ImageManager.splash),
+            fit: BoxFit.fill,
+          ),
         ),
-        child:Padding(
-          padding:EdgeInsets.symmetric(horizontal:117.w,vertical:318.w),
+        child: Padding(
+          padding: EdgeInsets.symmetric(horizontal: 117.w, vertical: 318.w),
           child: Column(
             children: [
-              Image(image:AssetImage(ImageManager.splashLogo),height:141.h,width:141.w,),
-              SizedBox(height:12.h),
-              Text("VENDLY",style:getBold700Style18(color:ColorManager.white),)
+              Expanded(
+                child: Image(
+                  image: AssetImage(ImageManager.splashLogo),
+                  height: 141.h,
+                  width: 141.w,
+                ),
+              ),
+              SizedBox(height: 12.h),
+              Text(
+                "VENDLY",
+                style: getBold700Style18(color: ColorManager.white),
+              ),
             ],
           ),
         ),

@@ -14,5 +14,8 @@ class ImageManager {
   static const String search = '$baseUrl/search-01-solid-standard 1.png';
   static const String location = '$baseUrl/location-10 (2).png';
   static const String map = '$baseUrl/Map.png';
+  static const String manu = '$baseUrl/bx-dots-vertical-rounded 1.png';
+  static const String currentLocation = '$baseUrl/Current Location Button.png';
+  static const String filterImage = '$baseUrl/Filter.png';
 
 }

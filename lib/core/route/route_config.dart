@@ -27,6 +27,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const NewPasswordScreen(),);
       case RouteName.chooseLocationScreen:
         return MaterialPageRoute(builder: (_) => const ChooseLocationScreen(),);
+        case RouteName.chooseLocationMapScreen:
+        return MaterialPageRoute(builder: (_) => const ChooseLocationMapScreen(),);
 
       default:
         return unDefineRoute();

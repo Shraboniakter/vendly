@@ -11,5 +11,6 @@ class RouteName {
   static const String resetSuccessScreen = "/ResetSuccessScreen";
   static const String newPasswordScreen = "/NewPasswordScreen";
   static const String chooseLocationScreen = "/ChooseLocationScreen";
+  static const String chooseLocationMapScreen = "/ChooseLocationMapScreen";
 
 }

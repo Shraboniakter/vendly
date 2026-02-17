@@ -64,10 +64,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                 CustomFromField(
                   filled:true,
                   hintText:"Search location..",
-                  prefixIcon:SizedBox(
-                      height:10.h,
-                      width:10.w,
-                      child: Image(image:AssetImage(ImageManager.search), fit: BoxFit.contain,)),
+                  prefixIcon:Icon(Icons.search,size:24.sp,color:ColorManager.black300)
                 ),
                 SizedBox(height:16.h),
                 Container(
@@ -78,7 +75,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                     border:Border.all(width:1.w,color:ColorManager.b)
                   ),
                   child:Padding(
-                    padding:EdgeInsetsGeometry.symmetric(horizontal:72.w,vertical:15.w),
+                    padding:EdgeInsetsGeometry.symmetric(vertical:15.w),
                     child: Row(
                       mainAxisAlignment:MainAxisAlignment.center,
                       children: [
@@ -103,12 +100,17 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                   ),
                 ),
                 SizedBox(height:9.h),
-                Container(
-                  height:164.h,
-                  width:double.maxFinite,
-                  decoration:BoxDecoration(
-                    borderRadius:BorderRadius.circular(10.r),
-                    image:DecorationImage(image:AssetImage(ImageManager.map),fit:BoxFit.fill)
+                GestureDetector(
+                  onTap:(){
+                    Navigator.pushNamed(context, RouteName.chooseLocationMapScreen);
+                  },
+                  child: Container(
+                    height:164.h,
+                    width:double.maxFinite,
+                    decoration:BoxDecoration(
+                      borderRadius:BorderRadius.circular(10.r),
+                      image:DecorationImage(image:AssetImage(ImageManager.map),fit:BoxFit.fill)
+                    ),
                   ),
                 ),
                SizedBox(height:75.h),
