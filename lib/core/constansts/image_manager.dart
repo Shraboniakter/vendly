@@ -1,7 +1,8 @@
 class ImageManager {
   static const String baseUrl = 'assets/images';
   static const String splash = '$baseUrl/Splash Screen (4).png';
-  static const String splashLogo = '$baseUrl/7E9389DD-410B-4D6E-8AE5-E79441A8A03F 2.png';
+  static const String splashLogo =
+      '$baseUrl/7E9389DD-410B-4D6E-8AE5-E79441A8A03F 2.png';
   static const String onboarding = '$baseUrl/Rectangle 34624793.png';
   static const String onboarding1 = '$baseUrl/Rectangle 34624793 (1).png';
   static const String onboarding2 = '$baseUrl/Rectangle 34624793 (2).png';
@@ -11,4 +12,8 @@ class ImageManager {
   static const String google = '$baseUrl/google-symbol 1 (1).png';
   static const String apple = '$baseUrl/Icon - Apple (2).png';
 
+  static const String onBoarding1 = '$baseUrl/wedding.jpg';
+  static const String onBoarding2 = '$baseUrl/romantic.jpg';
+  static const String onBoarding3 = '$baseUrl/flowers.jpg';
+  static const String onBoarding4 = '$baseUrl/couple.jpg';
 }

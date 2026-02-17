@@ -10,17 +10,18 @@ class ForgotPasswordOtpScreen extends StatefulWidget {
   const ForgotPasswordOtpScreen({super.key});
 
   @override
-  State<ForgotPasswordOtpScreen> createState() => _ForgotPasswordOtpScreenState();
+  State<ForgotPasswordOtpScreen> createState() =>
+      _ForgotPasswordOtpScreenState();
 }
 
 class _ForgotPasswordOtpScreenState extends State<ForgotPasswordOtpScreen> {
   final defaultpinTheme = PinTheme(
-    height:50.h,
-    width:50.w,
+    height: 50.h,
+    width: 50.w,
     textStyle: TextStyle(
-      fontSize:24.sp,
+      fontSize: 24.sp,
       fontWeight: FontWeight.w500,
-      color: ColorManager.b,
+      color: ColorManager.black700,
     ),
     decoration: BoxDecoration(
       color: ColorManager.normal25,
@@ -31,39 +32,35 @@ class _ForgotPasswordOtpScreenState extends State<ForgotPasswordOtpScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor:ColorManager.white,
-      body:SafeArea(
+      backgroundColor: ColorManager.white,
+      body: SafeArea(
         child: Padding(
-          padding:EdgeInsets.all(20.w),
+          padding: EdgeInsets.all(20.w),
           child: Column(
-            crossAxisAlignment:CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               SizedBox(
                 height: 54.h,
                 width: 54.w,
                 child: CustomBackButton(context),
               ),
-              SizedBox(height:28.h),
+              SizedBox(height: 28.h),
               Column(
-                crossAxisAlignment:CrossAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   Text(
                     "Verify your email account",
-                    style: getSemiBold600Style24(
-                      color: ColorManager.b,
-                    ),
+                    style: getSemiBold600Style24(color: ColorManager.black700),
                   ),
-                  SizedBox(height:8.h),
+                  SizedBox(height: 8.h),
                   Text(
-                    textAlign:TextAlign.center,
+                    textAlign: TextAlign.center,
                     "We sent a OTP to abc...@gmail.com enter 6 digit code that mentioned in the email",
-                    style: getMedium500Style14(
-                      color: ColorManager.black300,
-                    ),
+                    style: getMedium500Style14(color: ColorManager.black300),
                   ),
-                  SizedBox(height:28.h),
+                  SizedBox(height: 28.h),
                   Pinput(
-                    length:6,
+                    length: 6,
                     submittedPinTheme: defaultpinTheme,
                     defaultPinTheme: defaultpinTheme,
                     disabledPinTheme: defaultpinTheme,
@@ -77,18 +74,22 @@ class _ForgotPasswordOtpScreenState extends State<ForgotPasswordOtpScreen> {
                     focusedPinTheme: defaultpinTheme,
                     onCompleted: (v) {},
                   ),
-                  SizedBox(height:40.h),
+                  SizedBox(height: 40.h),
                   CustomButton(
-                      onTap:(){
-                        // Navigator.pushNamed(context, RouteName.signInScreen);
-                      },text:"Verify"),
-                  SizedBox(height:24.h),
+                    onTap: () {
+                      // Navigator.pushNamed(context, RouteName.signInScreen);
+                    },
+                    text: "Verify",
+                  ),
+                  SizedBox(height: 24.h),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Text(
                         "Didn’t receive code?",
-                        style: getRegular400Style16(color: ColorManager.black300),
+                        style: getRegular400Style16(
+                          color: ColorManager.black300,
+                        ),
                       ),
                       TextButton(
                         onPressed: () {
@@ -96,14 +97,15 @@ class _ForgotPasswordOtpScreenState extends State<ForgotPasswordOtpScreen> {
                         },
                         child: Text(
                           "Resend Code",
-                          style: getSemiBold600Style16(color: ColorManager.purpleShade),
+                          style: getSemiBold600Style16(
+                            color: ColorManager.purpleShade,
+                          ),
                         ),
                       ),
                     ],
                   ),
-
                 ],
-              )
+              ),
             ],
           ),
         ),

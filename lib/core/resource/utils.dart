@@ -92,7 +92,7 @@ class Utils {
   }
 
   // isTablet
-  bool isTablet(BuildContext context) {
+  static bool isTablet(BuildContext context) {
     if (MediaQuery.of(context).size.width > 600) {
       return true;
     } else {

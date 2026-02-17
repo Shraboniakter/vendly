@@ -47,29 +47,29 @@ class CustomFromField extends StatelessWidget {
       obscureText: isSecured,
       validator: validator,
       onChanged: onChanged,
-      style: style ??  getRegular400Style16(color:ColorManager.b),
+      style: style ?? getRegular400Style16(color: ColorManager.black700),
       decoration: InputDecoration(
-        contentPadding: contentPadding ??
-            EdgeInsets.symmetric(horizontal:16.w, vertical:15.w),
+        contentPadding:
+            contentPadding ??
+            EdgeInsets.symmetric(horizontal: 16.w, vertical: 15.w),
         filled: filled ?? false,
         fillColor: fillColor ?? ColorManager.normal25,
         hintText: hintText,
         labelText: labelText,
-        hintStyle: getRegular400Style16(color:ColorManager.black200),
+        hintStyle: getRegular400Style16(color: ColorManager.black200),
         prefixIcon: prefixIcon,
         suffixIcon: suffixIcon,
-        enabledBorder: enabledBorder ??
+        enabledBorder:
+            enabledBorder ??
             OutlineInputBorder(
               borderRadius: BorderRadius.circular(24.r),
               borderSide: BorderSide(color: ColorManager.normal25),
             ),
-        focusedBorder: focusedBorder ??
+        focusedBorder:
+            focusedBorder ??
             OutlineInputBorder(
               borderRadius: BorderRadius.circular(24.r),
-              borderSide: BorderSide(
-                color: ColorManager.normal25,
-                width: 1.5,
-              ),
+              borderSide: BorderSide(color: ColorManager.normal25, width: 1.5),
             ),
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(24.r),
