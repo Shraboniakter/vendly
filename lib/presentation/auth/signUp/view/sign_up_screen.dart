@@ -7,6 +7,7 @@ import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
 import '../../../../core/widgets/custom_button.dart';
 import '../../../../core/widgets/custom_text_field.dart';
+import '../../../../core/widgets/primary_button.dart';
 
 class SignUpScreen extends StatefulWidget {
   const SignUpScreen({super.key});
@@ -19,7 +20,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
       backgroundColor: ColorManager.white,
       appBar: AppBar(
         backgroundColor: ColorManager.white,
@@ -109,14 +109,11 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 hintText: "Enter your Date of Birth..",
               ),
               SizedBox(height: 28.h),
-              CustomButton(
-                height: 56.h,
+              PrimaryButton(
                 onTap: () {
-
-                    Navigator.pushNamed(context, RouteName.newPasswordScreen,);
-
+                  Navigator.pushNamed(context, RouteName.newPasswordScreen);
                 },
-                text: "Create New Account",
+                title: "Create New Account",
               ),
               SizedBox(height: 24.h),
               Row(

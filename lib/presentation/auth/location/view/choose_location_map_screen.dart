@@ -19,11 +19,11 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SingleChildScrollView(
-        scrollDirection:Axis.vertical,
+        scrollDirection: Axis.vertical,
         child: Column(
           children: [
             Container(
-              height:382.h,
+              height: 382.h,
               width: double.maxFinite,
               decoration: BoxDecoration(
                 image: DecorationImage(
@@ -52,7 +52,9 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                         ),
                         Text(
                           "Choose Location",
-                          style: getSemiBold600Style18(color: ColorManager.black700),
+                          style: getSemiBold600Style18(
+                            color: ColorManager.black700,
+                          ),
                         ),
                         GestureDetector(
                           onTap: () {},
@@ -83,9 +85,9 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
               ),
             ),
             Transform.translate(
-              offset:Offset(0,-10),
+              offset: Offset(0, -10),
               child: Container(
-                height:450.h,
+                height: 450.h,
                 width: double.maxFinite,
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.only(
@@ -94,35 +96,48 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                   ),
                   color: Colors.white,
                 ),
-                child:Padding(
-                  padding:EdgeInsets.symmetric(vertical:47.w,horizontal:20.w),
+                child: Padding(
+                  padding: EdgeInsets.symmetric(
+                    vertical: 47.w,
+                    horizontal: 20.w,
+                  ),
                   child: Column(
-                    crossAxisAlignment:CrossAxisAlignment.start,
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       CustomFromField(
-                          filled:true,
-                          hintText:"Search location..",
-                          prefixIcon:Icon(Icons.search,size:24.sp,color:ColorManager.black300),
-                          suffixIcon:Row(
-                            mainAxisSize:MainAxisSize.min,
-                            children: [
-                              Container(
-                                height:18.h,
-                                width:1.w,
-                                color:ColorManager.black700,
-                              ),
-                              SizedBox(width:8.w),
-                             Image(image:AssetImage(ImageManager.filterImage),height:18.h,width:18.w,)
-                            ],
-                          ),
+                        filled: true,
+                        hintText: "Search location..",
+                        prefixIcon: Icon(
+                          Icons.search,
+                          size: 24.sp,
+                          color: ColorManager.black300,
+                        ),
+                        suffixIcon: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Container(
+                              height: 18.h,
+                              width: 1.w,
+                              color: ColorManager.black700,
+                            ),
+                            SizedBox(width: 8.w),
+                            Image(
+                              image: AssetImage(ImageManager.filterImage),
+                              height: 18.h,
+                              width: 18.w,
+                            ),
+                          ],
+                        ),
                       ),
-                      SizedBox(height:24.h),
+                      SizedBox(height: 24.h),
                       Text(
                         "Popular Location",
-                        style: getSemiBold600Style18(color: ColorManager.black700),
+                        style: getSemiBold600Style18(
+                          color: ColorManager.black700,
+                        ),
                       ),
                       ListView.separated(
-                        itemCount:3,
+                        itemCount: 3,
                         shrinkWrap: true,
                         physics: NeverScrollableScrollPhysics(),
                         separatorBuilder: (context, index) => Padding(
@@ -134,22 +149,31 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                         ),
                         itemBuilder: (context, index) {
                           return Row(
-                            mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
                               Row(
                                 children: [
-                                  Image(image:AssetImage(ImageManager.location),height:24.h,width:24.w,),
-                                  SizedBox(width:14.w),
+                                  Image(
+                                    image: AssetImage(ImageManager.location),
+                                    height: 24.h,
+                                    width: 24.w,
+                                  ),
+                                  SizedBox(width: 14.w),
                                   Column(
-                                    crossAxisAlignment:CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     children: [
                                       Text(
                                         "Los Angeles",
-                                        style: getMedium500Style14(color: ColorManager.black700),
+                                        style: getMedium500Style14(
+                                          color: ColorManager.black700,
+                                        ),
                                       ),
                                       Text(
                                         "Popular Location",
-                                        style: getRegular400Style12(color: ColorManager.black300),
+                                        style: getRegular400Style12(
+                                          color: ColorManager.black300,
+                                        ),
                                       ),
                                     ],
                                   ),
@@ -157,12 +181,15 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                               ),
                               Text(
                                 "3.21 KM",
-                                style: getMedium500Style12(color: ColorManager.black700),
+                                style: getMedium500Style12(
+                                  color: ColorManager.black700,
+                                ),
                               ),
                             ],
                           );
                         },
-                      )                  ],
+                      ),
+                    ],
                   ),
                 ),
               ),

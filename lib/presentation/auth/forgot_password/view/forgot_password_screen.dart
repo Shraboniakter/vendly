@@ -4,8 +4,8 @@ import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
-import '../../../../core/widgets/custom_button.dart';
 import '../../../../core/widgets/custom_text_field.dart';
+import '../../../../core/widgets/primary_button.dart';
 
 class ForgotPasswordScreen extends StatefulWidget {
   const ForgotPasswordScreen({super.key});
@@ -68,12 +68,11 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                   hintText: "Enter your email ..",
                 ),
                 SizedBox(height:28.h),
-                CustomButton(
+                PrimaryButton(
                     onTap:(){
                        Navigator.pushNamed(context, RouteName.forgotPasswordOtpScreen);
                     },
-                    height:56.h,
-                    text:"Send OTP"),
+                    title:"Send OTP"),
               ],
             ),
 

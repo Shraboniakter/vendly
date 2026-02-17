@@ -41,7 +41,7 @@ class _CustomerBottomNavScreenState
     return Scaffold(
       body: _pageList[currentIndex],
       bottomNavigationBar: Container(
-         height:100.h,
+        // height:100.h,
         decoration: BoxDecoration(
           color: Colors.white,
           boxShadow: [
@@ -53,7 +53,7 @@ class _CustomerBottomNavScreenState
           ],
         ),
         child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 16.w),
+          padding: EdgeInsets.symmetric(horizontal:20.w,vertical:12.w),//=======================================
           child: SafeArea(
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,

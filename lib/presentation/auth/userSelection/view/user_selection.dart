@@ -7,6 +7,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
+import '../../../../core/widgets/primary_button.dart';
 import '../viewmodel/user_selection_viewmodel.dart';
 
 class UserSelection extends ConsumerStatefulWidget {
@@ -23,7 +24,7 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
     final selectedIndex = ref.watch(userSelection);
 
     return Scaffold(
-      backgroundColor:ColorManager.white,
+      backgroundColor: ColorManager.white,
       body: SingleChildScrollView(
         scrollDirection: Axis.vertical,
         child: SafeArea(
@@ -104,22 +105,16 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                 ),
                 Padding(
                   padding: EdgeInsets.only(top: 134.w),
-                  child: CustomButton(
-// <<<<<<< HEAD
-//                     onTap:(){
-//                       Navigator.pushNamed(context, RouteName.chooseLocationScreen);
-//                     },
-//                     height:56.h,
-//                     text:"Continue",),
-//                 )
-// =======
+                  child: PrimaryButton(
                     onTap: () {
-                      Navigator.pushNamed(context, RouteName.signInScreen);
+                      Navigator.pushNamed(
+                        context,
+                        RouteName.chooseLocationScreen,
+                      );
                     },
-                    text: "Continue",
+                    title: "Continue",
                   ),
                 ),
-
               ],
             ),
           ),

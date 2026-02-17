@@ -5,48 +5,50 @@ import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
-import '../../../../core/widgets/custom_button.dart';
 import '../../../../core/widgets/custom_text_field.dart';
+import '../../../../core/widgets/primary_button.dart';
 import '../viewmodel/sign_up_viewmodel.dart';
 
-class NewPasswordScreen extends  ConsumerStatefulWidget {
+class NewPasswordScreen extends ConsumerStatefulWidget {
   const NewPasswordScreen({super.key});
 
   @override
   ConsumerState<NewPasswordScreen> createState() => _NewPasswordScreenState();
 }
 
-class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
+class _NewPasswordScreenState extends ConsumerState<NewPasswordScreen> {
   @override
   Widget build(BuildContext context) {
     final password = ref.watch(newPasswordProvider);
-
     return Scaffold(
-      backgroundColor:ColorManager.white,
-      appBar:AppBar(
-        backgroundColor:ColorManager.white,
+      backgroundColor: ColorManager.white,
+      appBar: AppBar(
+        backgroundColor: ColorManager.white,
         surfaceTintColor: Colors.transparent,
         elevation: 0,
-        centerTitle:true,
+        centerTitle: true,
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
           child: CustomBackButton(context),
         ),
-        title:Text("Sign Up", style: getSemiBold600Style18(color: ColorManager.black700),),
+        title: Text(
+          "Sign Up",
+          style: getSemiBold600Style18(color: ColorManager.black700),
+        ),
       ),
-      body:SingleChildScrollView(
-        scrollDirection:Axis.vertical,
+      body: SingleChildScrollView(
+        scrollDirection: Axis.vertical,
         child: SafeArea(
           child: Padding(
-            padding:EdgeInsets.symmetric(horizontal:20.w,vertical:28.w),
+            padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 28.w),
             child: Column(
-              crossAxisAlignment:CrossAxisAlignment.start,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Container(
-                  alignment:Alignment.center,
+                  alignment: Alignment.center,
                   child: Column(
-                    crossAxisAlignment:CrossAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
                       Text(
                         "New Password",
@@ -54,9 +56,9 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                           color: ColorManager.black700,
                         ),
                       ),
-                      SizedBox(height:8.h),
+                      SizedBox(height: 8.h),
                       Text(
-                        textAlign:TextAlign.center,
+                        textAlign: TextAlign.center,
                         "Your new password must be different from previously used passwords.",
                         style: getRegular400Style16(
                           color: ColorManager.black300,
@@ -65,17 +67,15 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                     ],
                   ),
                 ),
-                SizedBox(height:28.h),
+                SizedBox(height: 28.h),
                 Text(
                   "New Password",
-                  style: getMedium500Style16(
-                    color: ColorManager.black700,
-                  ),
+                  style: getMedium500Style16(color: ColorManager.black700),
                 ),
                 SizedBox(height: 8.h),
                 CustomFromField(
-                  isSecured:password,
-                  filled:true,
+                  isSecured: password,
+                  filled: true,
                   hintText: "Enter new password..",
                   suffixIcon: IconButton(
                     onPressed: () {
@@ -90,17 +90,15 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                     ),
                   ),
                 ),
-                SizedBox(height:16.h),
+                SizedBox(height: 16.h),
                 Text(
                   "Confirm Password",
-                  style: getMedium500Style16(
-                    color: ColorManager.black700,
-                  ),
+                  style: getMedium500Style16(color: ColorManager.black700),
                 ),
                 SizedBox(height: 8.h),
                 CustomFromField(
-                  isSecured:password,
-                  filled:true,
+                  isSecured: password,
+                  filled: true,
                   hintText: "Confirm your password..",
                   suffixIcon: IconButton(
                     onPressed: () {
@@ -115,14 +113,14 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                     ),
                   ),
                 ),
-                SizedBox(height:28.h),
-                CustomButton(
-                    onTap:(){
-                      Navigator.pushNamed(context, RouteName.emailVerification);
-                    },
-                    height:56.h,
-                    text:"Create New Password"),
-                SizedBox(height:24.h),
+                SizedBox(height: 28.h),
+                PrimaryButton(
+                  onTap: () {
+                    Navigator.pushNamed(context, RouteName.emailVerification);
+                  },
+                  title: "Create New Password",
+                ),
+                SizedBox(height: 24.h),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -136,12 +134,13 @@ class _NewPasswordScreenState extends  ConsumerState<NewPasswordScreen> {
                       },
                       child: Text(
                         "Sign In",
-                        style: getSemiBold600Style16(color: ColorManager.purpleShade),
+                        style: getSemiBold600Style16(
+                          color: ColorManager.purpleShade,
+                        ),
                       ),
                     ),
                   ],
                 ),
-
               ],
             ),
           ),
