@@ -58,6 +58,13 @@ TextStyle getMedium500Style12({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+TextStyle getMedium500Style10({
+  double fontSize = FontSize.s10,
+  FontWeight fontWeight = FontWeightManager.medium500,
+  required Color color,
+}) {
+  return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
+}
 
 TextStyle getMedium500Style14({
   double fontSize = FontSize.s14,
@@ -99,6 +106,13 @@ TextStyle getSemiBold600Style16({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+TextStyle getSemiBold600Style14({
+  double fontSize = FontSize.s14,
+  FontWeight fontWeight = FontWeightManager.semiBold600,
+  required Color color,
+}) {
+  return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
+}
 
 TextStyle getSemiBold600Style18({
   double fontSize = FontSize.s18,
@@ -135,6 +149,13 @@ TextStyle getSemiBold600Style28({
 //bold text style
 TextStyle getBold700Style18({
   double fontSize = FontSize.s18,
+  FontWeight fontWeight = FontWeightManager.bold,
+  required Color color,
+}) {
+  return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
+}
+TextStyle getBold700Style24({
+  double fontSize = FontSize.s24,
   FontWeight fontWeight = FontWeightManager.bold,
   required Color color,
 }) {

@@ -53,7 +53,7 @@ class _CustomerBottomNavScreenState
           ],
         ),
         child: Padding(
-          padding: EdgeInsets.symmetric(horizontal:20.w,vertical:12.w),//=======================================
+          padding: EdgeInsets.symmetric(horizontal:20.w,vertical:12.w),
           child: SafeArea(
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
