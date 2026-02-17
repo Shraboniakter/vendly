@@ -23,6 +23,7 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
     final selectedIndex = ref.watch(userSelection);
 
     return Scaffold(
+      backgroundColor:ColorManager.white,
       body: SingleChildScrollView(
         scrollDirection:Axis.vertical,
         child: SafeArea(

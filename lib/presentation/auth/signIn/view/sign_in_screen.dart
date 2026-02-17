@@ -128,7 +128,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                         CustomButton(
                           height:56.h,
                           onTap: () {
-                          //  Navigator.pushNamed(context, RouteName.volunteerBottomNavBar,);
+                           Navigator.pushNamed(context, RouteName.customerBottomNavScreen,);
                           },
                           text:"Continue with Email",
                         ),

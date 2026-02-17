@@ -45,7 +45,7 @@ class _ResetSuccessScreenState extends State<ResetSuccessScreen> {
                   Navigator.pushNamed(context, RouteName.signInScreen);
                 },
                 height:56.h,
-                text:"Back to Home",)
+                text:"Back to SignIn",)
              ],
            ),
          ),

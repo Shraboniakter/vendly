@@ -29,6 +29,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const ChooseLocationScreen(),);
         case RouteName.chooseLocationMapScreen:
         return MaterialPageRoute(builder: (_) => const ChooseLocationMapScreen(),);
+      case RouteName.customerBottomNavScreen:
+        return MaterialPageRoute(builder: (_) => const CustomerBottomNavScreen(),);
 
       default:
         return unDefineRoute();

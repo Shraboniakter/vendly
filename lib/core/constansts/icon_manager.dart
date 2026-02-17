@@ -1,5 +1,7 @@
 class IconManager {
   static String baseUrl = 'assets/icons';
-  static String notificationSvg = '$baseUrl/notification_icon.svg';
-
+  static String home = '$baseUrl/Component_2.svg';
+  static String message = '$baseUrl/message-02.svg';
+  static String booking = '$baseUrl/Component_4.svg';
+  static String more = '$baseUrl/more-vertical.svg';
 }

@@ -17,5 +17,13 @@ class ImageManager {
   static const String manu = '$baseUrl/bx-dots-vertical-rounded 1.png';
   static const String currentLocation = '$baseUrl/Current Location Button.png';
   static const String filterImage = '$baseUrl/Filter.png';
+  static const String home = '$baseUrl/Vector (5).png';
+  static const String message = '$baseUrl/message-02.png';
+  static const String booking = '$baseUrl/Component 4.png';
+  static const String more = '$baseUrl/more-vertical.png';
+  static const String img = '$baseUrl/Rectangle 34624799 (1).png';
+  static const String notification = '$baseUrl/Frame 2147227191.png';
+  static const String preference = '$baseUrl/preference-horizontal.png';
+  static const String album = '$baseUrl/album-01.png';
 
 }
