@@ -6,6 +6,7 @@ import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
+import '../../../../core/widgets/primary_button.dart';
 
 class EmailVerification extends StatefulWidget {
   const EmailVerification({super.key});
@@ -83,12 +84,11 @@ class _EmailVerificationState extends State<EmailVerification> {
                      onCompleted: (v) {},
                    ),
                    SizedBox(height:40.h),
-                   CustomButton(
+                   PrimaryButton(
                      onTap:(){
                        Navigator.pushNamed(context, RouteName.signInScreen);
                        },
-                       height:56.h,
-                       text:"Verify"),
+                       title:"Verify"),
                    SizedBox(height:24.h),
                    Row(
                      mainAxisAlignment: MainAxisAlignment.center,

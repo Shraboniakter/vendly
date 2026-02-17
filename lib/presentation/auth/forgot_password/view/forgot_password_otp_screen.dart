@@ -6,6 +6,7 @@ import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
 import '../../../../core/widgets/custom_button.dart';
+import '../../../../core/widgets/primary_button.dart';
 
 class ForgotPasswordOtpScreen extends StatefulWidget {
   const ForgotPasswordOtpScreen({super.key});
@@ -80,16 +81,14 @@ class _ForgotPasswordOtpScreenState extends State<ForgotPasswordOtpScreen> {
                       onCompleted: (v) {},
                     ),
                     SizedBox(height: 40.h),
-                    CustomButton(
+                    PrimaryButton(
                       onTap: () {
                         Navigator.pushNamed(
                           context,
                           RouteName.setNewPasswordScreen,
                         );
                       },
-
-                      height: 56.h,
-                      text: "Verify",
+                      title: "Verify",
                     ),
                     SizedBox(height: 24.h),
                     Row(

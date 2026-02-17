@@ -7,6 +7,7 @@ import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
 import '../../../../core/widgets/custom_button.dart';
 import '../../../../core/widgets/custom_text_field.dart';
+import '../../../../core/widgets/primary_button.dart';
 import '../view_model/forgot_password_view_model.dart';
 
 class SetNewPasswordScreen extends ConsumerStatefulWidget {
@@ -109,12 +110,11 @@ class _SetNewPasswordScreenState extends ConsumerState<SetNewPasswordScreen> {
                   ),
                 ),
                 SizedBox(height:28.h),
-                CustomButton(
+                PrimaryButton(
                     onTap:(){
                       Navigator.pushNamed(context, RouteName.resetSuccessScreen);
                     },
-                    height:56.h,
-                    text:"Reset Password"),
+                    title:"Reset Password"),
               ],
             ),
           ),
