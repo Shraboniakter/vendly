@@ -25,7 +25,7 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
     return Scaffold(
       backgroundColor:ColorManager.white,
       body: SingleChildScrollView(
-        scrollDirection:Axis.vertical,
+        scrollDirection: Axis.vertical,
         child: SafeArea(
           child: Padding(
             padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 28.w),
@@ -35,28 +35,27 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                 Text(
                   "To Get Started, Please Select Your Role",
                   textAlign: TextAlign.center,
-                  style: getSemiBold600Style28(color: ColorManager.b),
+                  style: getSemiBold600Style28(color: ColorManager.black700),
                 ),
                 SizedBox(height: 28.h),
                 Text(
                   "I am a",
-                  style: getMedium500Style16(color: ColorManager.b),
+                  style: getMedium500Style16(color: ColorManager.black700),
                 ),
-                SizedBox(height:6.h,),
+                SizedBox(height: 6.h),
                 ListView.builder(
-                  padding:EdgeInsets.zero,
-                  shrinkWrap:true,
-                  physics:NeverScrollableScrollPhysics(),
+                  padding: EdgeInsets.zero,
+                  shrinkWrap: true,
+                  physics: NeverScrollableScrollPhysics(),
                   itemCount: selectionName.length,
                   itemBuilder: (context, index) {
                     final selection = selectedIndex == index;
                     return GestureDetector(
                       onTap: () {
                         ref.read(userSelection.notifier).state = index;
-
                       },
                       child: Padding(
-                        padding:EdgeInsets.symmetric(vertical:6.w),
+                        padding: EdgeInsets.symmetric(vertical: 6.w),
                         child: Container(
                           height: 46.h,
                           width: double.maxFinite,
@@ -91,7 +90,7 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                                   selectionName[index],
                                   style: getMedium500Style16(
                                     color: selection
-                                        ? ColorManager.b
+                                        ? ColorManager.black700
                                         : ColorManager.black300,
                                   ),
                                 ),
@@ -104,14 +103,23 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                   },
                 ),
                 Padding(
-                  padding:EdgeInsets.only(top:134.w),
+                  padding: EdgeInsets.only(top: 134.w),
                   child: CustomButton(
-                    onTap:(){
-                      Navigator.pushNamed(context, RouteName.chooseLocationScreen);
+// <<<<<<< HEAD
+//                     onTap:(){
+//                       Navigator.pushNamed(context, RouteName.chooseLocationScreen);
+//                     },
+//                     height:56.h,
+//                     text:"Continue",),
+//                 )
+// =======
+                    onTap: () {
+                      Navigator.pushNamed(context, RouteName.signInScreen);
                     },
-                    height:56.h,
-                    text:"Continue",),
-                )
+                    text: "Continue",
+                  ),
+                ),
+
               ],
             ),
           ),

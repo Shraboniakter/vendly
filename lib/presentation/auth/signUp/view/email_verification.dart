@@ -16,23 +16,24 @@ class EmailVerification extends StatefulWidget {
 
 class _EmailVerificationState extends State<EmailVerification> {
   final defaultpinTheme = PinTheme(
-    height:50.h,
-    width:50.w,
+    height: 50.h,
+    width: 50.w,
     textStyle: TextStyle(
-      fontSize:24.sp,
+      fontSize: 24.sp,
       fontWeight: FontWeight.w500,
-      color: ColorManager.b,
+      color: ColorManager.black700,
     ),
     decoration: BoxDecoration(
       color: ColorManager.normal25,
       borderRadius: BorderRadius.circular(20.r),
-     // border: Border.all(color:ColorManager.black50, width: 1.w),
+      // border: Border.all(color:ColorManager.black50, width: 1.w),
     ),
   );
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+
       backgroundColor:ColorManager.white,
       body:SingleChildScrollView(
         scrollDirection:Axis.vertical,
@@ -54,7 +55,7 @@ class _EmailVerificationState extends State<EmailVerification> {
                    Text(
                      "Verify your new account",
                      style: getSemiBold600Style24(
-                       color: ColorManager.b,
+                       color: ColorManager.black700,
                      ),
                    ),
                    SizedBox(height:8.h),
@@ -111,6 +112,7 @@ class _EmailVerificationState extends State<EmailVerification> {
                )
               ],
             ),
+
           ),
         ),
       ),

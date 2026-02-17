@@ -28,7 +28,7 @@ class _ResetSuccessScreenState extends State<ResetSuccessScreen> {
                Text(
                  "Password Changed!",
                  style: getSemiBold600Style24(
-                   color: ColorManager.b,
+                   color: ColorManager.black700,
                  ),
                ),
                SizedBox(height:8.h),

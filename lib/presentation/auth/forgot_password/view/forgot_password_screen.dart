@@ -18,6 +18,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+
       backgroundColor:ColorManager.white,
       body:SingleChildScrollView(
         scrollDirection:Axis.vertical,
@@ -41,7 +42,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                       Text(
                         "Forgot Password",
                         style: getSemiBold600Style24(
-                          color: ColorManager.b,
+                          color: ColorManager.black700,
                         ),
                       ),
                       SizedBox(height:8.h),
@@ -58,7 +59,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                 Text(
                   "Email",
                   style: getMedium500Style16(
-                    color: ColorManager.b,
+                    color: ColorManager.black700,
                   ),
                 ),
                 SizedBox(height: 8.h),
@@ -75,6 +76,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                     text:"Send OTP"),
               ],
             ),
+
           ),
         ),
       ),

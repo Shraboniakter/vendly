@@ -23,8 +23,8 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
     final password = ref.watch(signInPasswordProvider);
     return Scaffold(
       body: Container(
-        height:double.maxFinite,
-        width:double.maxFinite,
+        height: double.maxFinite,
+        width: double.maxFinite,
         decoration: BoxDecoration(
           image: DecorationImage(
             image: AssetImage(ImageManager.splash),
@@ -32,18 +32,18 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
           ),
         ),
         child: Column(
-          mainAxisAlignment:MainAxisAlignment.spaceBetween,
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             Container(
-              height:174,
-              width:double.maxFinite,
+              height: 174,
+              width: double.maxFinite,
               child: Padding(
-                padding:EdgeInsets.only(top:73.w),
+                padding: EdgeInsets.only(top: 73.w),
                 child: Column(
                   children: [
                     Text(
                       "Hi, Welcome Back! 👋",
-                      textAlign:TextAlign.center,
+                      textAlign: TextAlign.center,
                       style: getSemiBold600Style24(color: ColorManager.white),
                     ),
                     Text(
@@ -54,6 +54,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                 ),
               ),
             ),
+
             Expanded(
               child: Container(
                  // height:638.h,
@@ -75,7 +76,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                         Text(
                           "Email",
                           style: getMedium500Style16(
-                            color: ColorManager.b,
+                            color: ColorManager.black700,
                           ),
                         ),
                         SizedBox(height: 8.h),
@@ -87,7 +88,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                         Text(
                           "Password",
                           style: getMedium500Style16(
-                            color: ColorManager.b,
+                            color: ColorManager.black700,
                           ),
                         ),
                         SizedBox(height: 8.h),
@@ -172,7 +173,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                               SizedBox(width:12.w,),
                               Text(
                                 "Continue with Google",
-                                style: getMedium500Style16(color: ColorManager.b),
+                                style: getMedium500Style16(color: ColorManager.black700),
                               ),
                             ],
                           ),
@@ -192,7 +193,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                               SizedBox(width:12.w,),
                               Text(
                                 "Continue with Apple",
-                                style: getMedium500Style16(color: ColorManager.b),
+                                style: getMedium500Style16(color: ColorManager.black700),
                               ),
                             ],
                           ),
@@ -220,7 +221,8 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                     ),
                   ),
                 ),
-                ),
+
+              ),
             ),
           ],
         ),

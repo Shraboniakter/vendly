@@ -46,7 +46,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                       Text(
                         "Choose your location",
                         style: getSemiBold600Style24(
-                          color: ColorManager.b,
+                          color: ColorManager.black700,
                         ),
                       ),
                       SizedBox(height:8.h),
@@ -72,7 +72,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                   // width:double.maxFinite,
                   decoration:BoxDecoration(
                     borderRadius:BorderRadius.circular(24.r),
-                    border:Border.all(width:1.w,color:ColorManager.b)
+                    border:Border.all(width:1.w,color:ColorManager.black700)
                   ),
                   child:Padding(
                     padding:EdgeInsetsGeometry.symmetric(vertical:15.w),
@@ -84,7 +84,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                         Text(
                           "Set Location on Map",
                           style: getMedium500Style16(
-                            color: ColorManager.b,
+                            color: ColorManager.black700,
                           ),
                         ),
 
@@ -96,7 +96,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                 Text(
                   "Current Location",
                   style: getSemiBold600Style16(
-                    color: ColorManager.b,
+                    color: ColorManager.black700,
                   ),
                 ),
                 SizedBox(height:9.h),
