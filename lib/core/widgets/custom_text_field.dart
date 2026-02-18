@@ -19,6 +19,10 @@ class CustomFromField extends StatelessWidget {
   final Color? fillColor;
   final TextStyle? style;
   final bool? filled;
+  final VoidCallback? onTap;
+  final bool readOnly;
+  final BoxConstraints? suffixIconConstraints;
+
 
   CustomFromField({
     super.key,
@@ -37,6 +41,10 @@ class CustomFromField extends StatelessWidget {
     this.fillColor,
     this.style,
     this.filled,
+    this.onTap,
+    this.readOnly = false,
+    this.suffixIconConstraints,
+
   });
 
   @override
@@ -47,6 +55,8 @@ class CustomFromField extends StatelessWidget {
       obscureText: isSecured,
       validator: validator,
       onChanged: onChanged,
+      onTap: onTap,
+      readOnly: readOnly,
       style: style ?? getRegular400Style16(color: ColorManager.black700),
       decoration: InputDecoration(
         contentPadding:
@@ -59,6 +69,7 @@ class CustomFromField extends StatelessWidget {
         hintStyle: getRegular400Style16(color: ColorManager.black200),
         prefixIcon: prefixIcon,
         suffixIcon: suffixIcon,
+        suffixIconConstraints: suffixIconConstraints,
         enabledBorder:
             enabledBorder ??
             OutlineInputBorder(
