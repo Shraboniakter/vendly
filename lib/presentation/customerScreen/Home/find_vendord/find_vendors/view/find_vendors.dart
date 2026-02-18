@@ -3,12 +3,12 @@ import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../../../../../core/constansts/color_manger.dart';
-import '../../../../../core/constansts/image_manager.dart';
-import '../../../../../core/resource/style_manager.dart';
-import '../../../../../core/route/route_name.dart';
-import '../../../../../core/widgets/custom_back_button.dart';
-import '../../../../../core/widgets/custom_text_field.dart';
+import '../../../../../../core/constansts/color_manger.dart';
+import '../../../../../../core/constansts/image_manager.dart';
+import '../../../../../../core/resource/style_manager.dart';
+import '../../../../../../core/route/route_name.dart';
+import '../../../../../../core/widgets/custom_back_button.dart';
+import '../../../../../../core/widgets/custom_text_field.dart';
 import '../viewmodel/find_vendor_viewmodel.dart';
 
 
@@ -126,7 +126,7 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                   return GestureDetector(
                     onTap: () {
                       ref.read(findVendorsSelection.notifier).state = index;
-                     index==0? Navigator.pushNamed(context, RouteName.onboardingScreen):SizedBox.shrink();
+                     index==0? Navigator.pushNamed(context, RouteName.photographerScreen):SizedBox.shrink();
 
                     },
                     child: Container(

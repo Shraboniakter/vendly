@@ -64,4 +64,13 @@ class ImageManager {
   static const String catering = '$baseUrl/Group (19).png';
   static const String location1 = '$baseUrl/elements.png';
   static const String calendar = '$baseUrl/calendar-03 (2).png';
+  static const String photographerImg = '$baseUrl/Image (23).png';
+  static const String photographerImg1 = '$baseUrl/Image (24).png';
+  static const String photographerImg2 = '$baseUrl/Image (25).png';
+  static const String photographerImg3 = '$baseUrl/Image (26).png';
+  static const String camera = '$baseUrl/camera-01.png';
+  static const String location2 = '$baseUrl/location-06.png';
+  static const String box = '$baseUrl/Frame (76).png';
+  static const String img3 = '$baseUrl/Image (28).png';
+  static const String information = '$baseUrl/information-circle.png';
 }
