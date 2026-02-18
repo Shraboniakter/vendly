@@ -10,7 +10,7 @@ import '../../presentation/auth/signUp/view/email_verification.dart';
 import '../../presentation/auth/signUp/view/new_password_screen.dart';
 import '../../presentation/auth/signUp/view/sign_up_screen.dart';
 import '../../presentation/auth/userSelection/view/user_selection.dart';
-import '../../presentation/customerScreen/Home/view/find_vendors.dart';
+import '../../presentation/customerScreen/Home/find_vendors/view/find_vendors.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/onboarding/view/onboarding_screen.dart';
 import '../../presentation/splash/view/splash_screen.dart';
