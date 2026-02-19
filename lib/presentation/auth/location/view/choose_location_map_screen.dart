@@ -1,7 +1,9 @@
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 import '../../../../core/constansts/color_manger.dart';
+import '../../../../core/constansts/icon_manager.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/widgets/custom_back_button.dart';
 import '../../../../core/widgets/custom_text_field.dart';
@@ -121,11 +123,15 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                               color: ColorManager.black700,
                             ),
                             SizedBox(width: 8.w),
-                            Image(
-                              image: AssetImage(ImageManager.filterImage),
-                              height: 18.h,
-                              width: 18.w,
-                            ),
+                        SvgPicture.asset(
+                          IconManager.filter,
+                          height:18,
+                          width:18,
+                          colorFilter: ColorFilter.mode(
+                            ColorManager.black700,
+                            BlendMode.srcIn,
+                          ),
+                        )
                           ],
                         ),
                       ),
@@ -153,10 +159,14 @@ class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
                             children: [
                               Row(
                                 children: [
-                                  Image(
-                                    image: AssetImage(ImageManager.location),
-                                    height: 24.h,
-                                    width: 24.w,
+                                  SvgPicture.asset(
+                                    IconManager.location,
+                                    height:24,
+                                    width:24,
+                                    colorFilter: ColorFilter.mode(
+                                      ColorManager.black700,
+                                      BlendMode.srcIn,
+                                    ),
                                   ),
                                   SizedBox(width: 14.w),
                                   Column(

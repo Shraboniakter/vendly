@@ -3,8 +3,10 @@ import 'package:david_nlm_orderid/core/widgets/custom_text_field.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import '../../../../core/constansts/color_manger.dart';
+import '../../../../core/constansts/icon_manager.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
 import '../viewmodel/home_screen_viewmodel.dart';
@@ -17,13 +19,13 @@ class HomeScreen extends ConsumerStatefulWidget {
 }
 
 class _HomeScreenState extends ConsumerState<HomeScreen> {
-  List<String> img = [
-    ImageManager.categories,
-    ImageManager.categories1,
-    ImageManager.categories2,
-    ImageManager.categories3,
-    ImageManager.categories4,
-    ImageManager.categories5,
+  List<String> icon = [
+   IconManager.beauty,
+   IconManager.creative,
+   IconManager.event,
+   IconManager.rentais,
+   IconManager.food,
+   IconManager.venues,
   ];
   List<String> title = [
     "Beauty & Personal Care",
@@ -72,11 +74,14 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 ),
                 subtitle: Row(
                   children: [
-                    Image(
-                      image: AssetImage(ImageManager.location),
-                      height: 20.h,
-                      width: 20.w,
-                      color: ColorManager.black300,
+                    SvgPicture.asset(
+                      IconManager.location,
+                      height:20,
+                      width:20,
+                      colorFilter: ColorFilter.mode(
+                        ColorManager.black300,
+                        BlendMode.srcIn,
+                      ),
                     ),
                     SizedBox(width: 4.w),
                     Text(
@@ -87,10 +92,19 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     ),
                   ],
                 ),
-                trailing: Image(
-                  image: AssetImage(ImageManager.notification),
-                  height: 44.h,
-                  width: 44.w,
+                trailing: Container(
+                  decoration:BoxDecoration(
+                    shape:BoxShape.circle,
+                    color:ColorManager.gray
+                  ),
+                  child: Padding(
+                    padding:EdgeInsets.all(12.w),
+                    child: SvgPicture.asset(
+                      IconManager.location,
+                      height:20,
+                      width:20,
+                    ),
+                  ),
                 ),
               ),
               SizedBox(height: 12.h),
@@ -117,19 +131,27 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                           children: [
                             GestureDetector(
                               onTap:(){},
-                              child: Image(
-                                image: AssetImage(ImageManager.preference),
-                                height: 20.h,
-                                width: 20.w,
+                              child: SvgPicture.asset(
+                                IconManager.preference,
+                                height:20,
+                                width:20,
+                                colorFilter: ColorFilter.mode(
+                                  ColorManager.black300,
+                                  BlendMode.srcIn,
+                                ),
                               ),
                             ),
                             SizedBox(width:12.w),
                             GestureDetector(
                               onTap:(){},
-                              child: Image(
-                                image: AssetImage(ImageManager.album),
-                                height: 20.h,
-                                width: 20.w,
+                              child: SvgPicture.asset(
+                                IconManager.album,
+                                height:20,
+                                width:20,
+                                colorFilter: ColorFilter.mode(
+                                  ColorManager.black300,
+                                  BlendMode.srcIn,
+                                ),
                               ),
                             ),
                           ],
@@ -224,7 +246,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                       child: GridView.builder(
                         physics: NeverScrollableScrollPhysics(),
                         shrinkWrap: true,
-                        itemCount: img.length,
+                        itemCount: icon.length,
                         gridDelegate:
                             SliverGridDelegateWithFixedCrossAxisCount(
                               crossAxisCount: 3,
@@ -259,13 +281,14 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                   crossAxisAlignment:
                                       CrossAxisAlignment.center,
                                   children: [
-                                    Image(
-                                      image: AssetImage(img[index]),
-                                      height: 35.h,
-                                      width: 35.w,
-                                      color: selection
-                                          ? ColorManager.white
-                                          : ColorManager.black400,
+                                    SvgPicture.asset(
+                                      icon[index],
+                                      height:36.h,
+                                      width:36.w,
+                                      colorFilter: ColorFilter.mode(
+                                       selection? ColorManager.white:ColorManager.black400,
+                                        BlendMode.srcIn,
+                                      ),
                                     ),
                                     SizedBox(height: 6.h),
                                     Text(
@@ -301,10 +324,14 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         child: Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            Image(
-                              image: AssetImage(ImageManager.others),
-                              height: 28.h,
-                              width: 28.w,
+                            SvgPicture.asset(
+                              IconManager.other,
+                              height:28.h,
+                              width:28.w,
+                              colorFilter: ColorFilter.mode(
+                                ColorManager.black400,
+                                BlendMode.srcIn,
+                              ),
                             ),
                             SizedBox(width: 6.w),
                             Text(
@@ -396,12 +423,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                             ),
                                             child: Padding(
                                               padding: EdgeInsets.all(5.w),
-                                              child: Image(
-                                                image: AssetImage(
-                                                  ImageManager.favourite,
-                                                ),
-                                                height: 14.h,
-                                                width: 14.w,
+                                              child: SvgPicture.asset(
+                                                IconManager.favourite,
+                                                height:14,
+                                                width:14,
                                               ),
                                             ),
                                           ),
@@ -429,12 +454,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                         mainAxisAlignment:
                                             MainAxisAlignment.start,
                                         children: [
-                                          Image(
-                                            image: AssetImage(
-                                              ImageManager.star,
-                                            ),
-                                            height: 14.h,
-                                            width: 14.w,
+                                          SvgPicture.asset(
+                                            IconManager.star,
+                                            height:14,
+                                            width:14,
                                           ),
                                           SizedBox(width: 4.w),
                                           Text(
@@ -450,12 +473,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                   SizedBox(height: 4.h),
                                   Row(
                                     children: [
-                                      Image(
-                                        image: AssetImage(
-                                          ImageManager.mosqueLocation,
-                                        ),
-                                        height: 16.h,
-                                        width: 16.w,
+                                      SvgPicture.asset(
+                                        IconManager.mosqueLocation,
+                                        height:16,
+                                        width:16,
                                       ),
                                       SizedBox(width: 4.w),
                                       Text(
@@ -469,13 +490,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                   SizedBox(height: 4.h),
                                   Row(
                                     children: [
-                                      Image(
-                                        image: AssetImage(
-                                          ImageManager.location,
-                                        ),
-                                        height: 16.h,
-                                        width: 16.w,
-                                        color: ColorManager.black300,
+                                      SvgPicture.asset(
+                                        IconManager.location,
+                                        height:14,
+                                        width:14,
                                       ),
                                       SizedBox(width: 4.w),
                                       Text(

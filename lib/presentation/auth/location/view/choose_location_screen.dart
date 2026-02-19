@@ -2,7 +2,9 @@ import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:david_nlm_orderid/core/widgets/custom_text_field.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 import '../../../../core/constansts/color_manger.dart';
+import '../../../../core/constansts/icon_manager.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/custom_back_button.dart';
@@ -78,7 +80,15 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                     child: Row(
                       mainAxisAlignment:MainAxisAlignment.center,
                       children: [
-                      Image(image:AssetImage(ImageManager.location),height:24.h,width:24.w),
+                        SvgPicture.asset(
+                          IconManager.location,
+                          height:24,
+                          width:24,
+                          colorFilter: ColorFilter.mode(
+                            ColorManager.black700,
+                            BlendMode.srcIn,
+                          ),
+                        ),
                         SizedBox(width:8.w),
                         Text(
                           "Set Location on Map",

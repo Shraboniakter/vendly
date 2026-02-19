@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 import '../../../../../../core/constansts/color_manger.dart';
+import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
@@ -56,19 +58,27 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
                     children: [
                       GestureDetector(
                         onTap: () {},
-                        child: Image(
-                          image: AssetImage(ImageManager.preference),
-                          height: 20.h,
-                          width: 20.w,
+                        child:  SvgPicture.asset(
+                          IconManager.preference,
+                          height:20,
+                          width:20,
+                          colorFilter: ColorFilter.mode(
+                            ColorManager.black300,
+                            BlendMode.srcIn,
+                          ),
                         ),
                       ),
                       SizedBox(width: 12.w),
                       GestureDetector(
                         onTap: () {},
-                        child: Image(
-                          image: AssetImage(ImageManager.album),
-                          height: 20.h,
-                          width: 20.w,
+                        child:  SvgPicture.asset(
+                          IconManager.album,
+                          height:20,
+                          width:20,
+                          colorFilter: ColorFilter.mode(
+                            ColorManager.black300,
+                            BlendMode.srcIn,
+                          ),
                         ),
                       ),
                     ],
@@ -81,7 +91,6 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
               SingleChildScrollView(
                // scrollDirection: Axis.horizontal,
                 child: Row(
-                  mainAxisAlignment:MainAxisAlignment.spaceBetween,
                   children: List.generate(tabVarTitle.length, (index) {
                     final isSelected = selectedIndex == index;
                     return Padding(
@@ -177,12 +186,10 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
                                             ),
                                             child: Padding(
                                               padding: EdgeInsets.all(5.w),
-                                              child: Image(
-                                                image: AssetImage(
-                                                  ImageManager.favourite,
-                                                ),
-                                                height: 14.h,
-                                                width: 14.w,
+                                              child:  SvgPicture.asset(
+                                                IconManager.favourite,
+                                                height:16,
+                                                width:16,
                                               ),
                                             ),
                                           ),
@@ -206,7 +213,15 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
                                           children: [
                                             Row(
                                               children: [
-                                                Image(image:AssetImage(ImageManager.camera),height:16.h,width:16.w,),
+                                                SvgPicture.asset(
+                                                  IconManager.makeup,
+                                                  height:16,
+                                                  width:16,
+                                                  colorFilter: ColorFilter.mode(
+                                                    ColorManager.black300,
+                                                    BlendMode.srcIn,
+                                                  ),
+                                                ),
                                                 SizedBox(width:4.w),
                                                 Text(
                                                   "Photographers",
@@ -216,7 +231,15 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
                                             ),
                                             Row(
                                               children: [
-                                                Image(image:AssetImage(ImageManager.location2),height:16.h,width:16.w,),
+                                                SvgPicture.asset(
+                                                  IconManager.location1,
+                                                  height:16,
+                                                  width:16,
+                                                  colorFilter: ColorFilter.mode(
+                                                    ColorManager.black300,
+                                                    BlendMode.srcIn,
+                                                  ),
+                                                ),
                                                 SizedBox(width:4.w),
                                                 Text(
                                                   "New York, NY",
@@ -232,7 +255,15 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
                                           children: [
                                             Row(
                                               children: [
-                                                Image(image:AssetImage(ImageManager.box),height:16.h,width:16.w,),
+                                                SvgPicture.asset(
+                                                  IconManager.box,
+                                                  height:16,
+                                                  width:16,
+                                                  colorFilter: ColorFilter.mode(
+                                                    ColorManager.black500,
+                                                    BlendMode.srcIn,
+                                                  ),
+                                                ),
                                                 SizedBox(width:4.w),
                                                 Text(
                                                   "1",
@@ -242,8 +273,11 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
                                             ),
                                             Row(
                                               children: [
-                                                Image(image:AssetImage(ImageManager.star),height:16.h,width:16.w,),
-                                                SizedBox(width:4.w),
+                                                SvgPicture.asset(
+                                                  IconManager.star,
+                                                  height:16,
+                                                  width:16,
+                                                ),                                                SizedBox(width:4.w),
                                                 Text(
                                                   "4.5",
                                                   style: getMedium500Style14(color: ColorManager.black300),
