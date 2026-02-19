@@ -60,12 +60,13 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               ListTile(
-                leading: Image(
-                  image: AssetImage(ImageManager.img),
-                  height: 56.h,
-                  width: 56.w,
-                ),
-                title: Text(
+                leading:Container(
+                    height:56.h,width:56.w,
+                  decoration:BoxDecoration(
+                    shape:BoxShape.circle,
+                      image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                  ),),
+              title: Text(
                   "Hello Nazanin!",
                   style: getSemiBold600Style20(color: ColorManager.black700),
                 ),
@@ -146,57 +147,48 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         scrollDirection: Axis.horizontal,
                         itemCount: 4,
                         itemBuilder: (context, index) {
-                          return Container(
-                            width: double.maxFinite,
-                            decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(20.r),
-                              color: ColorManager.purpleShade,
-                              image: DecorationImage(
-                                image: AssetImage(ImageManager.wavy),
-                                fit: BoxFit.fill,
+                          return Padding(
+                            padding:EdgeInsets.symmetric(horizontal:2.w),
+                            child: Container(
+                              width: double.maxFinite,
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(20.r),
+                                  image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
                               ),
-                            ),
-                            child: Padding(
-                              padding: EdgeInsets.symmetric(horizontal: 20.w),
-                              child: Row(
-                                mainAxisAlignment:
-                                    MainAxisAlignment.spaceBetween,
-                                children: [
-                                  Column(
-                                    mainAxisAlignment:
-                                        MainAxisAlignment.center,
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        "Get Glam Tonight",
-                                        style: getSemiBold600Style14(
-                                          color: ColorManager.white,
+                              child: Padding(
+                                padding: EdgeInsets.symmetric(horizontal: 20.w),
+                                child: Row(
+                                  mainAxisAlignment:
+                                      MainAxisAlignment.spaceBetween,
+                                  children: [
+                                    Column(
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          "Get Glam Tonight",
+                                          style: getSemiBold600Style14(
+                                            color: ColorManager.white,
+                                          ),
                                         ),
-                                      ),
-                                      Text(
-                                        "\$20 OFF",
-                                        style: getBold700Style24(
-                                          color: ColorManager.white,
+                                        Text(
+                                          "\$20 OFF",
+                                          style: getBold700Style24(
+                                            color: ColorManager.white,
+                                          ),
                                         ),
-                                      ),
-                                      Text(
-                                        "on your first booking",
-                                        style: getMedium500Style16(
-                                          color: ColorManager.white,
+                                        Text(
+                                          "on your first booking",
+                                          style: getMedium500Style16(
+                                            color: ColorManager.white,
+                                          ),
                                         ),
-                                      ),
-                                    ],
-                                  ),
-                                  Padding(
-                                    padding: EdgeInsets.only(top: 11.w),
-                                    child: Image(
-                                      image: AssetImage(ImageManager.img1),
-                                      height: 154.h,
-                                      width: 117.w,
+                                      ],
                                     ),
-                                  ),
-                                ],
+                                  ],
+                                ),
                               ),
                             ),
                           );

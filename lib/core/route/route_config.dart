@@ -20,19 +20,33 @@ class AppRouter {
       case RouteName.forgotPasswordOtpScreen:
         return MaterialPageRoute(builder: (_) => const ForgotPasswordOtpScreen(),);
       case RouteName.setNewPasswordScreen:
-        return MaterialPageRoute(builder: (_) => const SetNewPasswordScreen(),);
+        return MaterialPageRoute(builder: (_) => const SetNewPasswordScreen());
       case RouteName.resetSuccessScreen:
-        return MaterialPageRoute(builder: (_) => const ResetSuccessScreen(),);
+        return MaterialPageRoute(builder: (_) => const ResetSuccessScreen());
       case RouteName.newPasswordScreen:
-        return MaterialPageRoute(builder: (_) => const NewPasswordScreen(),);
+        return MaterialPageRoute(builder: (_) => const NewPasswordScreen());
       case RouteName.chooseLocationScreen:
-        return MaterialPageRoute(builder: (_) => const ChooseLocationScreen(),);
-        case RouteName.chooseLocationMapScreen:
+        return MaterialPageRoute(builder: (_) => const ChooseLocationScreen());
+      case RouteName.chooseLocationMapScreen:
         return MaterialPageRoute(builder: (_) => const ChooseLocationMapScreen(),);
       case RouteName.customerBottomNavScreen:
         return MaterialPageRoute(builder: (_) => const CustomerBottomNavScreen(),);
       case RouteName.findVendors:
-        return MaterialPageRoute(builder: (_) => const FindVendors(),);
+        return MaterialPageRoute(builder: (_) => const FindVendors());
+      case RouteName.photographerScreen:
+        return MaterialPageRoute(builder: (_) => const PhotographerScreen());
+       case RouteName.photographerDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const PhotographerDetailsScreen(),);
+        case RouteName.packagesScreen:
+        return MaterialPageRoute(builder: (_) => const PackagesScreen(),);
+        case RouteName.makeupArtistScreen:
+        return MaterialPageRoute(builder: (_) => const MakeupArtistScreen(),);
+        case RouteName.makeupArtistDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const MakeupArtistDetailsScreen(),);
+        case RouteName.makeupPackage:
+        return MaterialPageRoute(builder: (_) => const MakeupPackage(),);
+       case RouteName.calendarScreen:
+        return MaterialPageRoute(builder: (_) => const CalendarScreen(),);
 
       default:
         return unDefineRoute();

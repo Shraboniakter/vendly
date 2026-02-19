@@ -40,6 +40,7 @@ class ColorManager {
   static const Color black700 = Color(0xff070707);
   static const Color black300 = Color(0xff777980);
   static const Color normal25 = Color(0xffF6F8FA);
+  static const Color normal200 = Color(0xffEAECF0);
   static const Color black200 = Color(0xffA5A5AB);
   static const Color red = Color(0xffEB3D4D);
   static const Color black50 = Color(0xffE9E9EA);
