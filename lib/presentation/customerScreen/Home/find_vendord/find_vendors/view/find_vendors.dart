@@ -126,7 +126,8 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                   return GestureDetector(
                     onTap: () {
                       ref.read(findVendorsSelection.notifier).state = index;
-                     index==0? Navigator.pushNamed(context, RouteName.photographerScreen):SizedBox.shrink();
+                     index==0? Navigator.pushNamed(context, RouteName.photographerScreen):
+                     index==4? Navigator.pushNamed(context, RouteName.makeupArtistScreen):SizedBox.shrink();
 
                     },
                     child: Container(

@@ -22,7 +22,6 @@ class ImageManager {
   static const String notification = '$baseUrl/Frame 2147227191.png';
   static const String preference = '$baseUrl/preference-horizontal.png';
   static const String album = '$baseUrl/album-01.png';
-
   static const String onBoarding1 = '$baseUrl/wedding.jpg';
   static const String onBoarding2 = '$baseUrl/romantic.jpg';
   static const String onBoarding3 = '$baseUrl/flowers.jpg';
@@ -64,13 +63,11 @@ class ImageManager {
   static const String catering = '$baseUrl/Group (19).png';
   static const String location1 = '$baseUrl/elements.png';
   static const String calendar = '$baseUrl/calendar-03 (2).png';
-  static const String photographerImg = '$baseUrl/Image (23).png';
-  static const String photographerImg1 = '$baseUrl/Image (24).png';
-  static const String photographerImg2 = '$baseUrl/Image (25).png';
-  static const String photographerImg3 = '$baseUrl/Image (26).png';
   static const String camera = '$baseUrl/camera-01.png';
   static const String location2 = '$baseUrl/location-06.png';
   static const String box = '$baseUrl/Frame (76).png';
   static const String img3 = '$baseUrl/Image (28).png';
   static const String information = '$baseUrl/information-circle.png';
+  static const String chatQuestion = '$baseUrl/Frame 2147227480.png';
+  static const String img4 = '$baseUrl/Image (35).png';
 }

@@ -1,0 +1,389 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:smooth_page_indicator/smooth_page_indicator.dart';
+
+import '../../../../../../core/constansts/color_manger.dart';
+import '../../../../../../core/constansts/image_manager.dart';
+import '../../../../../../core/resource/style_manager.dart';
+import '../../../../../../core/route/route_name.dart';
+import '../../../../../../core/widgets/custom_back_button.dart';
+
+class MakeupArtistDetailsScreen extends StatefulWidget {
+  const MakeupArtistDetailsScreen({super.key});
+
+  @override
+  State<MakeupArtistDetailsScreen> createState() => _MakeupArtistDetailsScreenState();
+}
+
+class _MakeupArtistDetailsScreenState extends State<MakeupArtistDetailsScreen> {
+  //====================== pageView ====== controller =====================
+  late final PageController _pageController;
+  @override
+  void initState() {
+    _pageController = PageController(initialPage: 0);
+    super.initState();
+  }
+
+  @override
+  void dispose() {
+    _pageController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor:ColorManager.white,
+      body:SingleChildScrollView(
+        scrollDirection:Axis.vertical,
+        child: Column(
+          crossAxisAlignment:CrossAxisAlignment.start,
+          children: [
+            SizedBox(
+              height:315.h,
+              child: PageView.builder(
+                controller: _pageController,
+                scrollDirection: Axis.horizontal,
+                itemCount: 4,
+                itemBuilder: (context, index) {
+                  return    Container(
+                    height:315.h,
+                    width:double.maxFinite,
+                    decoration:BoxDecoration(
+                        image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                    ),
+                    child:Padding(
+                      padding:EdgeInsets.only(top:57.w,left:20.w,bottom:16.w),
+                      child: Column(
+                        crossAxisAlignment:CrossAxisAlignment.start,
+                        mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                        children: [
+                          Row(
+                            children: [
+                              SizedBox(
+                                height: 54.h,
+                                width: 54.w,
+                                child: CustomBackButton(context),
+                              ),
+                              SizedBox(width:89.w),
+                              Text(
+                                textAlign:TextAlign.start,
+                                "Details",
+                                style: getSemiBold600Style18(color: ColorManager.white),
+                              ),
+
+                            ],
+                          ),
+                          Align(
+                            alignment: Alignment.center,
+                            child: SmoothPageIndicator(
+                              controller: _pageController,
+                              count: 4,
+                              axisDirection: Axis.horizontal,
+                              effect: ScrollingDotsEffect(
+                                dotHeight:8.h,
+                                dotWidth:8.w,
+                                spacing:6,
+                                activeDotColor: ColorManager.purpleShade,
+                                dotColor: ColorManager.gray,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+            Padding(
+              padding:EdgeInsets.all(20.w),
+              child: Column(
+                crossAxisAlignment:CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    "Velvet Glow Parlor",
+                    style: getSemiBold600Style18(color: ColorManager.black700),
+                  ),
+                  SizedBox(height:8.h),
+                  Row(
+                    mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                    children: [
+                      Row(
+                        children: [
+                          Image(image:AssetImage(ImageManager.makeup),height:16.h,width:16.w,),
+                          SizedBox(width:4.w),
+                          Text(
+                            "Makeup Artist",
+                            style: getRegular400Style14(color: ColorManager.black300),
+                          ),
+                        ],
+                      ),
+                      Row(
+                        children: [
+                          Image(image:AssetImage(ImageManager.star),height:16.h,width:16.w,),
+                          SizedBox(width:4.w),
+                          Text(
+                            "4.6",
+                            style: getSemiBold600Style12(color: ColorManager.black700),
+                          ),
+                          Text(
+                            "(124 Reviews)",
+                            style: getRegular400Style12(color: ColorManager.black300),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ) ,
+                  SizedBox(height:20.h),
+                  Text(
+                    "Description",
+                    style: getSemiBold600Style16(color: ColorManager.black700),
+                  ),
+                  SizedBox(height:8.h),
+                  Text(
+                    textAlign:TextAlign.start,
+                    "Velvet Glow Parlor is a refined beauty destination where luxury meets care. We specialize in enhancing your natural beauty through personalized services, premium...  Show More",
+                    style: getRegular400Style14(color: ColorManager.black300),
+                  ),
+                  SizedBox(height:20.h),
+                  Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                  SizedBox(height:20.h),
+                  Text(
+                    "Operated Services ",
+                    style: getSemiBold600Style16(color: ColorManager.black700),
+                  ),
+                  SizedBox(height:8.h),
+                  Text(
+                    "Home, Location Based",
+                    style: getRegular400Style14(color: ColorManager.black300),
+                  ),
+                  SizedBox(height:8.h),
+                  Container(
+                    decoration:BoxDecoration(
+                        borderRadius:BorderRadius.circular(12.r),
+                        color:ColorManager.gray
+                    ),
+                    child:Padding(
+                      padding:EdgeInsets.all(12.w),
+                      child: Row(
+                        crossAxisAlignment:CrossAxisAlignment.start,
+                        children: [
+                          Image(image:AssetImage(ImageManager.information),height:16.h,width:16.w,),
+                          SizedBox(width:12.w),
+                          Text(
+                            maxLines:2,
+                            "If you want Home service then added \nTravel fee\$10/Km ",
+                            style: getMedium500Style12(color: ColorManager.black400),
+                          ),
+
+                        ],
+                      ),
+                    ),
+                  ),
+                  SizedBox(height:20.h),
+                  Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                  SizedBox(height:20.h),
+                  //=========================== packages =====================
+                  Text(
+                    "Packages",
+                    style: getSemiBold600Style16(color: ColorManager.black700),
+                  ),
+                  SizedBox(height:8.h),
+                  GestureDetector(
+                    onTap:(){
+                      Navigator.pushNamed(context, RouteName.makeupPackage);
+                    },
+                    child: Container(
+                      decoration:BoxDecoration(
+                          borderRadius:BorderRadius.circular(16.r),
+                          border:Border.all(width:0.5.w,color:ColorManager.purpleShade),
+                          color:ColorManager.gray
+                      ),
+                      child:Padding(
+                        padding:EdgeInsets.all(12.w),
+                        child: Row(
+                          mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                          children: [
+                            Row(
+                              children: [
+                                Container(
+                                  height:70.h,
+                                  width:70.w,
+                                  decoration:BoxDecoration(
+                                      borderRadius:BorderRadius.circular(10.r),
+                                      image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                  ),
+                                ),
+                                SizedBox(width:10.w),
+                                Column(
+                                  crossAxisAlignment:CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      "Bridal Makeup",
+                                      style: getSemiBold600Style14(color: ColorManager.black700),
+                                    ),
+                                    SizedBox(height:26.h),
+                                    Row(
+                                      children: [
+                                        Image(image:AssetImage(ImageManager.star),height:16.h,width:16.w,),
+                                        Text(
+                                          "4.6",
+                                          style: getSemiBold600Style12(color: ColorManager.black700),
+                                        ),
+                                        Text(
+                                          "(124 Reviews)",
+                                          style: getRegular400Style12(color: ColorManager.black300),
+                                        )  ,
+                                      ],
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
+                            Column(
+                              crossAxisAlignment:CrossAxisAlignment.end,
+                              children: [
+                                Text(
+                                  "\$100",
+                                  style: getSemiBold600Style18(color: ColorManager.black700),
+                                ),
+                                SizedBox(height:26.h),
+                                Icon(Icons.arrow_forward_ios_rounded,size:16.sp,)
+                              ],
+                            )
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                  SizedBox(height:20.h),
+                  Text(
+                    "Working Day",
+                    style: getSemiBold600Style16(color: ColorManager.black700),
+                  ),
+                  SizedBox(height:8.h),
+                  Text(
+                    "Saturday- Sunday",
+                    style: getRegular400Style14(color: ColorManager.black300),
+                  ),
+                  SizedBox(height:20.h),
+                  Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                  SizedBox(height:20.h),
+                  Text(
+                    "Location",
+                    style: getSemiBold600Style16(color: ColorManager.black700),
+                  ),
+                  SizedBox(height:8.h),
+                  Text(
+                    "New York, NY",
+                    style: getRegular400Style14(color: ColorManager.black300),
+                  ),
+                  SizedBox(height:20.h),
+                  Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                  SizedBox(height:20.h),
+                  Text(
+                    "Work Gallery",
+                    style: getSemiBold600Style16(color: ColorManager.black700),
+                  ),
+                  SizedBox(height:8.h),
+                  Column(
+                    crossAxisAlignment:CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                        children: [
+                          Container(
+                            height:170.h,
+                            width:238.w,
+                            decoration:BoxDecoration(
+                                borderRadius:BorderRadius.circular(10.r),
+                                image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                            ),
+                          ),
+                          Column(
+                            crossAxisAlignment:CrossAxisAlignment.start,
+                            children: [
+                              Container(
+                                height:80.h,
+                                width:87.w,
+                                decoration:BoxDecoration(
+                                    borderRadius:BorderRadius.circular(10.r),
+                                    image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                ),
+                              ),
+                              SizedBox(height:10.h),
+                              Container(
+                                height:80.h,
+                                width:87.w,
+                                decoration:BoxDecoration(
+                                    borderRadius:BorderRadius.circular(10.r),
+                                    image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                ),
+                              ),
+                            ],
+                          )
+                        ],
+                      ),
+                      SizedBox(height:10.h),
+                      Row(
+                        mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                        children: [
+                          Container(
+                            height:130.h,
+                            width:162.w,
+                            decoration:BoxDecoration(
+                                borderRadius:BorderRadius.circular(10.r),
+                                image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                            ),
+                          ),
+                          Container(
+                            height:130.h,
+                            width:163.w,
+                            decoration:BoxDecoration(
+                                borderRadius:BorderRadius.circular(10.r),
+                                image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                            ),
+                          ),
+                        ],
+                      )
+                    ],
+                  ),
+                  SizedBox(height:20.h),
+                  Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                  SizedBox(height:20.h),
+                  Align(
+                    alignment:Alignment.centerRight,
+                    child: Container(
+                      decoration:BoxDecoration(
+                          borderRadius:BorderRadius.circular(100.r),
+                          border:Border.all(width:0.5.w,color:ColorManager.normal200),
+                          color:ColorManager.white
+                      ),
+                      child:Padding(
+                        padding:EdgeInsets.all(10.w),
+                        child: Row(
+                          mainAxisSize:MainAxisSize.min,
+                          children: [
+                            Image(image:AssetImage(ImageManager.chatQuestion),height:20.h,width:20.w,),
+                            SizedBox(width:8.w),
+                            Text(
+                              "Do you have any\nquestion?",
+                              style: getSemiBold600Style12(color: ColorManager.black400),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                  SizedBox(height:20.h),
+
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

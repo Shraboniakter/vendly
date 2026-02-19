@@ -5,6 +5,7 @@ import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/resource/style_manager.dart';
+import '../../../../../../core/route/route_name.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
 
 class PhotographerDetailsScreen extends StatefulWidget {
@@ -49,7 +50,7 @@ class _PhotographerDetailsScreenState extends State<PhotographerDetailsScreen> {
                     height:315.h,
                     width:double.maxFinite,
                     decoration:BoxDecoration(
-                        image:DecorationImage(image:AssetImage(ImageManager.img3),fit:BoxFit.fill)
+                        image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
                     ),
                     child:Padding(
                       padding:EdgeInsets.only(top:57.w,left:20.w,bottom:16.w),
@@ -57,10 +58,21 @@ class _PhotographerDetailsScreenState extends State<PhotographerDetailsScreen> {
                         crossAxisAlignment:CrossAxisAlignment.start,
                         mainAxisAlignment:MainAxisAlignment.spaceBetween,
                         children: [
-                          SizedBox(
-                            height: 54.h,
-                            width: 54.w,
-                            child: CustomBackButton(context),
+                          Row(
+                            children: [
+                              SizedBox(
+                                height: 54.h,
+                                width: 54.w,
+                                child: CustomBackButton(context),
+                              ),
+                              SizedBox(width:89.w),
+                              Text(
+                                textAlign:TextAlign.start,
+                                "Details",
+                                style: getSemiBold600Style18(color: ColorManager.white),
+                              ),
+
+                            ],
                           ),
                           Align(
                             alignment: Alignment.center,
@@ -85,102 +97,296 @@ class _PhotographerDetailsScreenState extends State<PhotographerDetailsScreen> {
               ),
             ),
             Padding(
-              padding:EdgeInsets.all(20.w),
-              child: Column(
-                crossAxisAlignment:CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    "Jose Villa (CA)",
-                    style: getSemiBold600Style18(color: ColorManager.black700),
-                  ),
-                  SizedBox(height:8.h),
-                  Row(
-                    mainAxisAlignment:MainAxisAlignment.spaceBetween,
-                    children: [
-                      Row(
-                        children: [
-                          Image(image:AssetImage(ImageManager.camera),height:16.h,width:16.w,),
-                          SizedBox(width:4.w),
-                          Text(
-                            "Photographers",
-                            style: getRegular400Style14(color: ColorManager.black300),
-                          ),
-                        ],
-                      ),
-                      Row(
-                        children: [
-                          Image(image:AssetImage(ImageManager.star),height:16.h,width:16.w,),
-                          SizedBox(width:4.w),
-                          Text(
-                            "4.6",
-                            style: getSemiBold600Style12(color: ColorManager.black700),
-                          ),
-                          Text(
-                            "(124 Reviews)",
-                            style: getRegular400Style12(color: ColorManager.black300),
-                          ),
-                        ],
-                      ),
-                    ],
-                  ) ,
-                  SizedBox(height:20.h),
-                  Text(
-                    "Description",
-                    style: getSemiBold600Style16(color: ColorManager.black700),
-                  ),
-                  SizedBox(height:8.h),
-                  Text(
-                    textAlign:TextAlign.start,
-                    "Pink Petals Studio is a modern beauty and salon destination dedicated to enhancing natural elegance with care and creativity. Specializing in hair, nails, and makeup services..  Show More",
-                    style: getRegular400Style14(color: ColorManager.black300),
-                  ),
-                  SizedBox(height:20.h),
-                  Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
-                  SizedBox(height:20.h),
-                  Text(
-                    "Operated Services ",
-                    style: getSemiBold600Style16(color: ColorManager.black700),
-                  ),
-                  SizedBox(height:8.h),
-                  Row(
-                    mainAxisAlignment:MainAxisAlignment.spaceBetween,
-                    children: [
-                      Text(
-                        "Home Based",
-                        style: getRegular400Style14(color: ColorManager.black300),
-                      ),
-                      IconButton(onPressed:(){}, icon:Icon(Icons.keyboard_arrow_down,size:22.sp,))
-                    ],
-                  ),
-                  SizedBox(height:8.h),
-                  Container(
-                    decoration:BoxDecoration(
-                      borderRadius:BorderRadius.circular(12.r),
-                      color:ColorManager.gray
+                padding:EdgeInsets.all(20.w),
+                child: Column(
+                  crossAxisAlignment:CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      "Jose Villa (CA)",
+                      style: getSemiBold600Style18(color: ColorManager.black700),
                     ),
-                    child:Padding(
-                      padding:EdgeInsets.all(12.w),
-                      child: Row(
-                        crossAxisAlignment:CrossAxisAlignment.start,
-                        children: [
-                         Image(image:AssetImage(ImageManager.information),height:16.h,width:16.w,),
-                          SizedBox(width:12.w),
-                          Text(
-                            "If you want Home service then added Travel fee \n\$10/Km ",
-                            style: getMedium500Style12(color: ColorManager.black400),
+                    SizedBox(height:8.h),
+                    Row(
+                      mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                      children: [
+                        Row(
+                          children: [
+                            Image(image:AssetImage(ImageManager.camera),height:16.h,width:16.w,),
+                            SizedBox(width:4.w),
+                            Text(
+                              "Photographers",
+                              style: getRegular400Style14(color: ColorManager.black300),
+                            ),
+                          ],
+                        ),
+                        Row(
+                          children: [
+                            Image(image:AssetImage(ImageManager.star),height:16.h,width:16.w,),
+                            SizedBox(width:4.w),
+                            Text(
+                              "4.6",
+                              style: getSemiBold600Style12(color: ColorManager.black700),
+                            ),
+                            Text(
+                              "(124 Reviews)",
+                              style: getRegular400Style12(color: ColorManager.black300),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ) ,
+                    SizedBox(height:20.h),
+                    Text(
+                      "Description",
+                      style: getSemiBold600Style16(color: ColorManager.black700),
+                    ),
+                    SizedBox(height:8.h),
+                    Text(
+                      textAlign:TextAlign.start,
+                      "Pink Petals Studio is a modern beauty and salon destination dedicated to enhancing natural elegance with care and creativity. Specializing in hair, nails, and makeup services..  Show More",
+                      style: getRegular400Style14(color: ColorManager.black300),
+                    ),
+                    SizedBox(height:20.h),
+                    Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                    SizedBox(height:20.h),
+                    Text(
+                      "Operated Services ",
+                      style: getSemiBold600Style16(color: ColorManager.black700),
+                    ),
+                    SizedBox(height:8.h),
+                    Row(
+                      mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text(
+                          "Home Based",
+                          style: getRegular400Style14(color: ColorManager.black300),
+                        ),
+                        IconButton(onPressed:(){}, icon:Icon(Icons.keyboard_arrow_down,size:22.sp,))
+                      ],
+                    ),
+                    SizedBox(height:8.h),
+                    Container(
+                      decoration:BoxDecoration(
+                        borderRadius:BorderRadius.circular(12.r),
+                        color:ColorManager.gray
+                      ),
+                      child:Padding(
+                        padding:EdgeInsets.all(12.w),
+                        child: Row(
+                          crossAxisAlignment:CrossAxisAlignment.start,
+                          children: [
+                           Image(image:AssetImage(ImageManager.information),height:16.h,width:16.w,),
+                            SizedBox(width:12.w),
+                            Text(
+                              maxLines:2,
+                              "If you want Home service then added \nTravel fee\$10/Km ",
+                              style: getMedium500Style12(color: ColorManager.black400),
+                            ),
+              
+                          ],
+                        ),
+                      ),
+                    ),
+                    SizedBox(height:20.h),
+                    Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                    SizedBox(height:20.h),
+                    //=========================== packages =====================
+                    Text(
+                      "Packages",
+                      style: getSemiBold600Style16(color: ColorManager.black700),
+                    ),
+                    SizedBox(height:8.h),
+                    GestureDetector(
+                      onTap:(){
+                        Navigator.pushNamed(context, RouteName.packagesScreen);
+                      },
+                      child: Container(
+                        decoration:BoxDecoration(
+                          borderRadius:BorderRadius.circular(16.r),
+                          border:Border.all(width:0.5.w,color:ColorManager.purpleShade),
+                          color:ColorManager.gray
+                        ),
+                        child:Padding(
+                          padding:EdgeInsets.all(12.w),
+                          child: Row(
+                            mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                            children: [
+                           Row(
+                             children: [
+                               Container(
+                                 height:70.h,
+                                 width:70.w,
+                                 decoration:BoxDecoration(
+                                     borderRadius:BorderRadius.circular(10.r),
+                                     image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                 ),
+                               ),
+                               SizedBox(width:10.w),
+                               Column(
+                                 crossAxisAlignment:CrossAxisAlignment.start,
+                                 children: [
+                                   Text(
+                                     "Wedding Photography",
+                                     style: getSemiBold600Style14(color: ColorManager.black700),
+                                   ),
+                                   SizedBox(height:26.h),
+                                   Row(
+                                     children: [
+                                       Image(image:AssetImage(ImageManager.star),height:16.h,width:16.w,),
+                                       Text(
+                                         "4.6",
+                                         style: getSemiBold600Style12(color: ColorManager.black700),
+                                       ),
+                                       Text(
+                                         "(124 Reviews)",
+                                         style: getRegular400Style12(color: ColorManager.black300),
+                                       )  ,
+                                     ],
+                                   ),
+                                 ],
+                               ),
+                             ],
+                           ),
+                              Column(
+                                crossAxisAlignment:CrossAxisAlignment.end,
+                                children: [
+                                  Text(
+                                    "\$100",
+                                    style: getSemiBold600Style18(color: ColorManager.black700),
+                                  ),
+                                  SizedBox(height:26.h),
+                                  Icon(Icons.arrow_forward_ios_rounded,size:16.sp,)
+                                ],
+                              )
+                            ],
                           ),
+                        ),
+                      ),
+                    ),
+                    SizedBox(height:20.h),
+                    Text(
+                      "Working Day",
+                      style: getSemiBold600Style16(color: ColorManager.black700),
+                    ),
+                    SizedBox(height:8.h),
+                    Text(
+                      "Saturday- Sunday",
+                      style: getRegular400Style14(color: ColorManager.black300),
+                    ),
+                    SizedBox(height:20.h),
+                    Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                    SizedBox(height:20.h),
+                    Text(
+                      "Location",
+                      style: getSemiBold600Style16(color: ColorManager.black700),
+                    ),
+                    SizedBox(height:8.h),
+                    Text(
+                      "New York, NY",
+                      style: getRegular400Style14(color: ColorManager.black300),
+                    ),
+                    SizedBox(height:20.h),
+                    Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                    SizedBox(height:20.h),
+                    Text(
+                      "Work Gallery",
+                      style: getSemiBold600Style16(color: ColorManager.black700),
+                    ),
+                    SizedBox(height:8.h),
+                    Column(
+                      crossAxisAlignment:CrossAxisAlignment.start,
+                      children: [
+                       Row(
+                         mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                         children: [
+                           Container(
+                             height:170.h,
+                             width:238.w,
+                             decoration:BoxDecoration(
+                               borderRadius:BorderRadius.circular(10.r),
+                                 image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                             ),
+                           ),
+                           Column(
+                             crossAxisAlignment:CrossAxisAlignment.start,
+                             children: [
+                               Container(
+                                 height:80.h,
+                                 width:87.w,
+                                 decoration:BoxDecoration(
+                                     borderRadius:BorderRadius.circular(10.r),
+                                     image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                 ),
+                               ),
+                               SizedBox(height:10.h),
+                               Container(
+                                 height:80.h,
+                                 width:87.w,
+                                 decoration:BoxDecoration(
+                                     borderRadius:BorderRadius.circular(10.r),
+                                     image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                 ),
+                               ),
+                             ],
+                           )
+                         ],
+                       ),
+                       SizedBox(height:10.h),
+                       Row(
+                         mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                         children: [
+                           Container(
+                             height:130.h,
+                             width:162.w,
+                             decoration:BoxDecoration(
+                                 borderRadius:BorderRadius.circular(10.r),
+                                 image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                             ),
+                           ),
+                           Container(
+                             height:130.h,
+                             width:163.w,
+                             decoration:BoxDecoration(
+                                 borderRadius:BorderRadius.circular(10.r),
+                                 image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                             ),
+                           ),
+                         ],
+                       )
+                      ],
+                    ),
+                    SizedBox(height:20.h),
+                    Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
+                    SizedBox(height:20.h),
+                    Align(
+                      alignment:Alignment.centerRight,
+                      child: Container(
+                        decoration:BoxDecoration(
+                          borderRadius:BorderRadius.circular(100.r),
+                          border:Border.all(width:0.5.w,color:ColorManager.normal200),
+                          color:ColorManager.white
+                        ),
+                        child:Padding(
+                          padding:EdgeInsets.all(10.w),
+                          child: Row(
+                            mainAxisSize:MainAxisSize.min,
+                            children: [
+                              Image(image:AssetImage(ImageManager.chatQuestion),height:20.h,width:20.w,),
+                              SizedBox(width:8.w),
+                              Text(
+                                "Do you have any\nquestion?",
+                                style: getSemiBold600Style12(color: ColorManager.black400),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
+                    SizedBox(height:20.h),
 
-                        ],
-                      ),
-                    ),
-                  ),
-                  SizedBox(height:20.h),
-                  Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
-                  SizedBox(height:20.h),
-                ],
+                  ],
+                ),
               ),
-            )
-
           ],
         ),
       ),

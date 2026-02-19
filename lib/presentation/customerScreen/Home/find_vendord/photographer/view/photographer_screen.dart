@@ -19,19 +19,7 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
 
   //========================= tabVar title =================
   List<String>tabVarTitle =["All","Portrait","Event","Branding"];
-  //===================== Photographer image ======================
-  List<String>photographerImage=[
-    ImageManager.photographerImg,
-    ImageManager.photographerImg1,
-    ImageManager.photographerImg2,
-    ImageManager.photographerImg3,
-  ];
-  List<String>photographerTitle=[
-    "Jose Villa (CA)",
-    "Peter Lindbergh",
-    "Amy & Stuart Photography",
-    "Amy & Stuart Photography",
-  ];
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -128,7 +116,7 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
               //================ if tebVar "all" select ===================
               if(selectedIndex==0)
               ListView.builder(
-                itemCount:photographerImage.length,
+                itemCount:7,
                   shrinkWrap:true,
                   physics:NeverScrollableScrollPhysics(),
                   itemBuilder:(context,index){
@@ -136,8 +124,7 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
                     padding:EdgeInsets.only(top:12.w),
                     child: GestureDetector(
                       onTap:(){
-                        index==0?
-                        Navigator.pushNamed(context, RouteName.photographerDetailsScreen):SizedBox.shrink();
+                        Navigator.pushNamed(context, RouteName.photographerDetailsScreen);
                       },
                       child: Container(
                       decoration:BoxDecoration(
@@ -154,7 +141,8 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
                               height:180.h,
                               width:double.maxFinite,
                               decoration:BoxDecoration(
-                                  image:DecorationImage(image:AssetImage(photographerImage[index]),fit:BoxFit.fill)
+                                borderRadius:BorderRadius.circular(8.r),
+                                  image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
                               ),
                               child: Padding(
                                 padding: EdgeInsets.all(8.w),
@@ -208,7 +196,7 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
                                 crossAxisAlignment:CrossAxisAlignment.start,
                                 children: [
                                   Text(
-                                    photographerTitle[index],
+                                    "Jose Villa (CA)",
                                     style: getSemiBold600Style16(color: ColorManager.black500),
                                   ),
                                   SizedBox(height:4.h),
