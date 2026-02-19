@@ -1,8 +1,10 @@
+import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
 import 'package:david_nlm_orderid/core/widgets/custom_dropdown_button.dart';
 import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
@@ -25,30 +27,30 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
     "Audio Services","Event Planner","Decorator / Stylist","Catering","Live Entertainment",
     "Bartending","Equipment Rentals","Event Rentals","Beauty Rentals","Luxury Rentals","Fashion Rentals"
   ];
-  List<String>image=[
-    ImageManager.photographer,
-    ImageManager.food,
-    ImageManager.hair,
-    ImageManager.nail,
-    ImageManager.makeup,
-    ImageManager.lash,
-    ImageManager.shin,
-    ImageManager.graph,
-    ImageManager.permanent,
-    ImageManager.dj,
-    ImageManager.video,
-    ImageManager.content,
-    ImageManager.audio,
-    ImageManager.event,
-    ImageManager.decorator,
-   ImageManager.catering,
-    ImageManager.live,
-    ImageManager.bar,
-    ImageManager.equipment,
-    ImageManager.event2,
-    ImageManager.beauty,
-    ImageManager.luxury,
-    ImageManager.fashion,
+  List<String>icon=[
+   IconManager.photo,
+   IconManager.food2,
+   IconManager.hair,
+   IconManager.nail,
+   IconManager.makeup,
+   IconManager.lash,
+   IconManager.skin,
+   IconManager.graphis,
+   IconManager.permanent,
+   IconManager.dj,
+   IconManager.video,
+   IconManager.content,
+   IconManager.audio,
+   IconManager.event1,
+   IconManager.decorator,
+   IconManager.catering,
+   IconManager.live,
+   IconManager.bar,
+   IconManager.equipment,
+   IconManager.event3,
+   IconManager.beautyRentals,
+   IconManager.luxury,
+   IconManager.fashion,
   ];
   @override
   Widget build(BuildContext context) {
@@ -90,19 +92,27 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                     children: [
                       GestureDetector(
                         onTap: () {},
-                        child: Image(
-                          image: AssetImage(ImageManager.preference),
-                          height: 20.h,
-                          width: 20.w,
+                        child:  SvgPicture.asset(
+                          IconManager.preference,
+                          height:20,
+                          width:20,
+                          colorFilter: ColorFilter.mode(
+                            ColorManager.black200,
+                            BlendMode.srcIn,
+                          ),
                         ),
                       ),
                       SizedBox(width: 12.w),
                       GestureDetector(
                         onTap: () {},
-                        child: Image(
-                          image: AssetImage(ImageManager.album),
-                          height: 20.h,
-                          width: 20.w,
+                        child: SvgPicture.asset(
+                          IconManager.album,
+                          height:20,
+                          width:20,
+                          colorFilter: ColorFilter.mode(
+                            ColorManager.black200,
+                            BlendMode.srcIn,
+                          ),
                         ),
                       ),
                     ],
@@ -114,7 +124,7 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
               GridView.builder(
                 shrinkWrap: true,
                 physics: NeverScrollableScrollPhysics(),
-                itemCount:image.length,
+                itemCount:icon.length,
                 gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                   crossAxisCount: 2,
                   crossAxisSpacing: 10.w,
@@ -144,13 +154,14 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                         ),
                         child: Row(
                           children: [
-                            Image(
-                              image: AssetImage(image[index]),
-                              height: 18.h,
-                              width: 18.w,
-                              color: selection
-                                  ? ColorManager.white
-                                  : ColorManager.black700,
+                            SvgPicture.asset(
+                              icon[index],
+                              height: 16,
+                              width: 16,
+                              colorFilter: ColorFilter.mode(
+                                selection ? ColorManager.white : ColorManager.black700,
+                                BlendMode.srcIn,
+                              ),
                             ),
                             SizedBox(width: 6.w),
                             Flexible(
@@ -180,7 +191,15 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                 hintText:"Enter your location",
                 prefixIcon:Padding(
                   padding:EdgeInsets.all(10.w),
-                  child: Image(image:AssetImage(ImageManager.location1),height:20.h,width:14.w,color:ColorManager.black200,),
+                  child:SvgPicture.asset(
+                    IconManager.location,
+                    height: 12,
+                    width: 14,
+                    colorFilter: ColorFilter.mode(
+                       ColorManager.black200,
+                      BlendMode.srcIn,
+                    ),
+                  ),
                 ),
               ),
               SizedBox(height:16.h),
@@ -193,7 +212,16 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                 hintText:"12/28/2025",
                 prefixIcon: Padding(
                   padding:EdgeInsets.all(10.w),
-                  child: Image(image:AssetImage(ImageManager.calendar),height:24.h,width:24.w,color:ColorManager.black200,),
+                  child:
+                  SvgPicture.asset(
+                    IconManager.calendar,
+                    height:24,
+                    width:24,
+                    colorFilter: ColorFilter.mode(
+                       ColorManager.black200,
+                      BlendMode.srcIn,
+                    ),
+                  ),
                 ),
               ),
               SizedBox(height:16.h),

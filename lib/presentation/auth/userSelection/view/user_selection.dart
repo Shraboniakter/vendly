@@ -3,8 +3,10 @@ import 'package:david_nlm_orderid/core/widgets/custom_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 
 import '../../../../core/constansts/color_manger.dart';
+import '../../../../core/constansts/icon_manager.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
 import '../../../../core/widgets/primary_button.dart';
@@ -77,14 +79,36 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                             ),
                             child: Row(
                               children: [
-                                Image(
-                                  image: AssetImage(
-                                    selection
-                                        ? ImageManager.checkbox
-                                        : ImageManager.checkbox1,
+                                selection?
+                              Container(
+                                height:24.h,
+                                width:24.w,
+                                decoration:BoxDecoration(
+                                  shape:BoxShape.circle,
+                                  color:ColorManager.purpleShade
+                                ),
+                                child:Padding(
+                                  padding:EdgeInsets.all(5.w),
+                                  child: Center(
+                                    child: SvgPicture.asset(
+                                      IconManager.check,
+                                      height:14,
+                                      width:14,
+                                      colorFilter: ColorFilter.mode(
+                                        ColorManager.white,
+                                        BlendMode.srcIn,
+                                      ),
+                                    ),
                                   ),
-                                  height: 24.h,
-                                  width: 24.w,
+                                ),
+                              ):Container(
+                                  height:24.h,
+                                  width:24.w,
+                                  decoration:BoxDecoration(
+                                      shape:BoxShape.circle,
+                                      color:Colors.transparent,
+                                    border:Border.all(width:1.w,color:ColorManager.black300)
+                                  ),
                                 ),
                                 SizedBox(width: 10.w),
                                 Text(

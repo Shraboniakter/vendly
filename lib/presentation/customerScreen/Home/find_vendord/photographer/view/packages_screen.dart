@@ -1,9 +1,11 @@
 import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 import '../../../../../../core/constansts/color_manger.dart';
+import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
@@ -112,8 +114,11 @@ class _PackagesScreenState extends State<PackagesScreen> {
                      Expanded(
                        child: Row(
                          children: [
-                           Image(image:AssetImage(ImageManager.star),height:16.h,width:16.w,),
-                          // SizedBox(width:4.w),
+                           SvgPicture.asset(
+                             IconManager.star,
+                             height:16,
+                             width:16,
+                           ),                          // SizedBox(width:4.w),
                            Text(
                              "4.6",
                              style: getSemiBold600Style12(color: ColorManager.black700),
@@ -194,8 +199,15 @@ class _PackagesScreenState extends State<PackagesScreen> {
                                    style: getSemiBold600Style16(color: ColorManager.black700),
                                  ),
                                  SizedBox(width:6.w),
-                                 Image(image:AssetImage(ImageManager.information),height:16.h,width:16.w,)
-                               ],
+                                 SvgPicture.asset(
+                                   IconManager.information,
+                                   height:16,
+                                   width:16,
+                                   colorFilter: ColorFilter.mode(
+                                     ColorManager.purpleShade,
+                                     BlendMode.srcIn,
+                                   ),
+                                 ),                               ],
                              ),
                            ],
                          ),
@@ -231,7 +243,24 @@ class _PackagesScreenState extends State<PackagesScreen> {
                        child: Row(
                          mainAxisSize:MainAxisSize.min,
                          children: [
-                           Image(image:AssetImage(ImageManager.chatQuestion),height:20.h,width:20.w,),
+                           Container(
+                             decoration:BoxDecoration(
+                                 shape:BoxShape.circle,
+                                 color:ColorManager.purpleShade
+                             ),
+                             child: Padding(
+                               padding:EdgeInsets.all(8.w),
+                               child: SvgPicture.asset(
+                                 IconManager.chat1,
+                                 height:20,
+                                 width:20,
+                                 colorFilter: ColorFilter.mode(
+                                   ColorManager.white,
+                                   BlendMode.srcIn,
+                                 ),
+                               ),
+                             ),
+                           ),
                            SizedBox(width:8.w),
                            Text(
                              "Do you have any\nquestion?",
