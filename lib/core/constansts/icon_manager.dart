@@ -57,4 +57,5 @@ class IconManager {
   static String clock = '$baseUrl/clock-01 (1).svg';
   static String date = '$baseUrl/date.svg';
   static String discount = '$baseUrl/discount-shape.svg';
+  static String checkmark = '$baseUrl/checkmark.svg';
 }

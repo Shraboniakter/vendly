@@ -75,6 +75,28 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const PhotographerBookingDetails(),);
       case RouteName.photographerInformationScreen:
         return MaterialPageRoute(builder: (_) => const PhotographerInformationScreen(),);
+      case RouteName.graphicDesignerScreen:
+        return MaterialPageRoute(builder: (_) => const GraphicDesignerScreen(),);
+      case RouteName.graphicDesignerDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const GraphicDesignerDetailsScreen(),);
+      case RouteName.graphicSpecialtiesScreen:
+        return MaterialPageRoute(builder: (_) => const GraphicSpecialtiesScreen(),);
+      case RouteName.graphicBookingScreen:
+        return MaterialPageRoute(builder: (_) => const GraphicBookingScreen(),);
+      case RouteName.graphicInformationScreen:
+        return MaterialPageRoute(builder: (_) => const GraphicInformationScreen(),);
+      case RouteName.eventPlannerScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerScreen(),);
+      case RouteName.eventPlannerDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerDetailsScreen(),);
+      case RouteName.eventPlannerSpecialties:
+        return MaterialPageRoute(builder: (_) => const EventPlannerSpecialties(),);
+      case RouteName.eventCalendarScreen:
+        return MaterialPageRoute(builder: (_) => const EventCalendarScreen(),);
+      case RouteName.eventPlannerBookingScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerBookingScreen(),);
+      case RouteName.eventPlannerInformationScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerInformationScreen(),);
 
       default:
         return unDefineRoute();

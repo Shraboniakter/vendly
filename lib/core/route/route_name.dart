@@ -35,5 +35,16 @@ class RouteName {
   static const String djOrderInformationScreen = "/DjOrderInformationScreen";
   static const String photographerBookingDetails = "/PhotographerBookingDetails";
   static const String photographerInformationScreen = "/PhotographerInformationScreen";
+  static const String graphicDesignerScreen = "/GraphicDesignerScreen";
+  static const String graphicDesignerDetailsScreen = "/GraphicDesignerDetailsScreen";
+  static const String graphicSpecialtiesScreen = "/GraphicSpecialtiesScreen";
+  static const String graphicBookingScreen = "/GraphicBookingScreen";
+  static const String graphicInformationScreen = "/GraphicInformationScreen";
+  static const String eventPlannerScreen = "/EventPlannerScreen";
+  static const String eventPlannerDetailsScreen = "/EventPlannerDetailsScreen";
+  static const String eventPlannerSpecialties = "/EventPlannerSpecialties";
+  static const String eventCalendarScreen = "/EventCalendarScreen";
+  static const String eventPlannerBookingScreen = "/EventPlannerBookingScreen";
+  static const String eventPlannerInformationScreen = "/EventPlannerInformationScreen";
 
 }
