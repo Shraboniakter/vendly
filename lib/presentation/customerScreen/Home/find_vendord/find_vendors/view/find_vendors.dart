@@ -138,7 +138,9 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                       ref.read(findVendorsSelection.notifier).state = index;
                      index==0? Navigator.pushNamed(context, RouteName.photographerScreen):
                      index==4? Navigator.pushNamed(context, RouteName.makeupArtistScreen):
+                     index==7? Navigator.pushNamed(context, RouteName.graphicDesignerScreen):
                      index==9? Navigator.pushNamed(context, RouteName.djScreen):
+                     index==13? Navigator.pushNamed(context, RouteName.eventPlannerScreen):
                      index==19? Navigator.pushNamed(context, RouteName.eventRentalsScreen):SizedBox.shrink();
 
                     },
