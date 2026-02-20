@@ -103,7 +103,7 @@ class _CustomerBottomNavScreenState
       case 1:
         return ImageManager.message;
       case 2:
-        return ImageManager.booking1;
+        return ImageManager.booking;
       case 3:
         return ImageManager.more;
       default:

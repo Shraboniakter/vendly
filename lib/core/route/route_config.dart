@@ -47,6 +47,34 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const MakeupPackage(),);
        case RouteName.calendarScreen:
         return MaterialPageRoute(builder: (_) => const CalendarScreen(),);
+       case RouteName.makeupBookingDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const MakeupBookingDetailsScreen(),);
+       case RouteName.makeupBookingInformationScreen:
+        return MaterialPageRoute(builder: (_) => const MakeupBookingInformationScreen(),);
+      case RouteName.djScreen:
+        return MaterialPageRoute(builder: (_) => const DjScreen(),);
+      case RouteName.eventRentalsScreen:
+        return MaterialPageRoute(builder: (_) => const EventRentalsScreen(),);
+      case RouteName.djDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const DjDetailsScreen(),);
+      case RouteName.eventRentalsDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const EventRentalsDetailsScreen(),);
+       case RouteName.eventRentalsSpecialtiesScreen:
+        return MaterialPageRoute(builder: (_) => const EventRentalsSpecialtiesScreen(),);
+      case RouteName.djSpecialtiesScreen:
+        return MaterialPageRoute(builder: (_) => const DjSpecialtiesScreen(),);
+       case RouteName.eventRentalsBookingDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const EventRentalsBookingDetailsScreen(),);
+       case RouteName.djBookingDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const DjBookingDetailsScreen(),);
+      case RouteName.eventRentalsOrderInformationScreen:
+        return MaterialPageRoute(builder: (_) => const EventRentalsOrderInformationScreen(),);
+      case RouteName.djOrderInformationScreen:
+        return MaterialPageRoute(builder: (_) => const DjOrderInformationScreen(),);
+      case RouteName.photographerBookingDetails:
+        return MaterialPageRoute(builder: (_) => const PhotographerBookingDetails(),);
+      case RouteName.photographerInformationScreen:
+        return MaterialPageRoute(builder: (_) => const PhotographerInformationScreen(),);
 
       default:
         return unDefineRoute();

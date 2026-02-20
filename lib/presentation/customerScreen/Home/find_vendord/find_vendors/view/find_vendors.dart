@@ -137,7 +137,9 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                     onTap: () {
                       ref.read(findVendorsSelection.notifier).state = index;
                      index==0? Navigator.pushNamed(context, RouteName.photographerScreen):
-                     index==4? Navigator.pushNamed(context, RouteName.makeupArtistScreen):SizedBox.shrink();
+                     index==4? Navigator.pushNamed(context, RouteName.makeupArtistScreen):
+                     index==9? Navigator.pushNamed(context, RouteName.djScreen):
+                     index==19? Navigator.pushNamed(context, RouteName.eventRentalsScreen):SizedBox.shrink();
 
                     },
                     child: Container(
@@ -256,7 +258,9 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
               SizedBox(height:8.h),
               CustomMultiSelectDropdown(items:["Home","Dining","Events" ],hint:"Select a service",),
               SizedBox(height:52.h),
-              PrimaryButton(title:"Find Vendors", onTap:(){}),
+              PrimaryButton(
+                padding:EdgeInsets.symmetric(vertical:16.w),
+                  title:"Find Vendors", onTap:(){}),
             ],
           ),
         ),
