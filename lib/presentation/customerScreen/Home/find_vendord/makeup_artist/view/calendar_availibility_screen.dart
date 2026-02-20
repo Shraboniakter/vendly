@@ -1,9 +1,9 @@
-import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
 import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/resource/style_manager.dart';
+import '../../../../../../core/route/route_name.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
 
 class CalendarScreen extends StatefulWidget {
@@ -36,27 +36,10 @@ class _CalendarScreenState extends State<CalendarScreen> {
         padding:EdgeInsets.all(20.w),
         child: Column(
           children: [
-           Container(
-             width:double.maxFinite,
-             decoration:BoxDecoration(
-               borderRadius:BorderRadius.circular(12.r),
-               color:ColorManager.gray,
-             ),
-             child:Padding(
-               padding:EdgeInsets.all(12.w),
-               child: Row(
-                 children: [
-                   Image(image:AssetImage(IconManager.information),height:16.h,width:16.w),
-                   SizedBox(width:10.w),
-                   Text(
-                     "Vendor is available Sat-Sun only",
-                     style: getSemiBold600Style18(color: ColorManager.black700),
-                   ),
-                 ],
-               ),
-             ),
-           ),
-            PrimaryButton(title:"Continue", onTap:(){})
+            PrimaryButton(title:"Continue", onTap:(){
+              Navigator.pushNamed(context, RouteName.makeupBookingDetailsScreen);
+
+            })
           ],
         ),
       ),

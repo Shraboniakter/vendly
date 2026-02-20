@@ -50,4 +50,11 @@ class IconManager {
   static String check = '$baseUrl/check.svg';
   static String notification = '$baseUrl/notification-02.svg';
   static String chat1 = '$baseUrl/chat-question-01.svg';
+  static String imageUpload = '$baseUrl/image-upload.svg';
+  static String box1 = '$baseUrl/box1.svg';
+  static String vendor = '$baseUrl/shop-location.svg';
+  static String type = '$baseUrl/grid-minus.svg';
+  static String clock = '$baseUrl/clock-01 (1).svg';
+  static String date = '$baseUrl/date.svg';
+  static String discount = '$baseUrl/discount-shape.svg';
 }

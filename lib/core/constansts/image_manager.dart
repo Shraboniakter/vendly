@@ -11,8 +11,7 @@ class ImageManager {
   static const String currentLocation = '$baseUrl/Current Location Button.png';
   static const String home = '$baseUrl/Vector (5).png';
   static const String message = '$baseUrl/message-02.png';
-  static const String booking = '$baseUrl/booking.svg';
-  static const String booking1 = '$baseUrl/booking.svg';
+  static const String booking = '$baseUrl/booking.png';
   static const String more = '$baseUrl/more-vertical.png';
   static const String onBoarding1 = '$baseUrl/wedding.jpg';
   static const String onBoarding2 = '$baseUrl/romantic.jpg';

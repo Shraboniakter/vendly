@@ -74,13 +74,13 @@ class CustomFromField extends StatelessWidget {
             enabledBorder ??
             OutlineInputBorder(
               borderRadius: BorderRadius.circular(24.r),
-              borderSide: BorderSide(color: ColorManager.normal25),
+              borderSide: BorderSide(color: ColorManager.black4),
             ),
         focusedBorder:
             focusedBorder ??
             OutlineInputBorder(
               borderRadius: BorderRadius.circular(24.r),
-              borderSide: BorderSide(color: ColorManager.normal25, width: 1.5),
+              borderSide: BorderSide(color: ColorManager.black4, width: 1.5),
             ),
         errorBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(24.r),

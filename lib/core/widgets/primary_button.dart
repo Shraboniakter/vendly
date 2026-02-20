@@ -40,7 +40,7 @@ class PrimaryButton extends StatelessWidget {
 
         // padding ?? EdgeInsets.symmetric(horizontal: 12.w, vertical: 4.h),
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(borderRadius ?? 100.r),
+          borderRadius: BorderRadius.circular(borderRadius ?? 24.r),
           //  color: containerColor ?? ColorManager.whiteColor,
           gradient: LinearGradient(
             colors: [

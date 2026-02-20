@@ -3,7 +3,6 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
-import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
@@ -139,7 +138,7 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
                       child: Container(
                       decoration:BoxDecoration(
                           borderRadius:BorderRadius.circular(12.r),
-                          border:Border.all(width:0.5.w,color:ColorManager.black50),
+                          border:Border.all(width:1.w,color:ColorManager.black50),
                           color:ColorManager.white
                       ),
                       child:Padding(

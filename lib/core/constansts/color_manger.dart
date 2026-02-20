@@ -38,6 +38,7 @@ class ColorManager {
   static const Color purpleShade1 = Color(0xff8F6CFD);  
   static const Color purpleShade2 = Color(0xff8E5EF3);
   static const Color black700 = Color(0xff070707);
+  static const Color black100 = Color(0xffD2D2D5);
   static const Color black300 = Color(0xff777980);
   static const Color normal25 = Color(0xffF6F8FA);
   static const Color normal200 = Color(0xffEAECF0);
@@ -46,8 +47,10 @@ class ColorManager {
   static const Color black50 = Color(0xffE9E9EA);
   static const Color gray = Color(0xffF6F8FA);
   static const Color black2 = Color(0x05000000);
+  static const Color black4 = Color(0x0A000000);
   static const Color black6 = Color(0x0F000000);
   static const Color black400 = Color(0xff4A4C56);
   static const Color lightGray = Color(0xffD9D9D9);
   static const Color black500 = Color(0xff1D1F2C);
+  static const Color additional = Color(0xffE3E7EC);
 }

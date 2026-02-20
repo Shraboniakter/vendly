@@ -21,5 +21,19 @@ class RouteName {
   static const String makeupArtistDetailsScreen = "/MakeupArtistDetailsScreen";
   static const String makeupPackage = "/MakeupPackage";
   static const String calendarScreen = "/CalendarScreen";
+  static const String makeupBookingDetailsScreen = "/MakeupBookingDetailsScreen";
+  static const String makeupBookingInformationScreen = "/MakeupBookingInformationScreen";
+  static const String djScreen = "/DjScreen";
+  static const String eventRentalsScreen = "/EventRentalsScreen";
+  static const String djDetailsScreen = "/DjDetailsScreen";
+  static const String eventRentalsDetailsScreen = "/eventRentalsDetailsScreen";
+  static const String eventRentalsSpecialtiesScreen = "/EventRentalsSpecialtiesScreen";
+  static const String djSpecialtiesScreen = "/DjSpecialtiesScreen";
+  static const String eventRentalsBookingDetailsScreen = "/EventRentalsBookingDetailsScreen";
+  static const String djBookingDetailsScreen = "/DjBookingDetailsScreen";
+  static const String eventRentalsOrderInformationScreen = "/EventRentalsOrderInformationScreen";
+  static const String djOrderInformationScreen = "/DjOrderInformationScreen";
+  static const String photographerBookingDetails = "/PhotographerBookingDetails";
+  static const String photographerInformationScreen = "/PhotographerInformationScreen";
 
 }
