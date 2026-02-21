@@ -7,6 +7,7 @@ import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
 import '../../../../../../core/widgets/custom_text_field.dart';
 import '../../../../../../core/widgets/primary_button.dart';
+import '../../widgets/payment.dart';
 
 class PhotographerInformationScreen extends StatefulWidget {
   const PhotographerInformationScreen({super.key});
@@ -309,8 +310,19 @@ class _PhotographerInformationScreenState extends State<PhotographerInformationS
             ),
             SizedBox(height: 24.h),
             PrimaryButton(
-                padding:EdgeInsets.symmetric(vertical:16.w),
-                title:"Add Card", onTap:(){}),
+              padding: EdgeInsets.symmetric(vertical: 16.w),
+              title: "Add Card",
+              onTap: () {
+                showModalBottomSheet(
+                  context: context,
+                  isScrollControlled: true,
+                  backgroundColor: Colors.transparent,
+                  builder: (_) => SingleChildScrollView(
+                    child: Payment(),
+                  ),
+                );
+              },
+            ),
             SizedBox(height: 24.h),
           ],
         ),

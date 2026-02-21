@@ -10,6 +10,7 @@ import '../../presentation/auth/signUp/view/email_verification.dart';
 import '../../presentation/auth/signUp/view/new_password_screen.dart';
 import '../../presentation/auth/signUp/view/sign_up_screen.dart';
 import '../../presentation/auth/userSelection/view/user_selection.dart';
+import '../../presentation/customerScreen/Home/find_vendord/agreemeent/view/agreement_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dJ_order_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_booking_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_details_screen.dart';
@@ -64,6 +65,7 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
+import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
 import '../../presentation/onboarding/view/onboarding_screen.dart';
 import '../../presentation/splash/view/splash_screen.dart';
 import 'route_name.dart';

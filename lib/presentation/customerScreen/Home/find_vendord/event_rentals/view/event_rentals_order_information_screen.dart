@@ -8,6 +8,7 @@ import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
 import '../../../../../../core/widgets/custom_text_field.dart';
 import '../../../../../../core/widgets/primary_button.dart';
+import '../../widgets/payment.dart';
 
 class EventRentalsOrderInformationScreen extends StatefulWidget {
   const EventRentalsOrderInformationScreen({super.key});
@@ -292,7 +293,16 @@ class _EventRentalsOrderInformationScreenState extends State<EventRentalsOrderIn
             SizedBox(height: 24.h),
             PrimaryButton(
                 padding:EdgeInsets.symmetric(vertical:16.w),
-                title:"Add Card", onTap:(){}),
+                title:"Add Card", onTap:(){
+              showModalBottomSheet(
+                context: context,
+                isScrollControlled: true,
+                backgroundColor: Colors.transparent,
+                builder: (_) => SingleChildScrollView(
+                  child: Payment(),
+                ),
+              );
+            }),
             SizedBox(height: 24.h),
           ],
         ),

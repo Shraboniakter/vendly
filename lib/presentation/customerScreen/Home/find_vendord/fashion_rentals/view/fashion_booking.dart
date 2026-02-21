@@ -166,7 +166,7 @@ class _FashionBookingState extends State<FashionBooking> {
                 color:ColorManager.gray,
               ),
               child:Padding(
-                padding:EdgeInsets.all(12.w),
+                padding:EdgeInsets.only(top:12.w,right:12.w,bottom:12.w),
                 child: Column(
                   crossAxisAlignment:CrossAxisAlignment.start,
                   children: [

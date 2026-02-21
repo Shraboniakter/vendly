@@ -3,8 +3,9 @@ import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../resource/style_manager.dart';
 import 'dart:ui';
+import '../../../../../core/resource/style_manager.dart';
+import '../../../../../core/route/route_name.dart';
 
 class RequestDialog extends StatelessWidget {
  const RequestDialog({super.key,});
@@ -17,6 +18,8 @@ class RequestDialog extends StatelessWidget {
         backgroundColor: Colors.transparent,
         insetPadding: EdgeInsets.symmetric(horizontal: 20.w),
         child: Container(
+          height:524.h,
+          width:335.w,
           decoration:BoxDecoration(
             borderRadius:BorderRadius.circular(16.r),
             color:ColorManager.white,
@@ -25,6 +28,7 @@ class RequestDialog extends StatelessWidget {
             padding:EdgeInsets.symmetric(horizontal:23.w,vertical:20.w),
             child: Column(
               crossAxisAlignment:CrossAxisAlignment.center,
+              mainAxisAlignment:MainAxisAlignment.center,
               children: [
                 Image(image:AssetImage(ImageManager.success),height:150.h,width:150.w,),
                 SizedBox(height:40.h),
@@ -40,23 +44,30 @@ class RequestDialog extends StatelessWidget {
                 ),
                 SizedBox(height:24.h),
                 PrimaryButton(
-                  padding:EdgeInsets.symmetric(vertical:16.w), title:"Go Back to Home", onTap:(){}),
+                  padding:EdgeInsets.symmetric(vertical:16.w), title:"Go Back to Home", onTap:(){
+                  Navigator.pushNamed(context, RouteName.agreementScreen);
+                }),
                 SizedBox(height:24.h),
-                Container(
-                  alignment:Alignment.center,
-                  height:50.h,
-                  width:double.maxFinite,
-                  decoration:BoxDecoration(
-                    borderRadius:BorderRadius.circular(99.r),
-                    color:ColorManager.white,
-                    border:Border.all(width:1.w,color:ColorManager.purpleShade)
+                GestureDetector(
+                  onTap:(){
+                    Navigator.pop(context);
+                  },
+                  child: Container(
+                    alignment:Alignment.center,
+                    height:50.h,
+                    width:double.maxFinite,
+                    decoration:BoxDecoration(
+                      borderRadius:BorderRadius.circular(99.r),
+                      color:ColorManager.white,
+                      border:Border.all(width:1.w,color:ColorManager.purpleShade)
+                    ),
+                    child:Text(
+                      textAlign:TextAlign.center,
+                      "Send Vendor Message",
+                      style: getMedium500Style16(color: ColorManager.purpleShade),
+                    ),
+
                   ),
-                  child:Text(
-                    textAlign:TextAlign.center,
-                    "Send Vendor Message",
-                    style: getMedium500Style16(color: ColorManager.purpleShade),
-                  ),
-        
                 )
               ],
             ),

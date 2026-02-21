@@ -181,22 +181,24 @@ class _LuxuryBookingState extends State<LuxuryBooking> {
                       mainAxisSize:MainAxisSize.min,
                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
                       children: [
-                        Row(
-                          children: [
-                            Checkbox(
-                              value: soundChecked,
-                              activeColor: ColorManager.purpleShade,
-                              onChanged: (value) {
-                                setState(() {
-                                  soundChecked = value!;
-                                });
-                              },
-                            ),
-                            Text(
-                              "Premium Sound Upgrade",
-                              style: getRegular400Style16(color: ColorManager.black700),
-                            ),
-                          ],
+                        Flexible(
+                          child: Row(
+                            children: [
+                              Checkbox(
+                                value: soundChecked,
+                                activeColor: ColorManager.purpleShade,
+                                onChanged: (value) {
+                                  setState(() {
+                                    soundChecked = value!;
+                                  });
+                                },
+                              ),
+                              Text(
+                                "Premium Sound Upgrade",
+                                style: getRegular400Style16(color: ColorManager.black700),
+                              ),
+                            ],
+                          ),
                         ),
                         Text(
                           "+\$1.00",

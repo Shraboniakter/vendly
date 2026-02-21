@@ -8,6 +8,7 @@ import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
 import '../../../../../../core/widgets/custom_text_field.dart';
 import '../../../../../../core/widgets/primary_button.dart';
+import '../../widgets/payment.dart';
 
 class FashionInformation extends StatefulWidget {
   const FashionInformation({super.key});
@@ -142,13 +143,16 @@ class _FashionInformationState extends State<FashionInformation> {
                         color:ColorManager.gray,
                       ),
                       child:Padding(
-                        padding:EdgeInsets.all(12.w),
+                        padding:EdgeInsets.only(top:12.w,right:12.w,bottom:12.w),
                         child: Column(
                           crossAxisAlignment:CrossAxisAlignment.start,
                           children: [
-                            Text(
-                              "Your side choice",
-                              style: getSemiBold600Style16(color: ColorManager.black700),
+                            Padding(
+                              padding:EdgeInsets.only(left: 12.w),
+                              child: Text(
+                                "Your side choice",
+                                style: getSemiBold600Style16(color: ColorManager.black700),
+                              ),
                             ),
                             Row(
                               mainAxisAlignment:MainAxisAlignment.spaceBetween,
@@ -372,7 +376,16 @@ class _FashionInformationState extends State<FashionInformation> {
             SizedBox(height: 24.h),
             PrimaryButton(
                 padding:EdgeInsets.symmetric(vertical:16.w),
-                title:"Add Card", onTap:(){}),
+                title:"Add Card", onTap:(){
+              showModalBottomSheet(
+                context: context,
+                isScrollControlled: true,
+                backgroundColor: Colors.transparent,
+                builder: (_) => SingleChildScrollView(
+                  child: Payment(),
+                ),
+              );
+            }),
             SizedBox(height: 24.h),
           ],
         ),

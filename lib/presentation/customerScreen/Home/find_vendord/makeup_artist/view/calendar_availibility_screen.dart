@@ -14,6 +14,7 @@ class CalendarScreen extends StatefulWidget {
 }
 
 class _CalendarScreenState extends State<CalendarScreen> {
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -36,6 +37,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
         padding:EdgeInsets.all(20.w),
         child: Column(
           children: [
+
             PrimaryButton(title:"Continue", onTap:(){
               Navigator.pushNamed(context, RouteName.makeupBookingDetailsScreen);
 
