@@ -53,4 +53,5 @@ class ColorManager {
   static const Color lightGray = Color(0xffD9D9D9);
   static const Color black500 = Color(0xff1D1F2C);
   static const Color additional = Color(0xffE3E7EC);
+  static const Color blackSeco = Color(0xff797979);
 }

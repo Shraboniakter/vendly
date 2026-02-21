@@ -105,13 +105,14 @@ class _MakeupPackageState extends State<MakeupPackage> {
                       Row(
                         children: [
                           Text(
-                            "Wedding Bridal Makeup",
+                            "Velvet Glow Parlor",
                             style: getSemiBold600Style18(color: ColorManager.black700),
                           ),
                         ],
                       ),
                       Expanded(
                         child: Row(
+                          mainAxisSize:MainAxisSize.min,
                           children: [
                             SvgPicture.asset(
                               IconManager.star,

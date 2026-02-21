@@ -1,5 +1,6 @@
 import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
 import 'package:david_nlm_orderid/core/widgets/custom_dropdown_button.dart';
+import 'package:david_nlm_orderid/core/widgets/custom_text_field2.dart';
 import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -78,7 +79,7 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
           child: Column(
             crossAxisAlignment:CrossAxisAlignment.start,
             children: [
-              CustomFromField(
+              CustomFromField2(
                 hintText: 'Search service & locations',
                 prefixIcon: Icon(
                   Icons.search,
@@ -141,7 +142,10 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                      index==7? Navigator.pushNamed(context, RouteName.graphicDesignerScreen):
                      index==9? Navigator.pushNamed(context, RouteName.djScreen):
                      index==13? Navigator.pushNamed(context, RouteName.eventPlannerScreen):
-                     index==19? Navigator.pushNamed(context, RouteName.eventRentalsScreen):SizedBox.shrink();
+                     index==18? Navigator.pushNamed(context, RouteName.equipmentRentalsScreen):
+                     index==19? Navigator.pushNamed(context, RouteName.eventRentalsScreen):
+                     index==21? Navigator.pushNamed(context, RouteName.luxuryScreen):
+                     index==22? Navigator.pushNamed(context, RouteName.fashionRentalsScreen):SizedBox.shrink();
 
                     },
                     child: Container(
