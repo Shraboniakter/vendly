@@ -46,5 +46,25 @@ class RouteName {
   static const String eventCalendarScreen = "/EventCalendarScreen";
   static const String eventPlannerBookingScreen = "/EventPlannerBookingScreen";
   static const String eventPlannerInformationScreen = "/EventPlannerInformationScreen";
+  static const String equipmentRentalsScreen = "/EquipmentRentalsScreen";
+  static const String equipmentDetailsScreen = "/EquipmentDetailsScreen";
+  static const String equipmentPackagesScreen = "/EquipmentPackagesScreen";
+  static const String equipmentBookingScreen = "/EquipmentBookingScreen";
+  static const String equipmentInformation = "/EquipmentInformation";
+  static const String luxuryScreen = "/LuxuryScreen";
+  static const String luxuryDetails = "/LuxuryDetails";
+  static const String luxuryPackages = "/LuxuryPackages";
+  static const String luxuryBooking = "/LuxuryBooking";
+  static const String luxuryInformation = "/LuxuryInformation";
+  static const String fashionRentalsScreen = "/FashionRentalsScreen";
+  static const String fashionDetails = "/FashionDetails";
+  static const String fashionPackages = "/FashionPackages";
+  static const String fashionBooking = "/FashionBooking";
+  static const String fashionInformation = "/FashionInformation";
+  static const String foodScreen = "/FoodScreen";
+  static const String foodDetails = "/FoodDetails";
+  static const String foodSpecialties = "/FoodSpecialties";
+  static const String foodBooking = "/FoodBooking";
+  static const String foodInformation = "/FoodInformation";
 
 }

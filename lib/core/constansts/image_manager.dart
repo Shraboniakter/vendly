@@ -18,5 +18,6 @@ class ImageManager {
   static const String onBoarding3 = '$baseUrl/flowers.jpg';
   static const String onBoarding4 = '$baseUrl/couple.jpg';
   static const String wavy = '$baseUrl/wavy-scene 1.png';
+  static const String image = '$baseUrl/Image (36).png';
 
 }

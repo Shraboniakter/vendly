@@ -97,6 +97,46 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const EventPlannerBookingScreen(),);
       case RouteName.eventPlannerInformationScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerInformationScreen(),);
+      case RouteName.equipmentRentalsScreen:
+        return MaterialPageRoute(builder: (_) => const EquipmentRentalsScreen(),);
+      case RouteName.equipmentDetailsScreen:
+        return MaterialPageRoute(builder: (_) => const EquipmentDetailsScreen(),);
+      case RouteName.equipmentPackagesScreen:
+        return MaterialPageRoute(builder: (_) => const EquipmentPackagesScreen(),);
+      case RouteName.equipmentBookingScreen:
+        return MaterialPageRoute(builder: (_) => const EquipmentBookingScreen(),);
+      case RouteName.equipmentInformation:
+        return MaterialPageRoute(builder: (_) => const EquipmentInformation(),);
+      case RouteName.luxuryScreen:
+        return MaterialPageRoute(builder: (_) => const LuxuryScreen(),);
+      case RouteName.luxuryDetails:
+        return MaterialPageRoute(builder: (_) => const LuxuryDetails(),);
+      case RouteName.luxuryPackages:
+        return MaterialPageRoute(builder: (_) => const LuxuryPackages(),);
+     case RouteName.luxuryBooking:
+        return MaterialPageRoute(builder: (_) => const LuxuryBooking(),);
+      case RouteName.luxuryInformation:
+        return MaterialPageRoute(builder: (_) => const LuxuryInformation(),);
+      case RouteName.fashionRentalsScreen:
+        return MaterialPageRoute(builder: (_) => const FashionRentalsScreen(),);
+      case RouteName.fashionDetails:
+        return MaterialPageRoute(builder: (_) => const FashionDetails(),);
+      case RouteName.fashionPackages:
+        return MaterialPageRoute(builder: (_) => const FashionPackages(),);
+      case RouteName.fashionBooking:
+        return MaterialPageRoute(builder: (_) => const FashionBooking(),);
+      case RouteName.fashionInformation:
+        return MaterialPageRoute(builder: (_) => const FashionInformation(),);
+      case RouteName.foodScreen:
+        return MaterialPageRoute(builder: (_) => const FoodScreen(),);
+      case RouteName.foodDetails:
+        return MaterialPageRoute(builder: (_) => const FoodDetails(),);
+       case RouteName.foodSpecialties:
+        return MaterialPageRoute(builder: (_) => const FoodSpecialties(),);
+      case RouteName.foodBooking:
+        return MaterialPageRoute(builder: (_) => const FoodBooking(),);
+      case RouteName.foodInformation:
+        return MaterialPageRoute(builder: (_) => const FoodInformation(),);
 
       default:
         return unDefineRoute();

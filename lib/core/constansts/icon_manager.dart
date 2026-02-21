@@ -58,4 +58,6 @@ class IconManager {
   static String date = '$baseUrl/date.svg';
   static String discount = '$baseUrl/discount-shape.svg';
   static String checkmark = '$baseUrl/checkmark.svg';
+  static String question = '$baseUrl/question.svg';
+  static String description = '$baseUrl/description.svg';
 }

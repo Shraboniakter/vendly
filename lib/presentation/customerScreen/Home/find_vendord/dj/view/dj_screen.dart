@@ -1,3 +1,4 @@
+import 'package:david_nlm_orderid/core/widgets/custom_text_field2.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
@@ -6,7 +7,6 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
-import '../../../../../../core/widgets/custom_text_field.dart';
 
 class DjScreen extends StatefulWidget {
   const DjScreen({super.key});
@@ -43,7 +43,7 @@ class _DjScreenState extends State<DjScreen> {
           padding: EdgeInsets.all(20.w),
           child: Column(
             children: [
-              CustomFromField(
+              CustomFromField2(
                 prefixIcon: Icon(
                   Icons.search,
                   size: 20.sp,
