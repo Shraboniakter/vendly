@@ -157,10 +157,8 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
                               child: Padding(
                                 padding: EdgeInsets.all(8.w),
                                 child: Row(
-                                  crossAxisAlignment:
-                                  CrossAxisAlignment.start,
-                                  mainAxisAlignment:
-                                  MainAxisAlignment.spaceBetween,
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
                                   children: [
                                     Container(
                                       decoration: BoxDecoration(
@@ -293,7 +291,7 @@ class _PhotographerScreenState extends State<PhotographerScreen> {
                           ],
                         ),
                       ),
-                                      ),
+                      ),
                     ),
                   );
               }),

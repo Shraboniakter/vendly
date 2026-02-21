@@ -137,6 +137,10 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const FoodBooking(),);
       case RouteName.foodInformation:
         return MaterialPageRoute(builder: (_) => const FoodInformation(),);
+      case RouteName.agreementScreen:
+        return MaterialPageRoute(builder: (_) => const AgreementScreen(),);
+     case RouteName.messageChat:
+        return MaterialPageRoute(builder: (_) => const MessageChat(),);
 
       default:
         return unDefineRoute();

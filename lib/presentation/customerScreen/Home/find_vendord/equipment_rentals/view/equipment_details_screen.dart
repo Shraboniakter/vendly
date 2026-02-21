@@ -380,7 +380,6 @@ class _EquipmentDetailsScreenState extends State<EquipmentDetailsScreen> {
                           mainAxisAlignment:MainAxisAlignment.spaceBetween,
                           children: [
                             Row(
-                              mainAxisSize:MainAxisSize.min,
                               children: [
                                 Container(
                                   height:70.h,
@@ -408,7 +407,6 @@ class _EquipmentDetailsScreenState extends State<EquipmentDetailsScreen> {
                               ],
                             ),
                             Column(
-                              mainAxisSize:MainAxisSize.min,
                               crossAxisAlignment:CrossAxisAlignment.end,
                               children: [
                                 Text(

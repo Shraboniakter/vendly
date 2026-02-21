@@ -103,32 +103,28 @@ class _EquipmentPackagesScreenState extends State<EquipmentPackagesScreen> {
                   Row(
                     mainAxisAlignment:MainAxisAlignment.spaceBetween,
                     children: [
+                      Flexible(
+                        child: Text(
+                          "Premium Full Coverage",
+                          style: getSemiBold600Style18(color: ColorManager.black700),
+                        ),
+                      ),
                       Row(
                         children: [
+                          SvgPicture.asset(
+                            IconManager.star,
+                            height:16,
+                            width:16,
+                          ),                            // SizedBox(width:4.w),
                           Text(
-                            "Premium Full Coverage",
-                            style: getSemiBold600Style18(color: ColorManager.black700),
+                            "4.6",
+                            style: getSemiBold600Style12(color: ColorManager.black700),
+                          ),
+                          Text(
+                            "(124 Reviews)",
+                            style: getRegular400Style12(color: ColorManager.black300),
                           ),
                         ],
-                      ),
-                      Expanded(
-                        child: Row(
-                          children: [
-                            SvgPicture.asset(
-                              IconManager.star,
-                              height:16,
-                              width:16,
-                            ),                            // SizedBox(width:4.w),
-                            Text(
-                              "4.6",
-                              style: getSemiBold600Style12(color: ColorManager.black700),
-                            ),
-                            Text(
-                              "(124 Reviews)",
-                              style: getRegular400Style12(color: ColorManager.black300),
-                            ),
-                          ],
-                        ),
                       ),
                     ],
                   ),
@@ -187,10 +183,12 @@ class _EquipmentPackagesScreenState extends State<EquipmentPackagesScreen> {
                             children: [
                               SvgPicture.asset(IconManager.description,height:16.h,width:16.w,),
                               SizedBox(width:3.w),
-                              Text(
-                                textAlign:TextAlign.start,
-                                "Standard stands, cables, and\nsafety setup",
-                                style: getRegular400Style14(color: ColorManager.black400),
+                              Flexible(
+                                child: Text(
+                                  textAlign:TextAlign.start,
+                                  "Standard stands, cables, and safety setup",
+                                  style: getRegular400Style14(color: ColorManager.black400),
+                                ),
                               ),
                             ],
                           ),

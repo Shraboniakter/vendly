@@ -275,9 +275,11 @@ class _FashionDetailsState extends State<FashionDetails> {
                                       mainAxisSize:MainAxisSize.min,
                                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
                                       children: [
-                                        Text(
-                                          "Bridal Gown",
-                                          style: getSemiBold600Style14(color: ColorManager.black700),
+                                        Flexible(
+                                          child: Text(
+                                            "Bridal Gown",
+                                            style: getSemiBold600Style14(color: ColorManager.black700),
+                                          ),
                                         ),
                                         SizedBox(width:15.w),
                                         Text(
@@ -291,9 +293,11 @@ class _FashionDetailsState extends State<FashionDetails> {
                                       mainAxisSize:MainAxisSize.min,
                                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
                                       children: [
-                                        Text(
-                                          "Exotic Cars  | Event Pickup",
-                                          style: getSemiBold600Style12(color: ColorManager.blackSeco),
+                                        Flexible(
+                                          child: Text(
+                                            "Exotic Cars  | Event Pickup",
+                                            style: getSemiBold600Style12(color: ColorManager.blackSeco),
+                                          ),
                                         ),
                                         SizedBox(width:20.w),
                                         Icon(Icons.arrow_forward_ios_rounded,size:16.sp,)
@@ -343,11 +347,13 @@ class _FashionDetailsState extends State<FashionDetails> {
                                       mainAxisSize:MainAxisSize.min,
                                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
                                       children: [
-                                        Text(
-                                          "Bridal Gown",
-                                          style: getSemiBold600Style14(color: ColorManager.black700),
+                                        Flexible(
+                                          child: Text(
+                                            "Bridal Gown",
+                                            style: getSemiBold600Style14(color: ColorManager.black700),
+                                          ),
                                         ),
-                                      //  SizedBox(width:8.w),
+                                       SizedBox(width:15.w),
                                         Text(
                                           "\$30/Day",
                                           style: getMedium500Style16(color: ColorManager.purpleShade),
@@ -359,9 +365,11 @@ class _FashionDetailsState extends State<FashionDetails> {
                                       mainAxisSize:MainAxisSize.min,
                                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
                                       children: [
-                                        Text(
-                                          "Exotic Cars  | Event Pickup",
-                                          style: getSemiBold600Style12(color: ColorManager.blackSeco),
+                                        Flexible(
+                                          child: Text(
+                                            "Exotic Cars  | Event Pickup",
+                                            style: getSemiBold600Style12(color: ColorManager.blackSeco),
+                                          ),
                                         ),
                                         SizedBox(width:20.w),
                                         Icon(Icons.arrow_forward_ios_rounded,size:16.sp,)
@@ -411,9 +419,11 @@ class _FashionDetailsState extends State<FashionDetails> {
                                       mainAxisSize:MainAxisSize.min,
                                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
                                       children: [
-                                        Text(
-                                          "Bridal  Dress",
-                                          style: getSemiBold600Style14(color: ColorManager.black700),
+                                        Flexible(
+                                          child: Text(
+                                            "Bridal  Dress",
+                                            style: getSemiBold600Style14(color: ColorManager.black700),
+                                          ),
                                         ),
                                         SizedBox(width:15.w),
                                         Text(
@@ -427,9 +437,11 @@ class _FashionDetailsState extends State<FashionDetails> {
                                       mainAxisSize:MainAxisSize.min,
                                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
                                       children: [
-                                        Text(
-                                          "Exotic Cars  | Event Pickup",
-                                          style: getSemiBold600Style12(color: ColorManager.blackSeco),
+                                        Flexible(
+                                          child: Text(
+                                            "Exotic Cars  | Event Pickup",
+                                            style: getSemiBold600Style12(color: ColorManager.blackSeco),
+                                          ),
                                         ),
                                         SizedBox(width:20.w),
                                         Icon(Icons.arrow_forward_ios_rounded,size:16.sp,)

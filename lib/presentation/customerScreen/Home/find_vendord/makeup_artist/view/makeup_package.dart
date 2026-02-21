@@ -102,33 +102,29 @@ class _MakeupPackageState extends State<MakeupPackage> {
                   Row(
                     mainAxisAlignment:MainAxisAlignment.spaceBetween,
                     children: [
+                      Flexible(
+                        child: Text(
+                          "Wedding Bridal Makeup ",
+                          style: getSemiBold600Style18(color: ColorManager.black700),
+                        ),
+                      ),
                       Row(
+                        mainAxisSize:MainAxisSize.min,
                         children: [
+                          SvgPicture.asset(
+                            IconManager.star,
+                            height:16,
+                            width:16,
+                          ),                            // SizedBox(width:4.w),
                           Text(
-                            "Velvet Glow Parlor",
-                            style: getSemiBold600Style18(color: ColorManager.black700),
+                            "4.6",
+                            style: getSemiBold600Style12(color: ColorManager.black700),
+                          ),
+                          Text(
+                            "(124 Reviews)",
+                            style: getRegular400Style12(color: ColorManager.black300),
                           ),
                         ],
-                      ),
-                      Expanded(
-                        child: Row(
-                          mainAxisSize:MainAxisSize.min,
-                          children: [
-                            SvgPicture.asset(
-                              IconManager.star,
-                              height:16,
-                              width:16,
-                            ),                            // SizedBox(width:4.w),
-                            Text(
-                              "4.6",
-                              style: getSemiBold600Style12(color: ColorManager.black700),
-                            ),
-                            Text(
-                              "(124 Reviews)",
-                              style: getRegular400Style12(color: ColorManager.black300),
-                            ),
-                          ],
-                        ),
                       ),
                     ],
                   ),

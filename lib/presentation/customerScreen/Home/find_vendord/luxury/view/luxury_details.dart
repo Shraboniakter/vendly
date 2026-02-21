@@ -406,7 +406,6 @@ class _LuxuryDetailsState extends State<LuxuryDetails> {
                               ],
                             ),
                             Column(
-                              mainAxisSize:MainAxisSize.min,
                               crossAxisAlignment:CrossAxisAlignment.end,
                               children: [
                                 Text(

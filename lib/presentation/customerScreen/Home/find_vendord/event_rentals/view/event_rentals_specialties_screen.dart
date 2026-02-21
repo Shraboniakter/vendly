@@ -108,35 +108,31 @@ class _EventRentalsSpecialtiesScreenState extends State<EventRentalsSpecialtiesS
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
+                      Flexible(
+                        child: Text(
+                          "Engagement Party",
+                          style: getSemiBold600Style18(color: ColorManager
+                              .black700),
+                        ),
+                      ),
                       Row(
                         children: [
+                          SvgPicture.asset(
+                            IconManager.star,
+                            height: 16,
+                            width: 16,
+                          ), // SizedBox(width:4.w),
                           Text(
-                            "Engagement Party",
-                            style: getSemiBold600Style18(color: ColorManager
-                                .black700),
+                            "4.6",
+                            style: getSemiBold600Style12(
+                                color: ColorManager.black700),
+                          ),
+                          Text(
+                            "(124 Reviews)",
+                            style: getRegular400Style12(
+                                color: ColorManager.black300),
                           ),
                         ],
-                      ),
-                      Expanded(
-                        child: Row(
-                          children: [
-                            SvgPicture.asset(
-                              IconManager.star,
-                              height: 16,
-                              width: 16,
-                            ), // SizedBox(width:4.w),
-                            Text(
-                              "4.6",
-                              style: getSemiBold600Style12(
-                                  color: ColorManager.black700),
-                            ),
-                            Text(
-                              "(124 Reviews)",
-                              style: getRegular400Style12(
-                                  color: ColorManager.black300),
-                            ),
-                          ],
-                        ),
                       ),
                     ],
                   ),

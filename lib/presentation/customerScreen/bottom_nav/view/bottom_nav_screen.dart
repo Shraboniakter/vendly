@@ -4,7 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../Home/view/home_screen.dart';
 import '../../booking/view/booking_screen.dart';
-import '../../message/view/message_screen.dart';
+import '../../message/message_scrreen/view/message_screen.dart';
 import '../../more/view/more_screen.dart';
 import '../viewmodel/bottom_nav_bar_viewmodel.dart';
 

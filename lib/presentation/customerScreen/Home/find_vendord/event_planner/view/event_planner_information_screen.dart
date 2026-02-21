@@ -7,6 +7,7 @@ import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/widgets/custom_back_button.dart';
 import '../../../../../../core/widgets/custom_text_field.dart';
 import '../../../../../../core/widgets/primary_button.dart';
+import '../../widgets/payment.dart';
 
 class EventPlannerInformationScreen extends StatefulWidget {
   const EventPlannerInformationScreen({super.key});
@@ -319,7 +320,7 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Text(
-                          " Regular Price",
+                          "Per Guest Price",
                           style: getMedium500Style14(
                             color: ColorManager.black400,
                           ),
@@ -332,13 +333,13 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
                         ),
                       ],
                     ),
-                    SizedBox(height: 14.h),
+                    SizedBox(height: 7.h),
                     Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Text(
-                          "Discount Price",
+                          "Service Fee",
                           style: getMedium500Style14(
                             color: ColorManager.black400,
                           ),
@@ -420,7 +421,16 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
             SizedBox(height: 24.h),
             PrimaryButton(
                 padding:EdgeInsets.symmetric(vertical:16.w),
-                title:"Add Card", onTap:(){}),
+                title:"Add Card", onTap:(){
+              showModalBottomSheet(
+                context: context,
+                isScrollControlled: true,
+                backgroundColor: Colors.transparent,
+                builder: (_) => SingleChildScrollView(
+                  child: Payment(),
+                ),
+              );
+            }),
             SizedBox(height: 24.h),
           ],
         ),
