@@ -141,6 +141,14 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const AgreementScreen(),);
      case RouteName.messageChat:
         return MaterialPageRoute(builder: (_) => const MessageChat(),);
+     case RouteName.cateringDetails:
+        return MaterialPageRoute(builder: (_) => const CateringDetails(),);
+     case RouteName.cateringSpecialties:
+        return MaterialPageRoute(builder: (_) => const CateringSpecialties(),);
+      case RouteName.cateringBooking:
+        return MaterialPageRoute(builder: (_) => const CateringBooking(),);
+     case RouteName.cateringInformation:
+        return MaterialPageRoute(builder: (_) => const CateringInformation(),);
 
       default:
         return unDefineRoute();

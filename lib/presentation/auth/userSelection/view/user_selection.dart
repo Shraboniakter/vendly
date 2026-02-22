@@ -60,7 +60,7 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                       child: Padding(
                         padding: EdgeInsets.symmetric(vertical: 6.w),
                         child: Container(
-                          height: 46.h,
+                         // height: 46.h,
                           width: double.maxFinite,
                           decoration: BoxDecoration(
                             color: ColorManager.normal25,

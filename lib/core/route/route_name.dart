@@ -68,5 +68,9 @@ class RouteName {
   static const String foodInformation = "/FoodInformation";
   static const String agreementScreen = "/AgreementScreen";
   static const String messageChat = "/MessageChat";
+  static const String cateringDetails = "/CateringDetails";
+  static const String cateringSpecialties = "/CateringSpecialties";
+  static const String cateringBooking = "/CateringBooking";
+  static const String cateringInformation = "/CateringInformation";
 
 }
