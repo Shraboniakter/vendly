@@ -1,5 +1,9 @@
 import 'package:david_nlm_orderid/presentation/event_planner/bottom_nav/view/event_bottom_nav_screen.dart';
-import 'package:david_nlm_orderid/presentation/event_planner/home/events/view/events_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/booking_request/view/booking_request_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/cancel_event/view/cancel_event_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/create_new_service/view/create_new_service_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/dashboard/view/events_dashboard_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/events/view/add_your_first_event_screen.dart';
 import 'package:flutter/material.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_screen.dart';
