@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../constansts/color_manger.dart';
-import '../resource/style_manager.dart';
+
+import '../../core/constansts/color_manger.dart';
+import '../../core/resource/style_manager.dart';
+
 
 class CustomFromField extends StatelessWidget {
   final String? hintText;

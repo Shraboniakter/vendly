@@ -84,9 +84,7 @@ class AppRouter {
       case RouteName.graphicBookingScreen:
         return MaterialPageRoute(builder: (_) => const GraphicBookingScreen(),);
       case RouteName.graphicInformationScreen:
-        return MaterialPageRoute(builder: (_) => const GraphicInformationScreen(),);
-      case RouteName.eventPlannerScreen:
-        return MaterialPageRoute(builder: (_) => const EventPlannerScreen(),);
+
       case RouteName.eventPlannerDetailsScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerDetailsScreen(),);
       case RouteName.eventPlannerSpecialties:
@@ -141,6 +139,13 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const AgreementScreen(),);
      case RouteName.messageChat:
         return MaterialPageRoute(builder: (_) => const MessageChat(),);
+      case RouteName.eventPlannerScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
+
+        //Role Event
+      case RouteName. addYourFirstEvent:
+        return MaterialPageRoute(builder: (_) => const AddYourFirstEvent());
+
 
       default:
         return unDefineRoute();

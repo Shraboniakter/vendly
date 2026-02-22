@@ -1,12 +1,14 @@
 import 'package:david_nlm_orderid/core/constansts/color_manger.dart';
 import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
-import 'package:david_nlm_orderid/core/widgets/custom_text_field.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../../../../../core/resource/style_manager.dart';
 import '../../../../../core/route/route_name.dart';
-import '../../../../../core/widgets/custom_back_button.dart';
+import '../../../../widgets/custom_back_button.dart';
+import '../../../../widgets/custom_text_field.dart';
+
 
 
 class MessageScreen extends StatefulWidget {

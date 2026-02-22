@@ -6,8 +6,9 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
-import '../../../../../../core/widgets/custom_back_button.dart';
-import '../../../../../../core/widgets/custom_text_field2.dart';
+import '../../../../../widgets/custom_back_button.dart';
+import '../../../../../widgets/custom_text_field2.dart';
+
 
 class LuxuryScreen extends StatefulWidget {
   const LuxuryScreen({super.key});

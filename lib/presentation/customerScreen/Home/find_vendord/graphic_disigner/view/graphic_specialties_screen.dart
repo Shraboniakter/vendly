@@ -7,8 +7,8 @@ import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
-import '../../../../../../core/widgets/custom_back_button.dart';
-import '../../../../../../core/widgets/primary_button.dart';
+import '../../../../../widgets/custom_back_button.dart';
+import '../../../../../widgets/primary_button.dart';
 
 class GraphicSpecialtiesScreen extends StatefulWidget {
   const GraphicSpecialtiesScreen({super.key});

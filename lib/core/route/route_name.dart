@@ -40,7 +40,6 @@ class RouteName {
   static const String graphicSpecialtiesScreen = "/GraphicSpecialtiesScreen";
   static const String graphicBookingScreen = "/GraphicBookingScreen";
   static const String graphicInformationScreen = "/GraphicInformationScreen";
-  static const String eventPlannerScreen = "/EventPlannerScreen";
   static const String eventPlannerDetailsScreen = "/EventPlannerDetailsScreen";
   static const String eventPlannerSpecialties = "/EventPlannerSpecialties";
   static const String eventCalendarScreen = "/EventCalendarScreen";
@@ -68,5 +67,9 @@ class RouteName {
   static const String foodInformation = "/FoodInformation";
   static const String agreementScreen = "/AgreementScreen";
   static const String messageChat = "/MessageChat";
+  static const String eventPlannerScreen = "/eventPlannerScreen";
+
+  //Role Event
+  static const String addYourFirstEvent = "/addYourFirstEvent ";
 
 }
