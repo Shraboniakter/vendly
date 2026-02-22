@@ -55,4 +55,5 @@ class ColorManager {
   static const Color additional = Color(0xffE3E7EC);
   static const Color blackSeco = Color(0xff797979);
   static const Color grayscale = Color(0xff66707A);
+  static const Color border = Color(0xffE6E0FF);
 }
