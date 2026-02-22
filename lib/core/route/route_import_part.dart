@@ -4,6 +4,8 @@ import 'package:david_nlm_orderid/presentation/event_planner/home/cancel_event/v
 import 'package:david_nlm_orderid/presentation/event_planner/home/create_new_service/view/create_new_service_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/dashboard/view/events_dashboard_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/events/view/add_your_first_event_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/milestones/screen/view/create_milestone.dart';
+
 import 'package:flutter/material.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_screen.dart';
@@ -72,6 +74,7 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
+import '../../presentation/event_planner/home/milestones/screen/view/milestones_screen.dart';
 import '../../presentation/onboarding/view/onboarding_screen.dart';
 import '../../presentation/splash/view/splash_screen.dart';
 import '../../presentation/userSelection/view/user_selection.dart';

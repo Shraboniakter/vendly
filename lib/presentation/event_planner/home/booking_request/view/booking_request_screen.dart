@@ -1,6 +1,8 @@
 
 import 'package:flutter/material.dart';
 
+import '../../../../../core/route/route_name.dart';
+
 class BookingRequestScreen extends StatelessWidget {
   const BookingRequestScreen({super.key});
 
@@ -21,7 +23,7 @@ class BookingRequestScreen extends StatelessWidget {
             ),
           ),
         ),
-        title: const Text('Booking Request', style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold)),
+        title: const Text('Booking Request', style: TextStyle(color: Colors.black, fontWeight: FontWeight.w500)),
         centerTitle: true,
       ),
       body: SingleChildScrollView(
@@ -72,7 +74,12 @@ class BookingRequestScreen extends StatelessWidget {
               width: double.infinity,
               height: 55,
               child: ElevatedButton(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushNamed(
+                    context,
+                    RouteName.milestonesScreen,
+                  );
+                },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF8B66FF),
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),

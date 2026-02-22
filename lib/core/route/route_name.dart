@@ -86,8 +86,7 @@ class RouteName {
   static const String bookingRequestScreen = "/bookingRequestScreen";
   static const String cancelEventScreen = "/cancelEventScreen";
   static const String eventsDashboard = "/eventsDashboard";
-  static const String  createServiceScreen= "/createServiceScreen";
-
-
-
+  static const String createServiceScreen = "/createServiceScreen";
+  static const String milestonesScreen = "/milestonesScreen";
+  static const String createMilestoneScreen = "/createMilestoneScreen ";
 }
