@@ -156,6 +156,10 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const CancelEventScreen());
       case RouteName.eventsDashboard:
         return MaterialPageRoute(builder: (_) => const EventsDashboard());
+      case RouteName.milestonesScreen:
+        return MaterialPageRoute(builder: (_) => const MilestonesScreen());
+      case RouteName.createMilestoneScreen:
+        return MaterialPageRoute(builder: (_) => const CreateMilestoneScreen());
 
 
 

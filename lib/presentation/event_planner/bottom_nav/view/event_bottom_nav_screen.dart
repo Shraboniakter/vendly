@@ -3,13 +3,12 @@ import 'package:david_nlm_orderid/presentation/event_planner/home/create_new_ser
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-
-import '../../../customerScreen/Home/view/home_screen.dart';
 import '../../../customerScreen/booking/view/booking_screen.dart';
 import '../../../customerScreen/message/message_scrreen/view/message_screen.dart';
 import '../../../customerScreen/more/view/more_screen.dart';
 import '../../home/dashboard/view/events_dashboard_screen.dart';
 import '../../home/events/view/add_your_first_event_screen.dart';
+
 import '../viewModel/event_bottom_nav_viewModel.dart';
 
 
@@ -31,6 +30,7 @@ class _EventBottomNavScreenState
     MoreScreen(),
     CreateServiceScreen(),
     EventsDashboard(),
+
   ];
   @override
   void initState() {
