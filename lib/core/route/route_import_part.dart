@@ -5,6 +5,8 @@ import 'package:david_nlm_orderid/presentation/event_planner/home/create_new_ser
 import 'package:david_nlm_orderid/presentation/event_planner/home/dashboard/view/events_dashboard_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/events/view/add_your_first_event_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/milestones/screen/view/create_milestone.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/create_payment_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/payment_breakdown_Screen.dart';
 
 import 'package:flutter/material.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.dart';

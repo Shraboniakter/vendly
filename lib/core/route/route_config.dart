@@ -160,6 +160,10 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const MilestonesScreen());
       case RouteName.createMilestoneScreen:
         return MaterialPageRoute(builder: (_) => const CreateMilestoneScreen());
+      case RouteName.createPaymentScreen:
+        return MaterialPageRoute(builder: (_) =>  CreatePaymentScreen());
+      case RouteName.paymentBreakdownView:
+        return MaterialPageRoute(builder: (_) =>  PaymentBreakdownView());
 
 
 
