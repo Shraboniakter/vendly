@@ -146,6 +146,11 @@ class AppRouter {
       case RouteName. addYourFirstEvent:
         return MaterialPageRoute(builder: (_) => const AddYourFirstEvent());
 
+      case RouteName. eventBottomNavScreen:
+        return MaterialPageRoute(builder: (_) => const EventBottomNavScreen());
+
+
+
 
       default:
         return unDefineRoute();
