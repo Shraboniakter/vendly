@@ -149,18 +149,6 @@ class AppRouter {
       case RouteName. eventBottomNavScreen:
         return MaterialPageRoute(builder: (_) => const EventBottomNavScreen());
 
-      case RouteName. createServiceScreen:
-        return MaterialPageRoute(builder: (_) => const CreateServiceScreen());
-
-      case RouteName. cancelEventScreen:
-        return MaterialPageRoute(builder: (_) => const CancelEventScreen());
-
-      case RouteName. bookingRequestScreen:
-        return MaterialPageRoute(builder: (_) => const BookingRequestScreen());
-
-
-
-
 
 
 

@@ -80,10 +80,6 @@ class RouteName {
 
   //Role Event
   static const String eventBottomNavScreen = "/eventBottomNavScreen";
-  static const String createServiceScreen= "/createServiceScreen";
-  static const String bookingRequestScreen= "/bookingRequestScreen";
-
-  static const String   cancelEventScreen= "/  cancelEventScreen";
 
   static const String addYourFirstEvent = "/addYourFirstEvent ";
 }
