@@ -200,17 +200,17 @@ class CreateMilestoneScreen extends StatelessWidget {
               height: 55,
               child: ElevatedButton(
                 onPressed: () {
-                  // Navigator.pushNamed(
-                  //   context,
-                  //   RouteName.milestonesScreen,
-                  // );
+                  Navigator.pushNamed(
+                    context,
+                    RouteName.createPaymentScreen,
+                  );
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: const Color(0xFF8B66FF),
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
                   elevation: 0,
                 ),
-                child: const Text('Accept Request', style: TextStyle(fontSize: 16, color: Colors.white, fontWeight: FontWeight.bold)),
+                child: const Text('Save & Continue', style: TextStyle(fontSize: 16, color: Colors.white, fontWeight: FontWeight.bold)),
               ),
             ),
             const SizedBox(height: 12),
@@ -223,7 +223,7 @@ class CreateMilestoneScreen extends StatelessWidget {
                   side: const BorderSide(color: Color(0xFF8B66FF)),
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
                 ),
-                child: const Text('Cancel Request', style: TextStyle(fontSize: 16, color: Color(0xFF8B66FF), fontWeight: FontWeight.bold)),
+                child: const Text('Add new categories', style: TextStyle(fontSize: 16, color: Color(0xFF8B66FF), fontWeight: FontWeight.bold)),
               ),
             ),
           ],
