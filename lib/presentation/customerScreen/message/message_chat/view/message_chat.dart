@@ -4,8 +4,8 @@ import 'package:flutter_svg/flutter_svg.dart';
 import '../../../../../core/constansts/color_manger.dart';
 import '../../../../../core/constansts/icon_manager.dart';
 import '../../../../../core/resource/style_manager.dart';
-import '../../../../../core/widgets/custom_back_button.dart';
-import '../../../../../core/widgets/custom_text_field.dart';
+import '../../../../widgets/custom_back_button.dart';
+import '../../../../widgets/custom_text_field.dart';
 
 class MessageChat extends StatefulWidget {
   const MessageChat({super.key});

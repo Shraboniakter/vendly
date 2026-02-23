@@ -1,4 +1,4 @@
-import 'package:david_nlm_orderid/core/widgets/custom_text_field2.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
@@ -7,7 +7,9 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
-import '../../../../../../core/widgets/custom_back_button.dart';
+import '../../../../../widgets/custom_back_button.dart';
+import '../../../../../widgets/custom_text_field2.dart';
+
 
 class EquipmentRentalsScreen extends StatefulWidget {
   const EquipmentRentalsScreen({super.key});
@@ -291,7 +293,6 @@ class _EquipmentRentalsScreenState extends State<EquipmentRentalsScreen> {
                         ),
                       );
                     }),
-
             ],
           ),
         ),

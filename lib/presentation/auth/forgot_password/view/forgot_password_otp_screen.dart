@@ -4,9 +4,9 @@ import 'package:pinput/pinput.dart';
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
-import '../../../../core/widgets/custom_back_button.dart';
-import '../../../../core/widgets/custom_button.dart';
-import '../../../../core/widgets/primary_button.dart';
+import '../../../widgets/custom_back_button.dart';
+import '../../../widgets/primary_button.dart';
+
 
 class ForgotPasswordOtpScreen extends StatefulWidget {
   const ForgotPasswordOtpScreen({super.key});

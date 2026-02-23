@@ -4,7 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
-import '../../../../core/widgets/custom_back_button.dart';
+import '../../../widgets/custom_back_button.dart';
 
 class BookingScreen extends StatefulWidget {
   const BookingScreen({super.key});

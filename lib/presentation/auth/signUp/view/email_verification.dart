@@ -1,12 +1,13 @@
-import 'package:david_nlm_orderid/core/widgets/custom_button.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:pinput/pinput.dart';
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
-import '../../../../core/widgets/custom_back_button.dart';
-import '../../../../core/widgets/primary_button.dart';
+import '../../../widgets/custom_back_button.dart';
+import '../../../widgets/primary_button.dart';
+
 
 class EmailVerification extends StatefulWidget {
   const EmailVerification({super.key});

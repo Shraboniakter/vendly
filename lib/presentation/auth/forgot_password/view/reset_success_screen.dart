@@ -4,7 +4,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
-import '../../../../core/widgets/primary_button.dart';
+import '../../../widgets/primary_button.dart';
+
 
 class ResetSuccessScreen extends StatefulWidget {
   const ResetSuccessScreen({super.key});

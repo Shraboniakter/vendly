@@ -1,11 +1,11 @@
 import 'package:david_nlm_orderid/core/constansts/color_manger.dart';
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
-import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'dart:ui';
 import '../../../../../core/resource/style_manager.dart';
 import '../../../../../core/route/route_name.dart';
+import '../../../../widgets/primary_button.dart';
 
 class RequestDialog extends StatelessWidget {
  const RequestDialog({super.key,});

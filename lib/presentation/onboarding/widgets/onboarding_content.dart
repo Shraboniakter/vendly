@@ -3,7 +3,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
-import '../../model/onboard_model.dart';
+import '../model/onboard_model.dart';
+
 
 class OnboardingContent extends StatelessWidget {
   const OnboardingContent({super.key, required this.item});

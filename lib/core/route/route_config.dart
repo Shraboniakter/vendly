@@ -84,9 +84,7 @@ class AppRouter {
       case RouteName.graphicBookingScreen:
         return MaterialPageRoute(builder: (_) => const GraphicBookingScreen(),);
       case RouteName.graphicInformationScreen:
-        return MaterialPageRoute(builder: (_) => const GraphicInformationScreen(),);
-      case RouteName.eventPlannerScreen:
-        return MaterialPageRoute(builder: (_) => const EventPlannerScreen(),);
+
       case RouteName.eventPlannerDetailsScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerDetailsScreen(),);
       case RouteName.eventPlannerSpecialties:
@@ -149,6 +147,32 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const CateringBooking(),);
      case RouteName.cateringInformation:
         return MaterialPageRoute(builder: (_) => const CateringInformation(),);
+      case RouteName.eventPlannerScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
+
+        //Role Event
+      case RouteName. addYourFirstEvent:
+        return MaterialPageRoute(builder: (_) => const AddYourFirstEvent());
+
+      case RouteName. eventBottomNavScreen:
+        return MaterialPageRoute(builder: (_) => const EventBottomNavScreen());
+      case RouteName. bookingRequestScreen:
+        return MaterialPageRoute(builder: (_) => const BookingRequestScreen());
+      case RouteName.createServiceScreen:
+        return MaterialPageRoute(builder: (_) => const CreateServiceScreen());
+      case RouteName.cancelEventScreen:
+        return MaterialPageRoute(builder: (_) => const CancelEventScreen());
+      case RouteName.eventsDashboard:
+        return MaterialPageRoute(builder: (_) => const EventsDashboard());
+      case RouteName.milestonesScreen:
+        return MaterialPageRoute(builder: (_) => const MilestonesScreen());
+      case RouteName.createMilestoneScreen:
+        return MaterialPageRoute(builder: (_) => const CreateMilestoneScreen());
+      case RouteName.createPaymentScreen:
+        return MaterialPageRoute(builder: (_) =>  CreatePaymentScreen());
+      case RouteName.paymentBreakdownView:
+        return MaterialPageRoute(builder: (_) =>  PaymentBreakdownView());
+
 
       default:
         return unDefineRoute();

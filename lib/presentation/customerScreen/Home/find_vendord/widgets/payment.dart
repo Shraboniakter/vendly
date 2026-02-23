@@ -1,11 +1,11 @@
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
-import 'package:david_nlm_orderid/core/widgets/custom_text_field.dart';
-import 'package:david_nlm_orderid/core/widgets/primary_button.dart';
 import 'package:david_nlm_orderid/presentation/customerScreen/Home/find_vendord/widgets/request_Dialog.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constansts/color_manger.dart';
 import '../../../../../core/resource/style_manager.dart';
+import '../../../../widgets/custom_text_field.dart';
+import '../../../../widgets/primary_button.dart';
 
 
 class Payment extends StatefulWidget {

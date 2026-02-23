@@ -1,3 +1,13 @@
+import 'package:david_nlm_orderid/presentation/event_planner/bottom_nav/view/event_bottom_nav_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/booking_request/view/booking_request_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/cancel_event/view/cancel_event_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/create_new_service/view/create_new_service_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/dashboard/view/events_dashboard_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/events/view/add_your_first_event_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/milestones/screen/view/create_milestone.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/create_payment_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/payment_breakdown_Screen.dart';
+
 import 'package:flutter/material.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_screen.dart';
@@ -9,7 +19,7 @@ import '../../presentation/auth/signIn/view/sign_in_screen.dart';
 import '../../presentation/auth/signUp/view/email_verification.dart';
 import '../../presentation/auth/signUp/view/new_password_screen.dart';
 import '../../presentation/auth/signUp/view/sign_up_screen.dart';
-import '../../presentation/auth/userSelection/view/user_selection.dart';
+
 import '../../presentation/customerScreen/Home/find_vendord/agreemeent/view/agreement_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dJ_order_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_booking_details_screen.dart';
@@ -70,7 +80,9 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
+import '../../presentation/event_planner/home/milestones/screen/view/milestones_screen.dart';
 import '../../presentation/onboarding/view/onboarding_screen.dart';
 import '../../presentation/splash/view/splash_screen.dart';
+import '../../presentation/userSelection/view/user_selection.dart';
 import 'route_name.dart';
 part 'route_config.dart';

@@ -4,9 +4,10 @@ import 'package:flutter_svg/svg.dart';
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
-import '../../../../../../core/widgets/custom_back_button.dart';
-import '../../../../../../core/widgets/custom_text_field.dart';
-import '../../../../../../core/widgets/primary_button.dart';
+
+import '../../../../../widgets/custom_back_button.dart';
+import '../../../../../widgets/custom_text_field.dart';
+import '../../../../../widgets/primary_button.dart';
 import '../../widgets/payment.dart';
 
 class EventPlannerInformationScreen extends StatefulWidget {

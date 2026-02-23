@@ -1,5 +1,3 @@
-import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
-import 'package:david_nlm_orderid/core/widgets/custom_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -9,8 +7,8 @@ import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/constansts/icon_manager.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
-import '../../../../core/widgets/primary_button.dart';
-import '../viewmodel/user_selection_viewmodel.dart';
+import '../../../userSelection/viewmodel/user_selection_viewmodel.dart';
+import '../../../widgets/primary_button.dart';
 
 class UserSelection extends ConsumerStatefulWidget {
   const UserSelection({super.key});
