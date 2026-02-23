@@ -364,6 +364,7 @@ class CreateMilestoneScreen extends StatelessWidget {
 
             // Action Buttons
             PrimaryButton(
+              borderRadius: 32,
               title: "Save & Continue",
               onTap: () {
                 Navigator.pushNamed(context, RouteName.createPaymentScreen);
