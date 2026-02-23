@@ -3,6 +3,8 @@ import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
+import '../../../../../core/route/route_name.dart';
+
 class FindVendorsScreen extends StatefulWidget {
   const FindVendorsScreen({super.key});
 
@@ -11,7 +13,7 @@ class FindVendorsScreen extends StatefulWidget {
 }
 
 class _FindVendorsScreenState extends State<FindVendorsScreen> {
-  // Demo data list selection logic shoho
+
   final List<Map<String, dynamic>> vendors = [
     {"name": "Gourmet Bites Catering", "rating": "4.6", "reviews": "124", "price": "2000", "status": "Available Jan 24", "isSelected": true},
     {"name": "Royal Bloom Decor", "rating": "4.6", "reviews": "124", "price": "2200", "status": "Available Jan 24", "isSelected": true},
@@ -45,7 +47,7 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
       ),
       body: Column(
         children: [
-          // 1. Search Bar with Filter Icon
+
           Padding(
             padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 10.h),
             child: Container(
@@ -67,7 +69,7 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
             ),
           ),
 
-          // 2. Vendor List
+
           Expanded(
             child: ListView.builder(
               padding: EdgeInsets.symmetric(horizontal: 20.w),
@@ -78,12 +80,16 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
             ),
           ),
 
-          // 3. Bottom Action Buttons
           Padding(
             padding: EdgeInsets.all(20.w),
             child: Column(
               children: [
-                PrimaryButton(title: "Send invitation", onTap: (){}),
+                PrimaryButton(title: "Send invitation", onTap: (){
+                  Navigator.pushNamed(
+                    context,
+                    RouteName.invitationsScreen
+                  );
+                }),
 
                 SizedBox(height: 12.h),
                 CustomOutlinedButton(text: "Invited", onTap: (){
@@ -111,7 +117,7 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
       ),
       child: Row(
         children: [
-          // Vendor Image Placeholder
+
           ClipRRect(
             borderRadius: BorderRadius.circular(12.r),
             child: Container(
@@ -123,7 +129,6 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
           ),
           SizedBox(width: 12.w),
 
-          // Vendor Info
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

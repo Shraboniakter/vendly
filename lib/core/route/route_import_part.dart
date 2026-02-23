@@ -1,5 +1,6 @@
 import 'package:david_nlm_orderid/presentation/customerScreen/Home/find_vendord/find_vendors/viewmodel/find_vendor_viewmodel.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/bottom_nav/view/event_bottom_nav_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/Invitations/view/invitations_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/booking_request/view/booking_request_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/cancel_event/view/cancel_event_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/create_new_service/view/create_new_service_screen.dart';
