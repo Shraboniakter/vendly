@@ -4,6 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import 'core/route/route_import_part.dart';
 import 'core/route/route_name.dart';
+import 'core/themes/app_theme.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -16,19 +17,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(
-      designSize: const Size(375,812),
+      designSize: const Size(375, 812),
       builder: (context, child) => MaterialApp(
         debugShowCheckedModeBanner: false,
-        // theme: ThemeData(
-        //   scaffoldBackgroundColor: Colors.white,
-        //   canvasColor: Colors.white,
-        //   pageTransitionsTheme: const PageTransitionsTheme(
-        //     builders: {
-        //       TargetPlatform.android: CupertinoPageTransitionsBuilder(),
-        //       TargetPlatform.iOS: CupertinoPageTransitionsBuilder(),
-        //     },
-        //   ),
-        // ),
+        theme: AppTheme.light,
+        darkTheme: AppTheme.dark,
+        themeMode: ThemeMode.system,
         onGenerateRoute: AppRouter.getRoute,
         initialRoute: RouteName.splashRoute,
       ),

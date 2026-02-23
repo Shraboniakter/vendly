@@ -1,17 +1,15 @@
 import 'dart:developer';
 
+import 'package:david_nlm_orderid/presentation/onboarding/viewmodel/onboarding_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import '../../../core/constansts/color_manger.dart';
 import '../../../core/resource/style_manager.dart';
-
-import 'package:david_nlm_orderid/presentation/onboarding/viewmodel/onboarding_provider.dart';
-
 import '../../../core/route/route_name.dart';
 import '../../widgets/primary_button.dart';
 import '../widgets/onboarding_content.dart';
-
 
 class OnboardingScreen extends ConsumerStatefulWidget {
   const OnboardingScreen({super.key});
@@ -37,7 +35,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       body: Stack(
         children: [
           PageView.builder(
@@ -70,7 +68,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                       return AnimatedContainer(
                         duration: const Duration(milliseconds: 300),
                         height: 6.h,
-                        width: isSelected ? 67.w : 67.w, // Dynamic width
+                        width: isSelected ? 67.w : 67.w,
                         margin: EdgeInsets.symmetric(horizontal: 2.w),
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(24.r),

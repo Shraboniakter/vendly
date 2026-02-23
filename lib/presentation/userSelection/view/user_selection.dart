@@ -4,7 +4,6 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/route/route_name.dart';
-import '../../../../core/resource/style_manager.dart';
 import '../../widgets/primary_button.dart';
 import '../viewmodel/user_selection_viewmodel.dart';
 
@@ -21,9 +20,11 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
   @override
   Widget build(BuildContext context) {
     final selectedIndex = ref.watch(userSelection);
+    //final isDarkMode = Theme.of(context).brightness == Brightness.dark;
+    final theme = Theme.of(context);
 
     return Scaffold(
-      backgroundColor: ColorManager.white,
+      backgroundColor: theme.scaffoldBackgroundColor,
       body: SafeArea(
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 28.w),
@@ -32,13 +33,10 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
             children: [
               Text(
                 "To Get Started, Please Select Your Role",
-                style: getSemiBold600Style28(color: ColorManager.black700),
+                style: theme.textTheme.headlineLarge,
               ),
               SizedBox(height: 28.h),
-              Text(
-                "I am a",
-                style: getMedium500Style16(color: ColorManager.black700),
-              ),
+              Text("I am a", style: theme.textTheme.bodyLarge),
               SizedBox(height: 6.h),
 
               Expanded(
@@ -54,9 +52,11 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                       child: Container(
                         margin: EdgeInsets.symmetric(vertical: 6.h),
                         padding: EdgeInsets.symmetric(
-                            horizontal: 16.w, vertical: 12.h),
+                          horizontal: 16.w,
+                          vertical: 12.h,
+                        ),
                         decoration: BoxDecoration(
-                          color: ColorManager.normal25,
+                          color: theme.colorScheme.surface,
                           borderRadius: BorderRadius.circular(24.r),
                           border: Border.all(
                             color: isSelected
@@ -79,18 +79,17 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                                 ),
                               ),
                               child: isSelected
-                                  ? const Icon(Icons.check,
-                                  size: 16, color: Colors.white)
+                                  ? const Icon(
+                                      Icons.check,
+                                      size: 16,
+                                      color: Colors.white,
+                                    )
                                   : null,
                             ),
                             SizedBox(width: 10.w),
                             Text(
                               selectionName[index],
-                              style: getMedium500Style16(
-                                color: isSelected
-                                    ? ColorManager.black700
-                                    : ColorManager.black300,
-                              ),
+                              style: theme.textTheme.bodyLarge,
                             ),
                           ],
                         ),
@@ -115,7 +114,7 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                   final routes = [
                     RouteName.chooseLocationScreen,
                     RouteName.chooseLocationScreen,
-                   // RouteName.eventBottomNavScreen,
+                    // RouteName.eventBottomNavScreen,
                   ];
 
                   Navigator.pushNamed(context, routes[selectedIndex]);

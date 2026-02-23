@@ -7,8 +7,8 @@ class ColorManager {
 
   // ===== Primary Colors =====
   static const Color primary = Color(0xFF00136B);
-  static const Color primaryLight = Color(0xFF334289);
-  static const Color primaryDark = Color(0xFF000C48);
+  static const Color primaryLight = Color(0xFFFFFFFF);
+  static const Color primaryDark = Color(0xFF000000);
 
   // ===== Text Colors =====
   static const Color textPrimary = Color(0xFF212121);
@@ -35,7 +35,7 @@ class ColorManager {
 
   static const Color white = Color(0xFFFFFFFF);
   static const Color purpleShade = Color(0xff795FF4);
-  static const Color purpleShade1 = Color(0xff8F6CFD);  
+  static const Color purpleShade1 = Color(0xff8F6CFD);
   static const Color purpleShade2 = Color(0xff8E5EF3);
   static const Color black700 = Color(0xff070707);
   static const Color black100 = Color(0xffD2D2D5);
@@ -56,4 +56,13 @@ class ColorManager {
   static const Color blackSeco = Color(0xff797979);
   static const Color grayscale = Color(0xff66707A);
   static const Color border = Color(0xffE6E0FF);
+
+  static const Color scaffoldColorLight = Color(0xFFFFFFFF);
+  static const Color scaffoldColorDark = Color(0xFF000000);
+
+  static const Color textDark = Color(0xFF000000);
+  static const Color textLight = Color(0xFFFFFFFF);
+
+  static const Color surfaceLight = Color(0xffF6F8FA);
+  static const Color surfaceDark = Color(0xFF1C162E);
 }
