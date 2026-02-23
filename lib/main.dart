@@ -20,9 +20,9 @@ class MyApp extends StatelessWidget {
       designSize: const Size(375, 812),
       builder: (context, child) => MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.light,
-        darkTheme: AppTheme.dark,
-        themeMode: ThemeMode.system,
+        // theme: AppTheme.light,
+        // darkTheme: AppTheme.dark,
+        // themeMode: ThemeMode.system,
         onGenerateRoute: AppRouter.getRoute,
         initialRoute: RouteName.splashRoute,
       ),

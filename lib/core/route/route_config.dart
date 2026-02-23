@@ -211,6 +211,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const PaymentsPayoutScreen(),);
       case RouteName.profileScreen:
         return MaterialPageRoute(builder: (_) => const ProfileScreen());
+      case RouteName.eventPlannerScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
 
       //Role Event
       case RouteName.addYourFirstEvent:
@@ -236,6 +238,22 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => PaymentBreakdownView());
       case RouteName.reviewApprovalScreen:
         return MaterialPageRoute(builder: (_) => ReviewApprovalScreen());
+      case RouteName.requestChangesScreen:
+        return MaterialPageRoute(builder: (_) => RequestChangesScreen());
+      case RouteName.changeRequestReviewScreen:
+        return MaterialPageRoute(builder: (_) => ChangeRequestReviewScreen());
+      case RouteName.approvedPaymentScreen:
+        return MaterialPageRoute(builder: (_) => ApprovedPaymentScreen());
+      case RouteName.paymentConfirmationScreen:
+        return MaterialPageRoute(builder: (_) =>PaymentConfirmationScreen());
+      case RouteName.milestonesPaymentScreen:
+        return MaterialPageRoute(builder: (_) =>MilestonesPaymentScreen());
+      case RouteName.milestoneDetailsScreen:
+        return MaterialPageRoute(builder: (_) =>MilestoneDetailsScreen());
+      case RouteName.findVendorsScreen:
+        return MaterialPageRoute(builder: (_) => FindVendorsScreen());
+      case RouteName.invitationsScreen:
+        return MaterialPageRoute(builder: (_) => InvitationsScreen());
 
       default:
         return unDefineRoute();
