@@ -23,7 +23,7 @@ class EventBottomNavScreen extends ConsumerStatefulWidget {
 
 class _EventBottomNavScreenState
     extends ConsumerState<EventBottomNavScreen > {
-  final List<Widget> _pageList = const [
+  final List<Widget> _pageList = [
     AddYourFirstEvent(),
     MessageScreen(),
     BookingScreen(),

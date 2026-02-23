@@ -1,6 +1,8 @@
+import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 
 import '../../../../../../core/route/route_name.dart';
+import '../../../../../widgets/custom_outlined_button.dart';
 
 class CreatePaymentScreen extends StatefulWidget {
   @override
@@ -8,7 +10,6 @@ class CreatePaymentScreen extends StatefulWidget {
 }
 
 class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
-  // Breakdown list maintain korar jonno ekti list
   List<int> breakdowns = [1, 2, 3];
 
   @override
@@ -22,15 +23,19 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
           padding: const EdgeInsets.all(8.0),
           child: Container(
             decoration: const BoxDecoration(
-                color: Color(0xFFF6F7F9), shape: BoxShape.circle),
+              color: Color(0xFFF6F7F9),
+              shape: BoxShape.circle,
+            ),
             child: IconButton(
               icon: const Icon(Icons.arrow_back, color: Colors.black, size: 20),
               onPressed: () => Navigator.pop(context),
             ),
           ),
         ),
-        title: const Text('Create Payment',
-            style: TextStyle(color: Colors.black, fontWeight: FontWeight.w500)),
+        title: const Text(
+          'Create Payment',
+          style: TextStyle(color: Colors.black, fontWeight: FontWeight.w500),
+        ),
         centerTitle: true,
       ),
       body: SingleChildScrollView(
@@ -38,65 +43,60 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Event Budget Section
-            Text("Event Budget", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+            Text(
+              "Event Budget",
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+            ),
             SizedBox(height: 10),
             _buildTextField("Enter your total budget"),
 
             SizedBox(height: 25),
-            Text("Payment Breakdown", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
+            Text(
+              "Payment Breakdown",
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+            ),
             SizedBox(height: 15),
 
-            // Dynamic Payment Breakdown Cards
             Column(
-              children: breakdowns.map((index) => _buildBreakdownCard()).toList(),
+              children: breakdowns
+                  .map((index) => _buildBreakdownCard())
+                  .toList(),
             ),
 
-            // Add New Breakdown Button
             SizedBox(height: 10),
-            OutlinedButton(
-              onPressed: () {
+            CustomOutlinedButton(
+              text: 'Add New Breakdown',
+              onTap: () {
                 setState(() {
                   breakdowns.add(breakdowns.length + 1);
                 });
+
+                print("Category Added!");
               },
-              style: OutlinedButton.styleFrom(
-                side: BorderSide(color: Colors.deepPurpleAccent),
-                minimumSize: Size(double.infinity, 55),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-              ),
-              child: Text("Add New Breakdown", style: TextStyle(color: Colors.deepPurpleAccent, fontSize: 16)),
             ),
 
-            // Save & Continue Button
+
             SizedBox(height: 20),
-            ElevatedButton(
-              onPressed: () {
-                Navigator.pushNamed(
-                  context,
-                  RouteName.paymentBreakdownView,
-                );
+            PrimaryButton(
+              title: "Save & Continue",
+              onTap: () {
+                Navigator.pushNamed(context, RouteName.paymentBreakdownView);
               },
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.deepPurpleAccent, // Image er sathe mil rekhe
-                minimumSize: Size(double.infinity, 55),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-              ),
-              child: Text("Save & Continue", style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold)),
             ),
+
+            SizedBox(height: 20),
           ],
         ),
       ),
     );
   }
 
-  // Protiti Breakdown Card er jonno Widget
   Widget _buildBreakdownCard() {
     return Container(
       margin: EdgeInsets.only(bottom: 20),
       padding: EdgeInsets.all(15),
       decoration: BoxDecoration(
-        color: Color(0xFFF6F8FA),// Light background
+        color: Color(0xFFF6F8FA),
         borderRadius: BorderRadius.circular(15),
       ),
       child: Column(
@@ -112,19 +112,20 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
     );
   }
 
-  // Label ebong Input Field er shortcut widget
   Widget _buildLabelAndField(String label, String hint) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: TextStyle(fontWeight: FontWeight.w600, color: Colors.black87)),
+        Text(
+          label,
+          style: TextStyle(fontWeight: FontWeight.w600, color: Colors.black87),
+        ),
         SizedBox(height: 8),
         _buildTextField(hint),
       ],
     );
   }
 
-  // Custom Styled TextField
   Widget _buildTextField(String hint) {
     return TextField(
       decoration: InputDecoration(

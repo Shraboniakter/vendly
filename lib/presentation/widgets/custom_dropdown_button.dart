@@ -5,7 +5,9 @@ import 'package:david_nlm_orderid/core/constansts/color_manger.dart';
 class CustomMultiSelectDropdown extends StatefulWidget {
   final List<String> items;
   final String hint;
+  final Color? color;
 
+  const CustomMultiSelectDropdown({super.key, required this.items, this.hint = "Select", this.color});
   const CustomMultiSelectDropdown({
     super.key,
     required this.items,
@@ -21,6 +23,15 @@ class _CustomMultiSelectDropdownState
     extends State<CustomMultiSelectDropdown> {
   final List<String> selectedItems = [];
 
+  @override
+  Widget build(BuildContext context) {
+    String displayText = selectedItems.isEmpty ? widget.hint : selectedItems.join(", ");
+
+    return Container(
+      padding: EdgeInsets.symmetric(horizontal:12.w, vertical:5.h),
+      decoration: BoxDecoration(
+        color: widget.color ?? ColorManager.normal25,
+        borderRadius: BorderRadius.circular(12.r),
   void _openMultiSelect() async {
     final result = await showModalBottomSheet<List<String>>(
       context: context,
