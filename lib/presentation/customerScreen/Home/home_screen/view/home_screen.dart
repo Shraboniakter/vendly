@@ -1,15 +1,14 @@
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
-import '../../../../core/constansts/color_manger.dart';
-import '../../../../core/constansts/icon_manager.dart';
-import '../../../../core/resource/style_manager.dart';
-import '../../../../core/route/route_name.dart';
-import '../../../widgets/custom_text_field2.dart';
+import '../../../../../core/constansts/color_manger.dart';
+import '../../../../../core/constansts/icon_manager.dart';
+import '../../../../../core/resource/style_manager.dart';
+import '../../../../../core/route/route_name.dart';
+import '../../../../widgets/custom_text_field2.dart';
 import '../viewmodel/home_screen_viewmodel.dart';
 
 class HomeScreen extends ConsumerStatefulWidget {
@@ -21,12 +20,12 @@ class HomeScreen extends ConsumerStatefulWidget {
 
 class _HomeScreenState extends ConsumerState<HomeScreen> {
   List<String> icon = [
-   IconManager.beauty,
-   IconManager.creative,
-   IconManager.event,
-   IconManager.rentais,
-   IconManager.food,
-   IconManager.venues,
+    IconManager.beauty,
+    IconManager.creative,
+    IconManager.event,
+    IconManager.rentais,
+    IconManager.food,
+    IconManager.venues,
   ];
   List<String> title = [
     "Beauty & Personal Care",
@@ -56,20 +55,27 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     return Scaffold(
       backgroundColor: ColorManager.white,
       body: SingleChildScrollView(
-        padding:EdgeInsets.symmetric(vertical:12.w,),
+        padding: EdgeInsets.symmetric(vertical: 12.w),
         scrollDirection: Axis.vertical,
         child: SafeArea(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               ListTile(
-                leading:Container(
-                    height:56.h,width:56.w,
-                  decoration:BoxDecoration(
-                    shape:BoxShape.circle,
-                      image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
-                  ),),
-              title: Text(
+                leading: Container(
+                  height: 56.h,
+                  width: 56.w,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    image: DecorationImage(
+                      image: NetworkImage(
+                        "https://i.pravatar.cc/150?u=a042581f4e29026704d",
+                      ),
+                      fit: BoxFit.fill,
+                    ),
+                  ),
+                ),
+                title: Text(
                   "Hello Nazanin!",
                   style: getSemiBold600Style20(color: ColorManager.black700),
                 ),
@@ -77,8 +83,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                   children: [
                     SvgPicture.asset(
                       IconManager.location,
-                      height:20,
-                      width:20,
+                      height: 20,
+                      width: 20,
                       colorFilter: ColorFilter.mode(
                         ColorManager.black300,
                         BlendMode.srcIn,
@@ -87,30 +93,28 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     SizedBox(width: 4.w),
                     Text(
                       "New York, NY",
-                      style: getRegular400Style14(
-                        color: ColorManager.black300,
-                      ),
+                      style: getRegular400Style14(color: ColorManager.black300),
                     ),
                   ],
                 ),
                 trailing: Container(
-                  decoration:BoxDecoration(
-                    shape:BoxShape.circle,
-                    color:ColorManager.gray
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: ColorManager.gray,
                   ),
                   child: Padding(
-                    padding:EdgeInsets.all(12.w),
+                    padding: EdgeInsets.all(12.w),
                     child: SvgPicture.asset(
                       IconManager.location,
-                      height:20,
-                      width:20,
+                      height: 20,
+                      width: 20,
                     ),
                   ),
                 ),
               ),
               SizedBox(height: 12.h),
               Padding(
-                padding:EdgeInsets.symmetric(horizontal:20.w),
+                padding: EdgeInsets.symmetric(horizontal: 20.w),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -126,29 +130,29 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         color: ColorManager.black300,
                       ),
                       suffixIcon: Padding(
-                        padding: EdgeInsets.only(right:12.w),
+                        padding: EdgeInsets.only(right: 12.w),
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             GestureDetector(
-                              onTap:(){},
+                              onTap: () {},
                               child: SvgPicture.asset(
                                 IconManager.preference,
-                                height:20,
-                                width:20,
+                                height: 20,
+                                width: 20,
                                 colorFilter: ColorFilter.mode(
                                   ColorManager.black300,
                                   BlendMode.srcIn,
                                 ),
                               ),
                             ),
-                            SizedBox(width:12.w),
+                            SizedBox(width: 12.w),
                             GestureDetector(
-                              onTap:(){},
+                              onTap: () {},
                               child: SvgPicture.asset(
                                 IconManager.album,
-                                height:20,
-                                width:20,
+                                height: 20,
+                                width: 20,
                                 colorFilter: ColorFilter.mode(
                                   ColorManager.black300,
                                   BlendMode.srcIn,
@@ -158,9 +162,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                           ],
                         ),
                       ),
-                      suffixIconConstraints: BoxConstraints(
-                        minWidth:65.w,
-                      ),
+                      suffixIconConstraints: BoxConstraints(minWidth: 65.w),
                     ),
                     SizedBox(height: 20.h),
                     SizedBox(
@@ -171,12 +173,17 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         itemCount: 4,
                         itemBuilder: (context, index) {
                           return Padding(
-                            padding:EdgeInsets.symmetric(horizontal:2.w),
+                            padding: EdgeInsets.symmetric(horizontal: 2.w),
                             child: Container(
                               width: double.maxFinite,
                               decoration: BoxDecoration(
                                 borderRadius: BorderRadius.circular(20.r),
-                                  image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                image: DecorationImage(
+                                  image: NetworkImage(
+                                    "https://i.pravatar.cc/150?u=a042581f4e29026704d",
+                                  ),
+                                  fit: BoxFit.fill,
+                                ),
                               ),
                               child: Padding(
                                 padding: EdgeInsets.symmetric(horizontal: 20.w),
@@ -248,13 +255,12 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         physics: NeverScrollableScrollPhysics(),
                         shrinkWrap: true,
                         itemCount: icon.length,
-                        gridDelegate:
-                            SliverGridDelegateWithFixedCrossAxisCount(
-                              crossAxisCount: 3,
-                              crossAxisSpacing: 12.w,
-                              mainAxisSpacing: 12.h,
-                              childAspectRatio: 1,
-                            ),
+                        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                          crossAxisCount: 3,
+                          crossAxisSpacing: 12.w,
+                          mainAxisSpacing: 12.h,
+                          childAspectRatio: 1,
+                        ),
                         itemBuilder: (context, index) {
                           final selection = selectedIndex == index;
 
@@ -279,28 +285,31 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                 padding: EdgeInsets.all(12.w),
                                 child: Column(
                                   mainAxisAlignment: MainAxisAlignment.center,
-                                  crossAxisAlignment:
-                                      CrossAxisAlignment.center,
+                                  crossAxisAlignment: CrossAxisAlignment.center,
                                   children: [
                                     SvgPicture.asset(
                                       icon[index],
-                                      height:36.h,
-                                      width:36.w,
+                                      height: 36.h,
+                                      width: 36.w,
                                       colorFilter: ColorFilter.mode(
-                                       selection? ColorManager.white:ColorManager.black400,
+                                        selection
+                                            ? ColorManager.white
+                                            : ColorManager.black400,
                                         BlendMode.srcIn,
                                       ),
                                     ),
                                     SizedBox(height: 6.h),
-                                    Text(
-                                      title[index],
-                                      textAlign: TextAlign.center,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: getMedium500Style12(
-                                        color: selection
-                                            ? ColorManager.white
-                                            : ColorManager.black400,
+                                    Flexible(
+                                      child: Text(
+                                        title[index],
+                                        textAlign: TextAlign.center,
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: getMedium500Style12(
+                                          color: selection
+                                              ? ColorManager.white
+                                              : ColorManager.black400,
+                                        ),
                                       ),
                                     ),
                                   ],
@@ -327,8 +336,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                           children: [
                             SvgPicture.asset(
                               IconManager.other,
-                              height:28.h,
-                              width:28.w,
+                              height: 28.h,
+                              width: 28.w,
                               colorFilter: ColorFilter.mode(
                                 ColorManager.black400,
                                 BlendMode.srcIn,
@@ -358,13 +367,12 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                       child: GridView.builder(
                         scrollDirection: Axis.horizontal,
                         itemCount: 2,
-                        gridDelegate:
-                            SliverGridDelegateWithFixedCrossAxisCount(
-                              crossAxisCount: 1,
-                              crossAxisSpacing: 12.w,
-                              mainAxisSpacing: 12.h,
-                              childAspectRatio: 0.8,
-                            ),
+                        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                          crossAxisCount: 1,
+                          crossAxisSpacing: 12.w,
+                          mainAxisSpacing: 12.h,
+                          childAspectRatio: 0.8,
+                        ),
                         itemBuilder: (context, index) {
                           return Container(
                             decoration: BoxDecoration(
@@ -384,9 +392,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                     height: 121.h,
                                     width: double.maxFinite,
                                     decoration: BoxDecoration(
-                                      borderRadius: BorderRadius.circular(
-                                        12.r,
-                                      ),
+                                      borderRadius: BorderRadius.circular(12.r),
                                       image: DecorationImage(
                                         image: AssetImage(ImageManager.wavy),
                                         fit: BoxFit.fill,
@@ -411,8 +417,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                               child: Text(
                                                 "40% Off",
                                                 style: getMedium500Style10(
-                                                  color:
-                                                      ColorManager.black500,
+                                                  color: ColorManager.black500,
                                                 ),
                                               ),
                                             ),
@@ -426,8 +431,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                               padding: EdgeInsets.all(5.w),
                                               child: SvgPicture.asset(
                                                 IconManager.favourite,
-                                                height:14,
-                                                width:14,
+                                                height: 14,
+                                                width: 14,
                                               ),
                                             ),
                                           ),
@@ -437,8 +442,9 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                   ),
                                   SizedBox(height: 4.h),
                                   Row(
+                                    mainAxisAlignment:MainAxisAlignment.spaceBetween,
                                     children: [
-                                      Expanded(
+                                      Flexible(
                                         child: Text(
                                           //maxLines: 1,
                                           // overflow: TextOverflow.ellipsis,
@@ -457,8 +463,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                         children: [
                                           SvgPicture.asset(
                                             IconManager.star,
-                                            height:14,
-                                            width:14,
+                                            height: 14,
+                                            width: 14,
                                           ),
                                           SizedBox(width: 4.w),
                                           Text(
@@ -476,8 +482,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                     children: [
                                       SvgPicture.asset(
                                         IconManager.mosqueLocation,
-                                        height:16,
-                                        width:16,
+                                        height: 16,
+                                        width: 16,
                                       ),
                                       SizedBox(width: 4.w),
                                       Text(
@@ -493,8 +499,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                     children: [
                                       SvgPicture.asset(
                                         IconManager.location,
-                                        height:14,
-                                        width:14,
+                                        height: 14,
+                                        width: 14,
                                       ),
                                       SizedBox(width: 4.w),
                                       Text(
