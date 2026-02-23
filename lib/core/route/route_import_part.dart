@@ -90,6 +90,11 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
+import '../../presentation/customerScreen/profile_setting/change_password/view/change_password_screen.dart';
+import '../../presentation/customerScreen/profile_setting/change_password_oTP/view/change_password_otp_screen.dart';
+import '../../presentation/customerScreen/profile_setting/payments_payout/view/payments_payout_screen.dart';
+import '../../presentation/customerScreen/profile_setting/profile/view/profile_screen.dart';
+import '../../presentation/customerScreen/profile_setting/profile_forgot_password/view/profile_forgot_password_screen.dart';
 import '../../presentation/event_planner/home/FindVendors/view/find_vendors_screen.dart';
 import '../../presentation/event_planner/home/milestones/screen/view/milestones_screen.dart';
 import '../../presentation/event_planner/home/payment/screen/view/payment_confirmation_screen.dart';
