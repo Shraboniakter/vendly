@@ -89,4 +89,5 @@ class RouteName {
   static const String createMilestoneScreen = "/createMilestoneScreen ";
   static const String  createPaymentScreen= "/createPaymentScreen ";
   static const String  paymentBreakdownView = "/paymentBreakdownView ";
+  static const String  reviewApprovalScreen = "/reviewApprovalScreen ";
 }

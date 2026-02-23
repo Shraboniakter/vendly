@@ -5,8 +5,9 @@ import 'package:david_nlm_orderid/core/constansts/color_manger.dart';
 class CustomMultiSelectDropdown extends StatefulWidget {
   final List<String> items;
   final String hint;
+  final Color? color;
 
-  const CustomMultiSelectDropdown({super.key, required this.items, this.hint = "Select"});
+  const CustomMultiSelectDropdown({super.key, required this.items, this.hint = "Select", this.color});
 
   @override
   State<CustomMultiSelectDropdown> createState() => _CustomMultiSelectDropdownState();
@@ -22,7 +23,7 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
     return Container(
       padding: EdgeInsets.symmetric(horizontal:12.w, vertical:5.h),
       decoration: BoxDecoration(
-        color: ColorManager.normal25,
+        color: widget.color ?? ColorManager.normal25,
         borderRadius: BorderRadius.circular(12.r),
       ),
       child: DropdownButtonHideUnderline(

@@ -30,26 +30,26 @@ class AddYourFirstEvent extends ConsumerWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text("Event",style: TextStyle(fontSize: 16.sp,fontWeight: FontWeight.w500),),
-            // Light gray background container
+
             SizedBox(height: 12.h,),
             Container(
               width: double.infinity,
               padding: const EdgeInsets.symmetric(vertical: 60, horizontal: 20),
               decoration: BoxDecoration(
-                color: const Color(0xFFF1F5F5), // Light gray/blue tint
+                color: const Color(0xFFF1F5F5),
                 borderRadius: BorderRadius.circular(20),
               ),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  // Icon (Calendar with a slash)
+
                   const Icon(
                     Icons.event_busy_rounded,
                     size: 80,
-                    color: Color(0xFF8B66FF), // Purple color
+                    color: Color(0xFF8B66FF),
                   ),
                   const SizedBox(height: 16),
-                  // Title Text
+
                   const Text(
                     'Events Not Found',
                     style: TextStyle(
@@ -59,7 +59,7 @@ class AddYourFirstEvent extends ConsumerWidget {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  // Outlined Button
+
                   OutlinedButton(
                     onPressed: () {
                       ref
@@ -88,7 +88,7 @@ class AddYourFirstEvent extends ConsumerWidget {
           ],
         ),
       ),
-      // Floating Action Button (FAB)
+
       floatingActionButton: FloatingActionButton(
         onPressed: () {
 
