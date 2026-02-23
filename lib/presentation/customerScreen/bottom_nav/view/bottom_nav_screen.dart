@@ -2,7 +2,7 @@ import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../../Home/view/home_screen.dart';
+import '../../Home/home_screen/view/home_screen.dart';
 import '../../booking/view/booking_screen.dart';
 import '../../message/message_scrreen/view/message_screen.dart';
 import '../../more/view/more_screen.dart';

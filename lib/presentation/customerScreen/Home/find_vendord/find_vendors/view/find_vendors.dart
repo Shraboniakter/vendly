@@ -140,6 +140,7 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
                     onTap: () {
                       ref.read(findVendorsSelection.notifier).state = index;
                      index==0? Navigator.pushNamed(context, RouteName.photographerScreen):
+                     index==1? Navigator.pushNamed(context, RouteName.foodScreen):
                      index==4? Navigator.pushNamed(context, RouteName.makeupArtistScreen):
                      index==7? Navigator.pushNamed(context, RouteName.graphicDesignerScreen):
                      index==9? Navigator.pushNamed(context, RouteName.djScreen):
