@@ -21,12 +21,13 @@ class ChooseLocationScreen extends StatefulWidget {
 class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return Scaffold(
-      backgroundColor: ColorManager.white,
+      backgroundColor: theme.scaffoldBackgroundColor,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
-        surfaceTintColor: Colors.transparent,
-        elevation: 0,
+        //backgroundColor: ColorManager.white,
+        // surfaceTintColor: Colors.transparent,
+        //elevation: 0,
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
@@ -48,17 +49,13 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                     children: [
                       Text(
                         "Choose your location",
-                        style: getSemiBold600Style24(
-                          color: ColorManager.black700,
-                        ),
+                        style: theme.textTheme.headlineLarge,
                       ),
                       SizedBox(height: 8.h),
                       Text(
                         textAlign: TextAlign.center,
                         "Let’s find your unforgettable event. Choose a location below to get started.",
-                        style: getRegular400Style16(
-                          color: ColorManager.black300,
-                        ),
+                        style: theme.textTheme.bodyLarge,
                       ),
                     ],
                   ),

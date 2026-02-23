@@ -64,5 +64,5 @@ class ColorManager {
   static const Color textLight = Color(0xFFFFFFFF);
 
   static const Color surfaceLight = Color(0xffF6F8FA);
-  static const Color surfaceDark = Color(0xFF1C162E);
+  static const Color surfaceDark = Color(0xFF2E2745);
 }

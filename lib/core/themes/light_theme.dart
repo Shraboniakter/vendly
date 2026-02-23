@@ -17,12 +17,12 @@ class LightTheme {
       //error: ColorManager.error,
       onError: Colors.white,
     ),
-    appBarTheme: const AppBarTheme(
-      color: Colors.white,
+    appBarTheme: AppBarTheme(
+      color: ColorManager.primaryLight,
       elevation: 0,
       iconTheme: IconThemeData(color: Colors.black),
       titleTextStyle: TextStyle(
-        color: Colors.black,
+        color: ColorManager.textDark,
         fontSize: 20,
         fontWeight: FontWeight.bold,
       ),

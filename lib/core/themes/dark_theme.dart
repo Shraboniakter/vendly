@@ -15,12 +15,12 @@ class DarkTheme {
 
       error: ColorManager.red,
     ),
-    appBarTheme: const AppBarTheme(
-      color: Colors.black,
+    appBarTheme: AppBarTheme(
+      color: ColorManager.primaryDark,
       elevation: 0,
       iconTheme: IconThemeData(color: Colors.white),
       titleTextStyle: TextStyle(
-        color: Colors.white,
+        color: ColorManager.textLight,
         fontSize: 20,
         fontWeight: FontWeight.bold,
       ),
