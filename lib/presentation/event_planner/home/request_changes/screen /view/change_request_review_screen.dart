@@ -15,7 +15,10 @@ class ChangeRequestReviewScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
+
         elevation: 0,
         leading: Padding(
           padding: const EdgeInsets.all(8.0),
@@ -38,34 +41,37 @@ class ChangeRequestReviewScreen extends StatelessWidget {
       ),
       body: Padding(
         padding: EdgeInsets.symmetric(horizontal: 20.w),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            _buildServiceCard(),
+        child: SingleChildScrollView(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _buildServiceCard(),
+                
+              SizedBox(height: 25.h),
+                
+              const FieldLabel(text: "Customer Note"),
+                
+              CommonInputField(
+                hint:
+                    "I want to change my budget from \$120K to \$130K to accommodate the extra floral arrangements",
+                max: 6,
+              ),
+              SizedBox(height: 195,),
+                
 
-            SizedBox(height: 25.h),
-
-            const FieldLabel(text: "Customer Note"),
-
-            CommonInputField(
-              hint:
-                  "I want to change my budget from \$120K to \$130K to accommodate the extra floral arrangements",
-              max: 6,
-            ),
-
-            const Spacer(),
-            PrimaryButton(title: "Edit", onTap: () {
-              Navigator.pushNamed(
-                  context,
-                  RouteName.approvedPaymentScreen
-              );
-            }),
-
-            SizedBox(height: 12.h),
-            CustomOutlinedButton(text: "Reject", onTap: () {}),
-
-            SizedBox(height: 20.h),
-          ],
+              PrimaryButton(title: "Edit", onTap: () {
+                Navigator.pushNamed(
+                    context,
+                    RouteName.approvedPaymentScreen
+                );
+              }),
+                
+              SizedBox(height: 12.h),
+              CustomOutlinedButton(text: "Reject", onTap: () {}),
+                
+              SizedBox(height: 20.h),
+            ],
+          ),
         ),
       ),
     );

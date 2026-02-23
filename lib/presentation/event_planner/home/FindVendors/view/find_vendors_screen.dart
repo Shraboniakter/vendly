@@ -13,13 +13,47 @@ class FindVendorsScreen extends StatefulWidget {
 }
 
 class _FindVendorsScreenState extends State<FindVendorsScreen> {
-
   final List<Map<String, dynamic>> vendors = [
-    {"name": "Gourmet Bites Catering", "rating": "4.6", "reviews": "124", "price": "2000", "status": "Available Jan 24", "isSelected": true},
-    {"name": "Royal Bloom Decor", "rating": "4.6", "reviews": "124", "price": "2200", "status": "Available Jan 24", "isSelected": true},
-    {"name": "Capture The Moment", "rating": "4.6", "reviews": "124", "price": "1200", "status": "Booked Jan 24", "isSelected": false},
-    {"name": "SoundMax DJ Services", "rating": "4.6", "reviews": "124", "price": "1500", "status": "Booked Jan 24", "isSelected": false},
-    {"name": "Jose Villa (CA)", "rating": "4.6", "reviews": "124", "price": "1900", "status": "Available Jan 24", "isSelected": true},
+    {
+      "name": "Gourmet Bites Catering",
+      "rating": "4.6",
+      "reviews": "124",
+      "price": "2000",
+      "status": "Available Jan 24",
+      "isSelected": true,
+    },
+    {
+      "name": "Royal Bloom Decor",
+      "rating": "4.6",
+      "reviews": "124",
+      "price": "2200",
+      "status": "Available Jan 24",
+      "isSelected": true,
+    },
+    {
+      "name": "Capture The Moment",
+      "rating": "4.6",
+      "reviews": "124",
+      "price": "1200",
+      "status": "Booked Jan 24",
+      "isSelected": false,
+    },
+    {
+      "name": "SoundMax DJ Services",
+      "rating": "4.6",
+      "reviews": "124",
+      "price": "1500",
+      "status": "Booked Jan 24",
+      "isSelected": false,
+    },
+    {
+      "name": "Jose Villa (CA)",
+      "rating": "4.6",
+      "reviews": "124",
+      "price": "1900",
+      "status": "Available Jan 24",
+      "isSelected": true,
+    },
   ];
 
   @override
@@ -27,6 +61,9 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         leading: Padding(
           padding: EdgeInsets.all(8.r),
           child: CircleAvatar(
@@ -39,15 +76,17 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
         ),
         title: Text(
           "Find Vendors",
-          style: TextStyle(color: Colors.black, fontWeight: FontWeight.w500, fontSize: 18.sp),
+          style: TextStyle(
+            color: Colors.black,
+            fontWeight: FontWeight.w500,
+            fontSize: 18.sp,
+          ),
         ),
-        backgroundColor: Colors.white,
-        elevation: 0,
+
         centerTitle: true,
       ),
       body: Column(
         children: [
-
           Padding(
             padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 10.h),
             child: Container(
@@ -55,7 +94,9 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(30.r),
-                border: Border.all(color: const Color(0xFF8B66FF).withOpacity(0.5)),
+                border: Border.all(
+                  color: const Color(0xFF8B66FF).withOpacity(0.5),
+                ),
               ),
               child: TextField(
                 decoration: InputDecoration(
@@ -63,12 +104,15 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
                   hintStyle: TextStyle(color: Colors.grey, fontSize: 14.sp),
                   border: InputBorder.none,
                   icon: Icon(Icons.search, color: Colors.grey, size: 22.sp),
-                  suffixIcon: Icon(Icons.tune, color: Colors.black54, size: 20.sp),
+                  suffixIcon: Icon(
+                    Icons.tune,
+                    color: Colors.black54,
+                    size: 20.sp,
+                  ),
                 ),
               ),
             ),
           ),
-
 
           Expanded(
             child: ListView.builder(
@@ -84,18 +128,15 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
             padding: EdgeInsets.all(20.w),
             child: Column(
               children: [
-                PrimaryButton(title: "Send invitation", onTap: (){
-                  Navigator.pushNamed(
-                    context,
-                    RouteName.invitationsScreen
-                  );
-                }),
+                PrimaryButton(
+                  title: "Send invitation",
+                  onTap: () {
+                    Navigator.pushNamed(context, RouteName.invitationsScreen);
+                  },
+                ),
 
                 SizedBox(height: 12.h),
-                CustomOutlinedButton(text: "Invited", onTap: (){
-
-                }),
-
+                CustomOutlinedButton(text: "Invited", onTap: () {}),
               ],
             ),
           ),
@@ -117,7 +158,6 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
       ),
       child: Row(
         children: [
-
           ClipRRect(
             borderRadius: BorderRadius.circular(12.r),
             child: Container(
@@ -133,14 +173,23 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(vendor['name'], style: TextStyle(fontSize: 15.sp, fontWeight: FontWeight.bold)),
+                Text(
+                  vendor['name'],
+                  style: TextStyle(
+                    fontSize: 15.sp,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
                 SizedBox(height: 4.h),
                 Row(
                   children: [
                     Icon(Icons.star, color: Colors.orange, size: 14.sp),
                     Text(
                       " ${vendor['rating']} (${vendor['reviews']}) • \$${vendor['price']}",
-                      style: TextStyle(fontSize: 12.sp, color: Colors.grey[600]),
+                      style: TextStyle(
+                        fontSize: 12.sp,
+                        color: Colors.grey[600],
+                      ),
                     ),
                   ],
                 ),
@@ -157,7 +206,6 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
             ),
           ),
 
-
           GestureDetector(
             onTap: () {
               setState(() {
@@ -168,10 +216,14 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
               width: 24.w,
               height: 24.w,
               decoration: BoxDecoration(
-                color: vendor['isSelected'] ? const Color(0xFF8B66FF) : Colors.white,
+                color: vendor['isSelected']
+                    ? const Color(0xFF8B66FF)
+                    : Colors.white,
                 borderRadius: BorderRadius.circular(6.r),
                 border: Border.all(
-                  color: vendor['isSelected'] ? const Color(0xFF8B66FF) : Colors.grey.shade300,
+                  color: vendor['isSelected']
+                      ? const Color(0xFF8B66FF)
+                      : Colors.grey.shade300,
                 ),
               ),
               child: vendor['isSelected']
@@ -183,5 +235,4 @@ class _FindVendorsScreenState extends State<FindVendorsScreen> {
       ),
     );
   }
-
-  }
+}

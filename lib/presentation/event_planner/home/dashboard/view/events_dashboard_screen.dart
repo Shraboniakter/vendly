@@ -12,9 +12,11 @@ class EventsDashboard extends ConsumerWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
-        elevation: 0,
-        // Leading property-te back button-ti dite hobe
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
+
+
         leading: Padding(
           padding: const EdgeInsets.all(8.0),
           child: Container(
@@ -23,7 +25,7 @@ class EventsDashboard extends ConsumerWidget {
               shape: BoxShape.circle,
             ),
             child: IconButton(
-              // size 16 thakle button-ti chotto dekhabe, box-er center-e thakbe
+
               icon: const Icon(
                 Icons.arrow_back,
                 color: Colors.black,
@@ -31,11 +33,11 @@ class EventsDashboard extends ConsumerWidget {
               ),
               onPressed: () =>          ref
                   .read(eventNavBarProvider.notifier)
-                  .onTabIndex(4)
+                  .onTabIndex(3)
             ),
           ),
         ),
-        // Title ebong Actions thik ache
+
         title: const Text(
           'Dashboard',
           style: TextStyle(color: Colors.black, ),
@@ -45,7 +47,7 @@ class EventsDashboard extends ConsumerWidget {
             padding: EdgeInsets.only(right: 16.0),
             child: CircleAvatar(
               radius: 18,
-              backgroundImage: NetworkImage('https://i.pravatar.cc/150?img=32'),
+              backgroundImage: AssetImage("assets/images/Ellipse 1.png",),
             ),
           )
         ],
@@ -58,7 +60,7 @@ class EventsDashboard extends ConsumerWidget {
             const Text('Analytics', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
             const SizedBox(height: 16),
 
-            // Analytics Grid
+
             GridView.count(
               shrinkWrap: true,
               physics: const NeverScrollableScrollPhysics(),
@@ -78,7 +80,7 @@ class EventsDashboard extends ConsumerWidget {
             const Text('Recent Events', style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
             const SizedBox(height: 16),
 
-            // Event List
+
             InkWell(
                 onTap: (){
                   Navigator.pushNamed(
@@ -113,7 +115,6 @@ class EventsDashboard extends ConsumerWidget {
     );
   }
 
-  // Stat Card Widget
   Widget _buildStatCard(String title, String value, Color color) {
     return Container(
       decoration: BoxDecoration(
@@ -131,7 +132,7 @@ class EventsDashboard extends ConsumerWidget {
     );
   }
 
-  // Event List Item Widget
+
   Widget _buildEventItem(String name, String date, String location, String status, Color statusColor, String imgUrl) {
     return Container(
       margin: const EdgeInsets.only(bottom: 12),
@@ -174,7 +175,7 @@ class EventsDashboard extends ConsumerWidget {
     );
   }
 
-  // Status Badge
+
   Widget _buildStatusBadge(String text, Color color) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),

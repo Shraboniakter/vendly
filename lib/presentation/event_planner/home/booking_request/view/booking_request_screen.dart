@@ -12,7 +12,9 @@ class BookingRequestScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         elevation: 0,
         leading: Padding(
           padding: const EdgeInsets.all(8.0),
@@ -37,11 +39,11 @@ class BookingRequestScreen extends StatelessWidget {
         padding: const EdgeInsets.all(16.0),
         child: Column(
           children: [
-            // Event Header Card
+
             _buildEventHeader(),
             const SizedBox(height: 16),
 
-            // Main Details Container
+
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
@@ -135,10 +137,8 @@ class BookingRequestScreen extends StatelessWidget {
         children: [
           ClipRRect(
             borderRadius: BorderRadius.circular(15),
-            child: Image.network(
-              'https://images.unsplash.com/photo-1519741497674-611481863552?w=200',
-              width: 80,
-              height: 80,
+            child:  Image.asset(
+              'assets/images/Image.png',
               fit: BoxFit.cover,
             ),
           ),
@@ -234,8 +234,8 @@ class BookingRequestScreen extends StatelessWidget {
       itemCount: 6,
       itemBuilder: (context, index) => ClipRRect(
         borderRadius: BorderRadius.circular(12),
-        child: Image.network(
-          'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=150',
+        child: Image.asset(
+          'assets/images/Rectangle 6.png',
           fit: BoxFit.cover,
         ),
       ),
