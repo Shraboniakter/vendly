@@ -122,10 +122,15 @@ class _FashionPackagesState extends State<FashionPackages> {
                             "4.6",
                             style: getSemiBold600Style12(color: ColorManager.black700),
                           ),
-                          Text(
-                            "(124 Reviews)",
-                            style: getRegular400Style12(color: ColorManager.black300),
-                          ),
+                          GestureDetector(
+                            onTap:(){
+                              Navigator.pushNamed(context, RouteName.allReviewsScreen);
+                            },
+                            child: Text(
+                              "(124 Reviews)",
+                              style: getRegular400Style12(color: ColorManager.black300),
+                            ),
+                          )
                         ],
                       ),
                     ],

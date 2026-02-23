@@ -139,8 +139,18 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const AgreementScreen(),);
      case RouteName.messageChat:
         return MaterialPageRoute(builder: (_) => const MessageChat(),);
+     case RouteName.cateringDetails:
+        return MaterialPageRoute(builder: (_) => const CateringDetails(),);
+     case RouteName.cateringSpecialties:
+        return MaterialPageRoute(builder: (_) => const CateringSpecialties(),);
+      case RouteName.cateringBooking:
+        return MaterialPageRoute(builder: (_) => const CateringBooking(),);
+     case RouteName.cateringInformation:
+        return MaterialPageRoute(builder: (_) => const CateringInformation(),);
       case RouteName.eventPlannerScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
+     case RouteName.allReviewsScreen:
+        return MaterialPageRoute(builder: (_) => const AllReviewsScreen());
 
         //Role Event
       case RouteName. addYourFirstEvent:
@@ -166,7 +176,6 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) =>  PaymentBreakdownView());
       case RouteName.reviewApprovalScreen:
         return MaterialPageRoute(builder: (_) =>  ReviewApprovalScreen());
-
 
 
       default:

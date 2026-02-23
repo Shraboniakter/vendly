@@ -60,4 +60,9 @@ class IconManager {
   static String checkmark = '$baseUrl/checkmark.svg';
   static String question = '$baseUrl/question.svg';
   static String description = '$baseUrl/description.svg';
+  static String attach = '$baseUrl/attach_file.png';
+  static String send = '$baseUrl/Send.png';
+  static String block = '$baseUrl/bookmark-block-02.svg';
+  static String alert = '$baseUrl/alert-01.svg';
+  static String guest = '$baseUrl/guests.svg';
 }

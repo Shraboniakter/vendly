@@ -22,6 +22,7 @@ import '../../presentation/auth/signUp/view/new_password_screen.dart';
 import '../../presentation/auth/signUp/view/sign_up_screen.dart';
 
 import '../../presentation/customerScreen/Home/find_vendord/agreemeent/view/agreement_screen.dart';
+import '../../presentation/customerScreen/Home/find_vendord/all_reviews/view/all_reviews_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dJ_order_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_booking_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_details_screen.dart';
@@ -49,11 +50,15 @@ import '../../presentation/customerScreen/Home/find_vendord/fashion_rentals/view
 import '../../presentation/customerScreen/Home/find_vendord/fashion_rentals/view/fashion_packages.dart';
 import '../../presentation/customerScreen/Home/find_vendord/fashion_rentals/view/fashion_rentals_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/find_vendors/view/find_vendors.dart';
-import '../../presentation/customerScreen/Home/find_vendord/food/view/food_booking.dart';
-import '../../presentation/customerScreen/Home/find_vendord/food/view/food_details.dart';
-import '../../presentation/customerScreen/Home/find_vendord/food/view/food_information.dart';
-import '../../presentation/customerScreen/Home/find_vendord/food/view/food_screen.dart';
-import '../../presentation/customerScreen/Home/find_vendord/food/view/food_specialties.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/catering_screen/view/catering_booking.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/catering_screen/view/catering_details.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/catering_screen/view/catering_information.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/catering_screen/view/catering_specialties.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/food/view/food_booking.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/food/view/food_details.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/food/view/food_information.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/food/view/food_screen.dart';
+import '../../presentation/customerScreen/Home/find_vendord/food/food/view/food_specialties.dart';
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_booking_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_designer_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_designer_screen.dart';
