@@ -18,7 +18,9 @@ class AppRouter {
       case RouteName.forgotPasswordScreen:
         return MaterialPageRoute(builder: (_) => const ForgotPasswordScreen());
       case RouteName.forgotPasswordOtpScreen:
-        return MaterialPageRoute(builder: (_) => const ForgotPasswordOtpScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const ForgotPasswordOtpScreen(),
+        );
       case RouteName.setNewPasswordScreen:
         return MaterialPageRoute(builder: (_) => const SetNewPasswordScreen());
       case RouteName.resetSuccessScreen:
@@ -28,137 +30,195 @@ class AppRouter {
       case RouteName.chooseLocationScreen:
         return MaterialPageRoute(builder: (_) => const ChooseLocationScreen());
       case RouteName.chooseLocationMapScreen:
-        return MaterialPageRoute(builder: (_) => const ChooseLocationMapScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const ChooseLocationMapScreen(),
+        );
       case RouteName.customerBottomNavScreen:
-        return MaterialPageRoute(builder: (_) => const CustomerBottomNavScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const CustomerBottomNavScreen(),
+        );
       case RouteName.findVendors:
         return MaterialPageRoute(builder: (_) => const FindVendors());
       case RouteName.photographerScreen:
         return MaterialPageRoute(builder: (_) => const PhotographerScreen());
-       case RouteName.photographerDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const PhotographerDetailsScreen(),);
-        case RouteName.packagesScreen:
-        return MaterialPageRoute(builder: (_) => const PackagesScreen(),);
-        case RouteName.makeupArtistScreen:
-        return MaterialPageRoute(builder: (_) => const MakeupArtistScreen(),);
-        case RouteName.makeupArtistDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const MakeupArtistDetailsScreen(),);
-        case RouteName.makeupPackage:
-        return MaterialPageRoute(builder: (_) => const MakeupPackage(),);
-       case RouteName.calendarScreen:
-        return MaterialPageRoute(builder: (_) => const CalendarScreen(),);
-       case RouteName.makeupBookingDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const MakeupBookingDetailsScreen(),);
-       case RouteName.makeupBookingInformationScreen:
-        return MaterialPageRoute(builder: (_) => const MakeupBookingInformationScreen(),);
+      case RouteName.photographerDetailsScreen:
+        return MaterialPageRoute(
+          builder: (_) => const PhotographerDetailsScreen(),
+        );
+      case RouteName.packagesScreen:
+        return MaterialPageRoute(builder: (_) => const PackagesScreen());
+      case RouteName.makeupArtistScreen:
+        return MaterialPageRoute(builder: (_) => const MakeupArtistScreen());
+      case RouteName.makeupArtistDetailsScreen:
+        return MaterialPageRoute(
+          builder: (_) => const MakeupArtistDetailsScreen(),
+        );
+      case RouteName.makeupPackage:
+        return MaterialPageRoute(builder: (_) => const MakeupPackage());
+      case RouteName.calendarScreen:
+        return MaterialPageRoute(builder: (_) => const CalendarScreen());
+      case RouteName.makeupBookingDetailsScreen:
+        return MaterialPageRoute(
+          builder: (_) => const MakeupBookingDetailsScreen(),
+        );
+      case RouteName.makeupBookingInformationScreen:
+        return MaterialPageRoute(
+          builder: (_) => const MakeupBookingInformationScreen(),
+        );
       case RouteName.djScreen:
-        return MaterialPageRoute(builder: (_) => const DjScreen(),);
+        return MaterialPageRoute(builder: (_) => const DjScreen());
       case RouteName.eventRentalsScreen:
-        return MaterialPageRoute(builder: (_) => const EventRentalsScreen(),);
+        return MaterialPageRoute(builder: (_) => const EventRentalsScreen());
       case RouteName.djDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const DjDetailsScreen(),);
+        return MaterialPageRoute(builder: (_) => const DjDetailsScreen());
       case RouteName.eventRentalsDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const EventRentalsDetailsScreen(),);
-       case RouteName.eventRentalsSpecialtiesScreen:
-        return MaterialPageRoute(builder: (_) => const EventRentalsSpecialtiesScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EventRentalsDetailsScreen(),
+        );
+      case RouteName.eventRentalsSpecialtiesScreen:
+        return MaterialPageRoute(
+          builder: (_) => const EventRentalsSpecialtiesScreen(),
+        );
       case RouteName.djSpecialtiesScreen:
-        return MaterialPageRoute(builder: (_) => const DjSpecialtiesScreen(),);
-       case RouteName.eventRentalsBookingDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const EventRentalsBookingDetailsScreen(),);
-       case RouteName.djBookingDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const DjBookingDetailsScreen(),);
+        return MaterialPageRoute(builder: (_) => const DjSpecialtiesScreen());
+      case RouteName.eventRentalsBookingDetailsScreen:
+        return MaterialPageRoute(
+          builder: (_) => const EventRentalsBookingDetailsScreen(),
+        );
+      case RouteName.djBookingDetailsScreen:
+        return MaterialPageRoute(
+          builder: (_) => const DjBookingDetailsScreen(),
+        );
       case RouteName.eventRentalsOrderInformationScreen:
-        return MaterialPageRoute(builder: (_) => const EventRentalsOrderInformationScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EventRentalsOrderInformationScreen(),
+        );
       case RouteName.djOrderInformationScreen:
-        return MaterialPageRoute(builder: (_) => const DjOrderInformationScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const DjOrderInformationScreen(),
+        );
       case RouteName.photographerBookingDetails:
-        return MaterialPageRoute(builder: (_) => const PhotographerBookingDetails(),);
+        return MaterialPageRoute(
+          builder: (_) => const PhotographerBookingDetails(),
+        );
       case RouteName.photographerInformationScreen:
-        return MaterialPageRoute(builder: (_) => const PhotographerInformationScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const PhotographerInformationScreen(),
+        );
       case RouteName.graphicDesignerScreen:
-        return MaterialPageRoute(builder: (_) => const GraphicDesignerScreen(),);
+        return MaterialPageRoute(builder: (_) => const GraphicDesignerScreen());
       case RouteName.graphicDesignerDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const GraphicDesignerDetailsScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const GraphicDesignerDetailsScreen(),
+        );
       case RouteName.graphicSpecialtiesScreen:
-        return MaterialPageRoute(builder: (_) => const GraphicSpecialtiesScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const GraphicSpecialtiesScreen(),
+        );
       case RouteName.graphicBookingScreen:
-        return MaterialPageRoute(builder: (_) => const GraphicBookingScreen(),);
+        return MaterialPageRoute(builder: (_) => const GraphicBookingScreen());
       case RouteName.graphicInformationScreen:
-
       case RouteName.eventPlannerDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const EventPlannerDetailsScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EventPlannerDetailsScreen(),
+        );
       case RouteName.eventPlannerSpecialties:
-        return MaterialPageRoute(builder: (_) => const EventPlannerSpecialties(),);
+        return MaterialPageRoute(
+          builder: (_) => const EventPlannerSpecialties(),
+        );
       case RouteName.eventCalendarScreen:
-        return MaterialPageRoute(builder: (_) => const EventCalendarScreen(),);
+        return MaterialPageRoute(builder: (_) => const EventCalendarScreen());
       case RouteName.eventPlannerBookingScreen:
-        return MaterialPageRoute(builder: (_) => const EventPlannerBookingScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EventPlannerBookingScreen(),
+        );
       case RouteName.eventPlannerInformationScreen:
-        return MaterialPageRoute(builder: (_) => const EventPlannerInformationScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EventPlannerInformationScreen(),
+        );
       case RouteName.equipmentRentalsScreen:
-        return MaterialPageRoute(builder: (_) => const EquipmentRentalsScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EquipmentRentalsScreen(),
+        );
       case RouteName.equipmentDetailsScreen:
-        return MaterialPageRoute(builder: (_) => const EquipmentDetailsScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EquipmentDetailsScreen(),
+        );
       case RouteName.equipmentPackagesScreen:
-        return MaterialPageRoute(builder: (_) => const EquipmentPackagesScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EquipmentPackagesScreen(),
+        );
       case RouteName.equipmentBookingScreen:
-        return MaterialPageRoute(builder: (_) => const EquipmentBookingScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const EquipmentBookingScreen(),
+        );
       case RouteName.equipmentInformation:
-        return MaterialPageRoute(builder: (_) => const EquipmentInformation(),);
+        return MaterialPageRoute(builder: (_) => const EquipmentInformation());
       case RouteName.luxuryScreen:
-        return MaterialPageRoute(builder: (_) => const LuxuryScreen(),);
+        return MaterialPageRoute(builder: (_) => const LuxuryScreen());
       case RouteName.luxuryDetails:
-        return MaterialPageRoute(builder: (_) => const LuxuryDetails(),);
+        return MaterialPageRoute(builder: (_) => const LuxuryDetails());
       case RouteName.luxuryPackages:
-        return MaterialPageRoute(builder: (_) => const LuxuryPackages(),);
-     case RouteName.luxuryBooking:
-        return MaterialPageRoute(builder: (_) => const LuxuryBooking(),);
+        return MaterialPageRoute(builder: (_) => const LuxuryPackages());
+      case RouteName.luxuryBooking:
+        return MaterialPageRoute(builder: (_) => const LuxuryBooking());
       case RouteName.luxuryInformation:
-        return MaterialPageRoute(builder: (_) => const LuxuryInformation(),);
+        return MaterialPageRoute(builder: (_) => const LuxuryInformation());
       case RouteName.fashionRentalsScreen:
-        return MaterialPageRoute(builder: (_) => const FashionRentalsScreen(),);
+        return MaterialPageRoute(builder: (_) => const FashionRentalsScreen());
       case RouteName.fashionDetails:
-        return MaterialPageRoute(builder: (_) => const FashionDetails(),);
+        return MaterialPageRoute(builder: (_) => const FashionDetails());
       case RouteName.fashionPackages:
-        return MaterialPageRoute(builder: (_) => const FashionPackages(),);
+        return MaterialPageRoute(builder: (_) => const FashionPackages());
       case RouteName.fashionBooking:
-        return MaterialPageRoute(builder: (_) => const FashionBooking(),);
+        return MaterialPageRoute(builder: (_) => const FashionBooking());
       case RouteName.fashionInformation:
-        return MaterialPageRoute(builder: (_) => const FashionInformation(),);
+        return MaterialPageRoute(builder: (_) => const FashionInformation());
       case RouteName.foodScreen:
-        return MaterialPageRoute(builder: (_) => const FoodScreen(),);
+        return MaterialPageRoute(builder: (_) => const FoodScreen());
       case RouteName.foodDetails:
-        return MaterialPageRoute(builder: (_) => const FoodDetails(),);
-       case RouteName.foodSpecialties:
-        return MaterialPageRoute(builder: (_) => const FoodSpecialties(),);
+        return MaterialPageRoute(builder: (_) => const FoodDetails());
+      case RouteName.foodSpecialties:
+        return MaterialPageRoute(builder: (_) => const FoodSpecialties());
       case RouteName.foodBooking:
-        return MaterialPageRoute(builder: (_) => const FoodBooking(),);
+        return MaterialPageRoute(builder: (_) => const FoodBooking());
       case RouteName.foodInformation:
-        return MaterialPageRoute(builder: (_) => const FoodInformation(),);
+        return MaterialPageRoute(builder: (_) => const FoodInformation());
       case RouteName.agreementScreen:
-        return MaterialPageRoute(builder: (_) => const AgreementScreen(),);
-     case RouteName.messageChat:
-        return MaterialPageRoute(builder: (_) => const MessageChat(),);
-     case RouteName.cateringDetails:
-        return MaterialPageRoute(builder: (_) => const CateringDetails(),);
-     case RouteName.cateringSpecialties:
-        return MaterialPageRoute(builder: (_) => const CateringSpecialties(),);
+        return MaterialPageRoute(builder: (_) => const AgreementScreen());
+      case RouteName.messageChat:
+        return MaterialPageRoute(builder: (_) => const MessageChat());
+      case RouteName.cateringDetails:
+        return MaterialPageRoute(builder: (_) => const CateringDetails());
+      case RouteName.cateringSpecialties:
+        return MaterialPageRoute(builder: (_) => const CateringSpecialties());
       case RouteName.cateringBooking:
-        return MaterialPageRoute(builder: (_) => const CateringBooking(),);
-     case RouteName.cateringInformation:
-        return MaterialPageRoute(builder: (_) => const CateringInformation(),);
+        return MaterialPageRoute(builder: (_) => const CateringBooking());
+      case RouteName.cateringInformation:
+        return MaterialPageRoute(builder: (_) => const CateringInformation());
       case RouteName.eventPlannerScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
-     case RouteName.allReviewsScreen:
+      case RouteName.allReviewsScreen:
         return MaterialPageRoute(builder: (_) => const AllReviewsScreen());
+      // profile
+      case RouteName.profileForgotPasswordScreen:
+        return MaterialPageRoute(builder: (_) => const ProfileForgotPasswordScreen(),);
+      case RouteName.changePasswordScreen:
+        return MaterialPageRoute(builder: (_) => const ChangePasswordScreen());
+      case RouteName.changePasswordOtpScreen:
+        return MaterialPageRoute(builder: (_) => const ChangePasswordOtpScreen(),);
+        case RouteName.paymentsPayoutScreen:
+        return MaterialPageRoute(builder: (_) => const PaymentsPayoutScreen(),);
+      case RouteName.profileScreen:
+        return MaterialPageRoute(builder: (_) => const ProfileScreen());
 
-        //Role Event
-      case RouteName. addYourFirstEvent:
+      //Role Event
+      case RouteName.addYourFirstEvent:
         return MaterialPageRoute(builder: (_) => const AddYourFirstEvent());
 
-      case RouteName. eventBottomNavScreen:
+      case RouteName.eventBottomNavScreen:
         return MaterialPageRoute(builder: (_) => const EventBottomNavScreen());
-      case RouteName. bookingRequestScreen:
+      case RouteName.bookingRequestScreen:
         return MaterialPageRoute(builder: (_) => const BookingRequestScreen());
       case RouteName.createServiceScreen:
         return MaterialPageRoute(builder: (_) => CreateServiceScreen());
@@ -171,12 +231,11 @@ class AppRouter {
       case RouteName.createMilestoneScreen:
         return MaterialPageRoute(builder: (_) => const CreateMilestoneScreen());
       case RouteName.createPaymentScreen:
-        return MaterialPageRoute(builder: (_) =>  CreatePaymentScreen());
+        return MaterialPageRoute(builder: (_) => CreatePaymentScreen());
       case RouteName.paymentBreakdownView:
-        return MaterialPageRoute(builder: (_) =>  PaymentBreakdownView());
+        return MaterialPageRoute(builder: (_) => PaymentBreakdownView());
       case RouteName.reviewApprovalScreen:
-        return MaterialPageRoute(builder: (_) =>  ReviewApprovalScreen());
-
+        return MaterialPageRoute(builder: (_) => ReviewApprovalScreen());
 
       default:
         return unDefineRoute();
