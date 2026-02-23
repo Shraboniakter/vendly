@@ -12,6 +12,9 @@ class MilestonesPaymentScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         leading: Padding(
           padding: EdgeInsets.all(8.0.r),
           child: CircleAvatar(
@@ -38,8 +41,7 @@ class MilestonesPaymentScreen extends StatelessWidget {
             ),
           ),
         ],
-        backgroundColor: Colors.white,
-        elevation: 0,
+
         centerTitle: true,
       ),
       body: Stack(
@@ -75,12 +77,12 @@ class MilestonesPaymentScreen extends StatelessWidget {
             bottom: 20.h,
             left: 20.w,
             right: 20.w,
-            child: PrimaryButton(title: "Payment", onTap: () {
-              Navigator.pushNamed(
-                context,
-                RouteName.milestoneDetailsScreen
-              );
-            }),
+            child: PrimaryButton(
+              title: "Payment",
+              onTap: () {
+                Navigator.pushNamed(context, RouteName.milestoneDetailsScreen);
+              },
+            ),
           ),
 
           Positioned(

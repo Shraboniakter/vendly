@@ -1,5 +1,6 @@
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class MilestoneDetailsScreen extends StatelessWidget {
@@ -10,6 +11,9 @@ class MilestoneDetailsScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         leading: Padding(
           padding: EdgeInsets.all(8.r),
           child: CircleAvatar(
@@ -28,7 +32,7 @@ class MilestoneDetailsScreen extends StatelessWidget {
             fontSize: 18.sp,
           ),
         ),
-        backgroundColor: Colors.white,
+        // backgroundColor: Colors.white,
         elevation: 0,
         centerTitle: true,
       ),
