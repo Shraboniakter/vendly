@@ -7,7 +7,6 @@ class CustomMultiSelectDropdown extends StatefulWidget {
   final String hint;
   final Color? color;
 
-  const CustomMultiSelectDropdown({super.key, required this.items, this.hint = "Select", this.color});
   const CustomMultiSelectDropdown({
     super.key,
     required this.items,
@@ -20,110 +19,74 @@ class CustomMultiSelectDropdown extends StatefulWidget {
 }
 
 class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
+  // Select kora items gulo ekhane thakbe
   final List<String> selectedItems = [];
 
-  @override
-  Widget build(BuildContext context) {
-    String displayText = selectedItems.isEmpty ? widget.hint : selectedItems.join(", ");
-
-    return Container(
-      padding: EdgeInsets.symmetric(horizontal:12.w, vertical:5.h),
-      decoration: BoxDecoration(
-        color: widget.color ?? ColorManager.normal25,
-        borderRadius: BorderRadius.circular(12.r),
-  // Open multi-select bottom sheet
   void _openMultiSelect() async {
+    // Modal-er bhetore temporary kaj korar jonno list
+    List<String> tempSelected = List.from(selectedItems);
+
     final result = await showModalBottomSheet<List<String>>(
       context: context,
+      isScrollControlled: true,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20.r)),
       ),
-      child: DropdownButtonHideUnderline(
-        child: DropdownButton<String>(
-          borderRadius:BorderRadius.all(Radius.circular(16.r)),
-          alignment: AlignmentDirectional.centerStart,
-          menuMaxHeight: 200.h,
-          menuWidth: 200.w,
-
-          dropdownColor: Colors.white,
-          isExpanded: true,
-          hint: Text(displayText),
-          icon: Icon(Icons.keyboard_arrow_down),
-          items: widget.items.map((item) {
-            final isSelected = selectedItems.contains(item);
-            return DropdownMenuItem<String>(
-              value: item,
-              child: StatefulBuilder(
-                builder: (context, menuSetState) {
-                  return InkWell(
-                    onTap: () {
-                      menuSetState(() {
-                        setState(() {
-                          if (isSelected) {
-                            selectedItems.remove(item);
+      builder: (context) {
         return StatefulBuilder(
           builder: (context, setModalState) {
             return Padding(
-              padding: EdgeInsets.all(12.w),
+              padding: EdgeInsets.all(16.w),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text(
                     "Operated Services",
-                    style: TextStyle(
-                        fontSize: 18.sp, fontWeight: FontWeight.bold),
+                    style: TextStyle(fontSize: 18.sp, fontWeight: FontWeight.bold),
                   ),
                   SizedBox(height: 16.h),
-                  ...widget.items.map((item) {
-                    final isSelected = tempSelected.contains(item);
-                    return CheckboxListTile(
-                      value: isSelected,
-                      activeColor: ColorManager.purpleShade,
-                      title: Text(item),
-                      onChanged: (value) {
-                        setModalState(() {
-                          if (value == true) {
-                            tempSelected.add(item);
-                          } else {
-                            selectedItems.add(item);
-                          }
-                        });
-                      });
-                    },
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 20.w,
-                          height: 20.h,
-                          decoration: BoxDecoration(
-                            color: isSelected ? ColorManager.purpleShade : Colors.transparent,
-                            borderRadius: BorderRadius.circular(4.r),
-                            border: Border.all(color: isSelected ? ColorManager.purpleShade : ColorManager.black200),
-                          ),
-                          child: isSelected
-                              ? Icon(Icons.check, size: 16.sp, color: ColorManager.white)
-                              : null,
-                        ),
-                        SizedBox(width: 8.w),
-                        Text(item),
-                      ],
+
+                  // Scrollable list of items
+                  ConstrainedBox(
+                    constraints: BoxConstraints(maxHeight: 400.h),
+                    child: ListView(
+                      shrinkWrap: true,
+                      children: widget.items.map((item) {
+                        final isSelected = tempSelected.contains(item);
+                        return CheckboxListTile(
+                          value: isSelected,
+                          activeColor: ColorManager.purpleShade,
+                          title: Text(item),
+                          onChanged: (value) {
+                            setModalState(() {
+                              if (value == true) {
+                                tempSelected.add(item);
+                              } else {
+                                tempSelected.remove(item);
+                              }
+                            });
+                          },
+                        );
+                      }).toList(),
                     ),
-                  );
-                },
-              ),
-            );
-          }).toList(),
-          onChanged: (_) {},
-                      },
-                    );
-                  }).toList(),
-                  SizedBox(height: 12.h),
-                  ElevatedButton(
-                    onPressed: () {
-                      Navigator.pop(context, tempSelected);
-                    },
-                    child: Text("Done"),
                   ),
+
+                  SizedBox(height: 16.h),
+
+                  // Done Button
+                  SizedBox(
+                    width: double.infinity,
+                    child: ElevatedButton(
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: ColorManager.purpleShade,
+                        padding: EdgeInsets.symmetric(vertical: 14.h),
+                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(25.r)),
+                      ),
+                      onPressed: () => Navigator.pop(context, tempSelected),
+                      child: const Text("Done", style: TextStyle(color: Colors.white)),
+                    ),
+                  ),
+                  SizedBox(height: 10.h),
                 ],
               ),
             );
@@ -132,20 +95,19 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
       },
     );
 
+    // Modal bondho hole main state update hobe
     if (result != null) {
       setState(() {
-        selectedItems
-          ..clear()
-          ..addAll(result);
+        selectedItems.clear();
+        selectedItems.addAll(result);
       });
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    String displayText = selectedItems.isEmpty
-        ? widget.hint
-        : selectedItems.join(", ");
+    // Multiple selection join kore dekhano
+    String displayText = selectedItems.isEmpty ? widget.hint : selectedItems.join(", ");
 
     return GestureDetector(
       onTap: _openMultiSelect,
@@ -154,7 +116,7 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
         decoration: BoxDecoration(
           color: widget.color ?? ColorManager.normal25,
           borderRadius: BorderRadius.circular(12.r),
-          border: Border.all(color: ColorManager.black200),
+          border: Border.all(color: ColorManager.black200.withOpacity(0.5)),
         ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -162,10 +124,14 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
             Expanded(
               child: Text(
                 displayText,
+                style: TextStyle(
+                  color: selectedItems.isEmpty ? Colors.grey : Colors.black,
+                  fontSize: 14.sp,
+                ),
                 overflow: TextOverflow.ellipsis,
               ),
             ),
-            Icon(Icons.keyboard_arrow_down),
+            const Icon(Icons.keyboard_arrow_down, color: Colors.grey),
           ],
         ),
       ),
