@@ -7,11 +7,11 @@ class CustomMultiSelectDropdown extends StatefulWidget {
   final String hint;
   final Color? color;
 
-  const CustomMultiSelectDropdown({super.key, required this.items, this.hint = "Select", this.color});
   const CustomMultiSelectDropdown({
     super.key,
     required this.items,
-    this.hint = "Location",
+    this.hint = "Select",
+    this.color,
   });
 
   @override
@@ -23,15 +23,7 @@ class _CustomMultiSelectDropdownState
     extends State<CustomMultiSelectDropdown> {
   final List<String> selectedItems = [];
 
-  @override
-  Widget build(BuildContext context) {
-    String displayText = selectedItems.isEmpty ? widget.hint : selectedItems.join(", ");
-
-    return Container(
-      padding: EdgeInsets.symmetric(horizontal:12.w, vertical:5.h),
-      decoration: BoxDecoration(
-        color: widget.color ?? ColorManager.normal25,
-        borderRadius: BorderRadius.circular(12.r),
+  // Open multi-select bottom sheet
   void _openMultiSelect() async {
     final result = await showModalBottomSheet<List<String>>(
       context: context,
@@ -49,14 +41,13 @@ class _CustomMultiSelectDropdownState
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text(
-                    "Operated Services ",
+                    "Operated Services",
                     style: TextStyle(
                         fontSize: 18.sp, fontWeight: FontWeight.bold),
                   ),
                   SizedBox(height: 16.h),
                   ...widget.items.map((item) {
                     final isSelected = tempSelected.contains(item);
-
                     return CheckboxListTile(
                       value: isSelected,
                       activeColor: ColorManager.purpleShade,
@@ -68,11 +59,17 @@ class _CustomMultiSelectDropdownState
                           } else {
                             tempSelected.remove(item);
                           }
-                          Navigator.pop(context, tempSelected);
                         });
                       },
                     );
                   }).toList(),
+                  SizedBox(height: 12.h),
+                  ElevatedButton(
+                    onPressed: () {
+                      Navigator.pop(context, tempSelected);
+                    },
+                    child: Text("Done"),
+                  ),
                 ],
               ),
             );
@@ -101,7 +98,7 @@ class _CustomMultiSelectDropdownState
       child: Container(
         padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 14.h),
         decoration: BoxDecoration(
-          color: ColorManager.normal25,
+          color: widget.color ?? ColorManager.normal25,
           borderRadius: BorderRadius.circular(12.r),
           border: Border.all(color: ColorManager.black200),
         ),
