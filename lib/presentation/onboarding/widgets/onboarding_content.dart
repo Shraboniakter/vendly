@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../../../core/constansts/color_manger.dart';
-import '../../../../core/resource/style_manager.dart';
 import '../model/onboard_model.dart';
-
 
 class OnboardingContent extends StatelessWidget {
   const OnboardingContent({super.key, required this.item});
@@ -13,6 +10,7 @@ class OnboardingContent extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return Column(
       children: [
         ClipRRect(
@@ -33,14 +31,14 @@ class OnboardingContent extends StatelessWidget {
               Text(
                 textAlign: TextAlign.center,
                 item.title,
-                style: getSemiBold600Style28(color: ColorManager.black700),
+                style: theme.textTheme.headlineLarge,
               ),
 
               SizedBox(height: 10.h),
               Text(
                 textAlign: TextAlign.center,
                 item.subTitle,
-                style: getRegular400Style16(color: ColorManager.black300),
+                style: theme.textTheme.bodyLarge,
               ),
             ],
           ),
