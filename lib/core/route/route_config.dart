@@ -161,7 +161,7 @@ class AppRouter {
       case RouteName. bookingRequestScreen:
         return MaterialPageRoute(builder: (_) => const BookingRequestScreen());
       case RouteName.createServiceScreen:
-        return MaterialPageRoute(builder: (_) => const CreateServiceScreen());
+        return MaterialPageRoute(builder: (_) => CreateServiceScreen());
       case RouteName.cancelEventScreen:
         return MaterialPageRoute(builder: (_) => const CancelEventScreen());
       case RouteName.eventsDashboard:
@@ -174,6 +174,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) =>  CreatePaymentScreen());
       case RouteName.paymentBreakdownView:
         return MaterialPageRoute(builder: (_) =>  PaymentBreakdownView());
+      case RouteName.reviewApprovalScreen:
+        return MaterialPageRoute(builder: (_) =>  ReviewApprovalScreen());
 
 
       default:

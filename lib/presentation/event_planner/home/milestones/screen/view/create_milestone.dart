@@ -1,12 +1,24 @@
+import 'package:david_nlm_orderid/presentation/widgets/common_input_field.dart';
+import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 
 import '../../../../../../core/route/route_name.dart';
+import '../../../../../widgets/custom_dropdown_button.dart';
+import '../../../../../widgets/custom_outlined_button.dart';
+import '../../../../../widgets/field_label.dart';
 
 class CreateMilestoneScreen extends StatelessWidget {
   const CreateMilestoneScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final List<String> categoryList = [
+      "Wedding Ceremony",
+      "Decoration",
+      "Catering",
+      "Photography",
+      "Music & DJ",
+    ];
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
@@ -42,25 +54,48 @@ class CreateMilestoneScreen extends StatelessWidget {
             ),
             const SizedBox(height: 16),
 
-            // Milestone Details Section
-            _buildLabel('Event Name'),
-            _buildTextField('Enter your service name'),
+            FieldLabel(
+              text: "Event Name",
+              fontSize: 16,
+              fontWeight: FontWeight.w500,
+            ),
+            CommonInputField(hint: "Enter Your Service Name"),
 
             const SizedBox(height: 16),
-            _buildLabel('Event Budget'),
-            _buildTextField('Enter your address'),
+
+            FieldLabel(
+              text: "Event Budget",
+              fontSize: 16,
+              fontWeight: FontWeight.w500,
+            ),
+            CommonInputField(hint: "Enter your address"),
 
             const SizedBox(height: 16),
-            _buildLabel('Event Location'),
-            _buildTextField('Enter your address'),
+
+            FieldLabel(
+              text: "Event Location",
+              fontSize: 16,
+              fontWeight: FontWeight.w500,
+            ),
+            CommonInputField(hint: "Enter your address"),
 
             const SizedBox(height: 16),
-            _buildLabel('Event Date'),
-            _buildDropdownField('Select'),
+            FieldLabel(
+              text: "Event Date",
+              fontSize: 16,
+              fontWeight: FontWeight.w500,
+            ),
+            CustomMultiSelectDropdown(items: categoryList, hint: "Select"),
 
             const SizedBox(height: 16),
-            _buildLabel('Total Service'),
-            _buildDropdownField('3'),
+
+            FieldLabel(
+              text: "Total Service",
+              fontSize: 16,
+              fontWeight: FontWeight.w500,
+            ),
+
+            CustomMultiSelectDropdown(items: categoryList, hint: "3"),
 
             const SizedBox(height: 24),
             const Text(
@@ -69,7 +104,6 @@ class CreateMilestoneScreen extends StatelessWidget {
             ),
             const SizedBox(height: 16),
 
-            // Services Inner Card Section
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
@@ -79,37 +113,73 @@ class CreateMilestoneScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  _buildLabel('Service Type'),
-                  _buildWhiteDropdownField('Catering'),
+                  FieldLabel(
+                    text: "Service Type",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+                  CommonInputField(hint: "Catering", color: Colors.white),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Budget'),
-                  _buildWhiteTextField('\$4,800'),
+                  FieldLabel(
+                    text: "Budget",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
+                  CommonInputField(hint: '\$4,800', color: Colors.white),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Guest Count'),
-                  _buildWhiteTextField('150'),
+                  FieldLabel(
+                    text: "Guest Count",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+                  CommonInputField(hint: '150', color: Colors.white),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Food Menu'),
-                  _buildWhiteTextField('Enter your food menu'),
+                  FieldLabel(
+                    text: "Food Menu",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+                  CommonInputField(
+                    hint: 'Enter your food menu',
+                    color: Colors.white,
+                  ),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Service Duration'),
+                  FieldLabel(
+                    text: "Service Duration",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
                   Row(
                     children: [
-                      Expanded(child: _buildWhiteDropdownField('Select')),
+                      Expanded(
+                        child: CustomMultiSelectDropdown(
+                          color: Colors.white,
+                          items: categoryList,
+                          hint: "Select",
+                        ),
+                      ),
                       const Padding(
                         padding: EdgeInsets.symmetric(horizontal: 8.0),
                         child: Text('-'),
                       ),
-                      Expanded(child: _buildWhiteDropdownField('Select')),
+                      Expanded(
+                        child: CustomMultiSelectDropdown(
+                          color: Colors.white,
+                          items: categoryList,
+                          hint: "Select",
+                        ),
+                      ),
                     ],
                   ),
                 ],
               ),
             ),
-            SizedBox(height: 16,),
+            SizedBox(height: 16),
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
@@ -119,40 +189,93 @@ class CreateMilestoneScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  _buildLabel('Service Type'),
-                  _buildWhiteDropdownField('Catering'),
+                  FieldLabel(
+                    text: "Service Type",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+                  CustomMultiSelectDropdown(
+                    color: Colors.white,
+                    items: categoryList,
+                    hint: "Catering",
+                  ),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Budget'),
-                  _buildWhiteTextField('\$4,800'),
+                  FieldLabel(
+                    text: "Budget",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
+                  CommonInputField(hint: '\$4,800', color: Colors.white),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Guest Count'),
-                  _buildWhiteTextField('150'),
+                  FieldLabel(
+                    text: "Guest Count",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
+                  CommonInputField(hint: '150', color: Colors.white),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Decor Type'),
-                  _buildWhiteDropdownField('Decor'),
+                  FieldLabel(
+                    text: "Decor Type",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+                  CustomMultiSelectDropdown(
+                    items: categoryList,
+                    hint: "Decor",
+                    color: Colors.white,
+                  ),
+
                   const SizedBox(height: 16),
-                  _buildLabel('Decor Items'),
-                  _buildWhiteDropdownField('Decor'),
+                  FieldLabel(
+                    text: "Decor Items",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
+                  CustomMultiSelectDropdown(
+                    items: categoryList,
+                    hint: "Decor",
+                    color: Colors.white,
+                  ),
                   const SizedBox(height: 16),
-                  _buildLabel('Service Duration'),
+                  FieldLabel(
+                    text: "Service Duration",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
                   Row(
                     children: [
-                      Expanded(child: _buildWhiteDropdownField('Select')),
+                      Expanded(
+                        child: CustomMultiSelectDropdown(
+                          items: categoryList,
+                          hint: "Select",
+                          color: Colors.white,
+                        ),
+                      ),
                       const Padding(
                         padding: EdgeInsets.symmetric(horizontal: 8.0),
                         child: Text('-'),
                       ),
-                      Expanded(child: _buildWhiteDropdownField('Select')),
+                      Expanded(
+                        child: CustomMultiSelectDropdown(
+                          items: categoryList,
+                          hint: "Select",
+                          color: Colors.white,
+                        ),
+                      ),
                     ],
                   ),
                 ],
               ),
             ),
 
-            SizedBox(height: 16,),
+            SizedBox(height: 16),
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
@@ -162,30 +285,74 @@ class CreateMilestoneScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  _buildLabel('Service Type'),
-                  _buildWhiteDropdownField('Catering'),
+                  FieldLabel(
+                    text: "Service Type",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+                  CustomMultiSelectDropdown(
+                    items: categoryList,
+                    hint: "Catering",
+                    color: Colors.white,
+                  ),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Budget'),
-                  _buildWhiteTextField('\$4,800'),
+                  FieldLabel(
+                    text: "Budget",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
+                  CommonInputField(hint: '\$4,800', color: Colors.white),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Number of Photographers'),
-                  _buildWhiteTextField('2'),
+                  FieldLabel(
+                    text: "Number of Photographers",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
+                  CommonInputField(hint: '2', color: Colors.white),
 
                   const SizedBox(height: 16),
-                  _buildLabel('Delivery Timeline'),
-                  _buildWhiteDropdownField('Photography'),
+                  FieldLabel(
+                    text: "Delivery Timeline",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+                  CustomMultiSelectDropdown(
+                    items: categoryList,
+                    hint: "Photography",
+                    color: Colors.white,
+                  ),
+
                   const SizedBox(height: 16),
-                  _buildLabel('Service Duration'),
+                  FieldLabel(
+                    text: "Service Duration",
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
+
                   Row(
                     children: [
-                      Expanded(child: _buildWhiteDropdownField('Select')),
+                      Expanded(
+                        child: CustomMultiSelectDropdown(
+                          items: categoryList,
+                          hint: "Select",
+                          color: Colors.white,
+                        ),
+                      ),
                       const Padding(
                         padding: EdgeInsets.symmetric(horizontal: 8.0),
                         child: Text('-'),
                       ),
-                      Expanded(child: _buildWhiteDropdownField('Select')),
+                      Expanded(
+                        child: CustomMultiSelectDropdown(
+                          items: categoryList,
+                          hint: "Select",
+                          color: Colors.white,
+                        ),
+                      ),
                     ],
                   ),
                 ],
@@ -193,128 +360,24 @@ class CreateMilestoneScreen extends StatelessWidget {
             ),
             const SizedBox(height: 30),
 
-
             // Action Buttons
-            SizedBox(
-              width: double.infinity,
-              height: 55,
-              child: ElevatedButton(
-                onPressed: () {
-                  Navigator.pushNamed(
-                    context,
-                    RouteName.createPaymentScreen,
-                  );
-                },
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: const Color(0xFF8B66FF),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-                  elevation: 0,
-                ),
-                child: const Text('Save & Continue', style: TextStyle(fontSize: 16, color: Colors.white, fontWeight: FontWeight.bold)),
-              ),
+            PrimaryButton(
+              title: "Save & Continue",
+              onTap: () {
+                Navigator.pushNamed(context, RouteName.createPaymentScreen);
+              },
             ),
+
             const SizedBox(height: 12),
-            SizedBox(
-              width: double.infinity,
-              height: 55,
-              child: OutlinedButton(
-                onPressed: () {},
-                style: OutlinedButton.styleFrom(
-                  side: const BorderSide(color: Color(0xFF8B66FF)),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-                ),
-                child: const Text('Add new categories', style: TextStyle(fontSize: 16, color: Color(0xFF8B66FF), fontWeight: FontWeight.bold)),
-              ),
+
+            CustomOutlinedButton(
+              text: 'Add new categories',
+              onTap: () {
+                print("Category Added!");
+              },
             ),
           ],
         ),
-      ),
-    );
-  }
-
-  // Label Widget
-  Widget _buildLabel(String text) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 8.0),
-      child: Text(
-        text,
-        style: const TextStyle(fontWeight: FontWeight.w500, fontSize: 15),
-      ),
-    );
-  }
-
-  // Main Background Text Field
-  Widget _buildTextField(String hint) {
-    return TextField(
-      decoration: InputDecoration(
-        hintText: hint,
-        hintStyle: const TextStyle(color: Colors.grey, fontSize: 14),
-        filled: true,
-        fillColor: const Color(0xFFF6F7F9),
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(15),
-          borderSide: BorderSide.none,
-        ),
-        contentPadding: const EdgeInsets.symmetric(
-          horizontal: 16,
-          vertical: 16,
-        ),
-      ),
-    );
-  }
-
-  // White Background Text Field (for inside the gray card)
-  Widget _buildWhiteTextField(String hint) {
-    return TextField(
-      decoration: InputDecoration(
-        hintText: hint,
-        hintStyle: const TextStyle(color: Colors.grey, fontSize: 14),
-        filled: true,
-        fillColor: Colors.white,
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(12),
-          borderSide: BorderSide.none,
-        ),
-        contentPadding: const EdgeInsets.symmetric(
-          horizontal: 16,
-          vertical: 14,
-        ),
-      ),
-    );
-  }
-
-  // Dropdown UI
-  Widget _buildDropdownField(String text) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-      decoration: BoxDecoration(
-        color: const Color(0xFFF6F7F9),
-        borderRadius: BorderRadius.circular(15),
-      ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          Text(text, style: const TextStyle(color: Colors.grey)),
-          const Icon(Icons.keyboard_arrow_down, color: Colors.grey),
-        ],
-      ),
-    );
-  }
-
-  // White Dropdown UI (for inside the gray card)
-  Widget _buildWhiteDropdownField(String text) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(12),
-      ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          Text(text, style: const TextStyle(color: Colors.grey)),
-          const Icon(Icons.keyboard_arrow_down, color: Colors.grey),
-        ],
       ),
     );
   }
