@@ -227,6 +227,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) =>MilestonesPaymentScreen());
       case RouteName.milestoneDetailsScreen:
         return MaterialPageRoute(builder: (_) =>MilestoneDetailsScreen());
+      case RouteName.findVendorsScreen:
+        return MaterialPageRoute(builder: (_) => FindVendorsScreen());
 
       default:
         return unDefineRoute();
