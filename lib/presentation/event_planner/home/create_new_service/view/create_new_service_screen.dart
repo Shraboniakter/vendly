@@ -45,14 +45,7 @@ class CreateServiceScreen extends ConsumerWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
-              children: [
-                Expanded(
-                  child: Container(height: 4, color: const Color(0xFF8B66FF)),
-                ),
-                Expanded(child: Container(height: 4, color: Colors.grey[200])),
-              ],
-            ),
+
             const SizedBox(height: 20),
             const Text(
               'Service Details',

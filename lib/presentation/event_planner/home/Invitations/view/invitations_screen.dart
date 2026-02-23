@@ -5,13 +5,14 @@ import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 class InvitationsScreen extends StatelessWidget {
   const InvitationsScreen({super.key});
 
-
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         leading: Padding(
           padding: EdgeInsets.all(8.r),
           child: CircleAvatar(
@@ -24,10 +25,13 @@ class InvitationsScreen extends StatelessWidget {
         ),
         title: Text(
           "Invitations",
-          style: TextStyle(color: Colors.black, fontWeight: FontWeight.w500, fontSize: 18.sp),
+          style: TextStyle(
+            color: Colors.black,
+            fontWeight: FontWeight.w500,
+            fontSize: 18.sp,
+          ),
         ),
-        backgroundColor: Colors.white,
-        elevation: 0,
+
         centerTitle: true,
       ),
       body: ListView(
@@ -81,7 +85,6 @@ class InvitationsScreen extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-
           Row(
             children: [
               ClipRRect(
@@ -90,49 +93,72 @@ class InvitationsScreen extends StatelessWidget {
                   width: 50.w,
                   height: 50.w,
                   color: Colors.grey[300],
-                  child:  Image.asset('assets/images/Imagepi.png', fit: BoxFit.cover),
+                  child: Image.asset(
+                    'assets/images/Imagepi.png',
+                    fit: BoxFit.cover,
+                  ),
                 ),
               ),
               SizedBox(width: 12.w),
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(vendorName, style: TextStyle(fontSize: 15.sp, fontWeight: FontWeight.bold)),
-                  Text(role, style: TextStyle(fontSize: 12.sp, color: Colors.grey)),
+                  Text(
+                    vendorName,
+                    style: TextStyle(
+                      fontSize: 15.sp,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  Text(
+                    role,
+                    style: TextStyle(fontSize: 12.sp, color: Colors.grey),
+                  ),
                 ],
               ),
             ],
           ),
           SizedBox(height: 20.h),
 
-          Text(eventName, style: TextStyle(fontSize: 16.sp, fontWeight: FontWeight.bold)),
+          Text(
+            eventName,
+            style: TextStyle(fontSize: 16.sp, fontWeight: FontWeight.bold),
+          ),
           SizedBox(height: 12.h),
 
           Row(
             children: [
-              Icon(Icons.calendar_today_outlined, size: 16.sp, color: Colors.black87),
+              Icon(
+                Icons.calendar_today_outlined,
+                size: 16.sp,
+                color: Colors.black87,
+              ),
               SizedBox(width: 8.w),
-              Text("$date  •  $time", style: TextStyle(fontSize: 13.sp, color: Colors.black87)),
+              Text(
+                "$date  •  $time",
+                style: TextStyle(fontSize: 13.sp, color: Colors.black87),
+              ),
             ],
           ),
           SizedBox(height: 8.h),
 
           Row(
             children: [
-              Icon(Icons.location_on_outlined, size: 18.sp, color: Colors.black87),
+              Icon(
+                Icons.location_on_outlined,
+                size: 18.sp,
+                color: Colors.black87,
+              ),
               SizedBox(width: 8.w),
-              Text(location, style: TextStyle(fontSize: 13.sp, color: Colors.black87)),
+              Text(
+                location,
+                style: TextStyle(fontSize: 13.sp, color: Colors.black87),
+              ),
             ],
           ),
           SizedBox(height: 20.h),
 
-
-          PrimaryButton(
-            title: "Cancel Invite",
-            onTap: () {
-
-            },
-          ),
+          PrimaryButton(title: "Cancel Invite", onTap: () {}),
         ],
       ),
     );

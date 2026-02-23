@@ -12,6 +12,9 @@ class MilestoneDetailsScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         leading: Padding(
           padding: EdgeInsets.all(8.r),
           child: CircleAvatar(
@@ -30,7 +33,7 @@ class MilestoneDetailsScreen extends StatelessWidget {
             fontSize: 18.sp,
           ),
         ),
-        backgroundColor: Colors.white,
+
         elevation: 0,
         centerTitle: true,
       ),
