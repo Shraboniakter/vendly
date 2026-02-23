@@ -102,4 +102,5 @@ class RouteName {
   static const String milestonesPaymentScreen= "/milestonesPaymentScreen";
   static const String milestoneDetailsScreen= "/milestoneDetailsScreen";
   static const String findVendorsScreen= "/findVendorsScreen";
+  static const String invitationsScreen= "/invitationsScreen";
 }
