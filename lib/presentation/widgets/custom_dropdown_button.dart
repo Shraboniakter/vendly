@@ -8,6 +8,12 @@ class CustomMultiSelectDropdown extends StatefulWidget {
   final Color? color;
 
   const CustomMultiSelectDropdown({super.key, required this.items, this.hint = "Select", this.color});
+  const CustomMultiSelectDropdown({
+    super.key,
+    required this.items,
+    this.hint = "Select",
+    this.color,
+  });
 
   @override
   State<CustomMultiSelectDropdown> createState() => _CustomMultiSelectDropdownState();
@@ -25,6 +31,12 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
       decoration: BoxDecoration(
         color: widget.color ?? ColorManager.normal25,
         borderRadius: BorderRadius.circular(12.r),
+  // Open multi-select bottom sheet
+  void _openMultiSelect() async {
+    final result = await showModalBottomSheet<List<String>>(
+      context: context,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(20.r)),
       ),
       child: DropdownButtonHideUnderline(
         child: DropdownButton<String>(
@@ -49,6 +61,29 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
                         setState(() {
                           if (isSelected) {
                             selectedItems.remove(item);
+        return StatefulBuilder(
+          builder: (context, setModalState) {
+            return Padding(
+              padding: EdgeInsets.all(12.w),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    "Operated Services",
+                    style: TextStyle(
+                        fontSize: 18.sp, fontWeight: FontWeight.bold),
+                  ),
+                  SizedBox(height: 16.h),
+                  ...widget.items.map((item) {
+                    final isSelected = tempSelected.contains(item);
+                    return CheckboxListTile(
+                      value: isSelected,
+                      activeColor: ColorManager.purpleShade,
+                      title: Text(item),
+                      onChanged: (value) {
+                        setModalState(() {
+                          if (value == true) {
+                            tempSelected.add(item);
                           } else {
                             selectedItems.add(item);
                           }
@@ -79,6 +114,59 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
             );
           }).toList(),
           onChanged: (_) {},
+                      },
+                    );
+                  }).toList(),
+                  SizedBox(height: 12.h),
+                  ElevatedButton(
+                    onPressed: () {
+                      Navigator.pop(context, tempSelected);
+                    },
+                    child: Text("Done"),
+                  ),
+                ],
+              ),
+            );
+          },
+        );
+      },
+    );
+
+    if (result != null) {
+      setState(() {
+        selectedItems
+          ..clear()
+          ..addAll(result);
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    String displayText = selectedItems.isEmpty
+        ? widget.hint
+        : selectedItems.join(", ");
+
+    return GestureDetector(
+      onTap: _openMultiSelect,
+      child: Container(
+        padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 14.h),
+        decoration: BoxDecoration(
+          color: widget.color ?? ColorManager.normal25,
+          borderRadius: BorderRadius.circular(12.r),
+          border: Border.all(color: ColorManager.black200),
+        ),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Expanded(
+              child: Text(
+                displayText,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+            Icon(Icons.keyboard_arrow_down),
+          ],
         ),
       ),
     );
