@@ -87,7 +87,13 @@ class RouteName {
   static const String createServiceScreen = "/createServiceScreen";
   static const String milestonesScreen = "/milestonesScreen";
   static const String createMilestoneScreen = "/createMilestoneScreen ";
-  static const String  createPaymentScreen= "/createPaymentScreen ";
-  static const String  paymentBreakdownView = "/paymentBreakdownView ";
-  static const String  reviewApprovalScreen = "/reviewApprovalScreen ";
+  static const String createPaymentScreen = "/createPaymentScreen ";
+  static const String paymentBreakdownView = "/paymentBreakdownView ";
+  static const String reviewApprovalScreen = "/reviewApprovalScreen ";
+  static const String requestChangesScreen = "/requestChangesScreen ";
+  static const String changeRequestReviewScreen = "/ changeRequestReviewScreen";
+  static const String approvedPaymentScreen= "/ approvedPaymentScreen";
+  static const String paymentConfirmationScreen= "/paymentConfirmationScreen";
+  static const String milestonesPaymentScreen= "/milestonesPaymentScreen";
+  static const String milestoneDetailsScreen= "/milestoneDetailsScreen";
 }

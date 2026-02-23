@@ -28,6 +28,12 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
       ),
       child: DropdownButtonHideUnderline(
         child: DropdownButton<String>(
+          borderRadius:BorderRadius.all(Radius.circular(16.r)),
+          alignment: AlignmentDirectional.centerStart,
+          menuMaxHeight: 200.h,
+          menuWidth: 200.w,
+
+          dropdownColor: Colors.white,
           isExpanded: true,
           hint: Text(displayText),
           icon: Icon(Icons.keyboard_arrow_down),
