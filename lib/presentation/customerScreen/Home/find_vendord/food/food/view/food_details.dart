@@ -153,12 +153,15 @@ class _FoodDetailsState extends State<FoodDetails> {
                               color: ColorManager.black700,
                             ),
                           ),
-                          Text(
-                            "(124 Reviews)",
-                            style: getRegular400Style12(
-                              color: ColorManager.black300,
+                          GestureDetector(
+                            onTap:(){
+                              Navigator.pushNamed(context, RouteName.allReviewsScreen);
+                            },
+                            child: Text(
+                              "(124 Reviews)",
+                              style: getRegular400Style12(color: ColorManager.black300),
                             ),
-                          ),
+                          )
                         ],
                       ),
                     ],
@@ -301,12 +304,15 @@ class _FoodDetailsState extends State<FoodDetails> {
                                             color: ColorManager.black700,
                                           ),
                                         ),
-                                        Text(
-                                          "(124 Reviews)",
-                                          style: getRegular400Style12(
-                                            color: ColorManager.black300,
+                                        GestureDetector(
+                                          onTap:(){
+                                            Navigator.pushNamed(context, RouteName.allReviewsScreen);
+                                          },
+                                          child: Text(
+                                            "(124 Reviews)",
+                                            style: getRegular400Style12(color: ColorManager.black300),
                                           ),
-                                        ),
+                                        )
                                       ],
                                     ),
                                   ],
@@ -395,12 +401,15 @@ class _FoodDetailsState extends State<FoodDetails> {
                                             color: ColorManager.black700,
                                           ),
                                         ),
-                                        Text(
-                                          "(124 Reviews)",
-                                          style: getRegular400Style12(
-                                            color: ColorManager.black300,
+                                        GestureDetector(
+                                          onTap:(){
+                                            Navigator.pushNamed(context, RouteName.allReviewsScreen);
+                                          },
+                                          child: Text(
+                                            "(124 Reviews)",
+                                            style: getRegular400Style12(color: ColorManager.black300),
                                           ),
-                                        ),
+                                        )
                                       ],
                                     ),
                                   ],

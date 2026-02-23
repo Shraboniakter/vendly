@@ -149,6 +149,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const CateringInformation(),);
       case RouteName.eventPlannerScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
+     case RouteName.allReviewsScreen:
+        return MaterialPageRoute(builder: (_) => const AllReviewsScreen());
 
         //Role Event
       case RouteName. addYourFirstEvent:
