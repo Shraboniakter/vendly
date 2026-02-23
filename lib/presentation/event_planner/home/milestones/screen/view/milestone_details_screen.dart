@@ -1,7 +1,8 @@
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+import '../../../../../../core/route/route_name.dart';
 
 class MilestoneDetailsScreen extends StatelessWidget {
   const MilestoneDetailsScreen({super.key});
@@ -11,9 +12,6 @@ class MilestoneDetailsScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        scrolledUnderElevation: 0,
-        surfaceTintColor: Colors.transparent,
-        backgroundColor: Colors.transparent,
         leading: Padding(
           padding: EdgeInsets.all(8.r),
           child: CircleAvatar(
@@ -28,11 +26,11 @@ class MilestoneDetailsScreen extends StatelessWidget {
           "Milestone Details",
           style: TextStyle(
             color: Colors.black,
-            fontWeight: FontWeight.bold,
+            fontWeight: FontWeight.w500,
             fontSize: 18.sp,
           ),
         ),
-        // backgroundColor: Colors.white,
+        backgroundColor: Colors.white,
         elevation: 0,
         centerTitle: true,
       ),
@@ -46,6 +44,7 @@ class MilestoneDetailsScreen extends StatelessWidget {
             SizedBox(height: 25.h),
 
             _buildDetailCard(
+              context,
               title: "Catering",
               icon: Icons.restaurant,
               price: "\$1900",
@@ -60,6 +59,7 @@ class MilestoneDetailsScreen extends StatelessWidget {
             ),
 
             _buildDetailCard(
+              context,
               title: "Decoration",
               icon: Icons.celebration_outlined,
               price: "\$1900",
@@ -75,6 +75,7 @@ class MilestoneDetailsScreen extends StatelessWidget {
             ),
 
             _buildDetailCard(
+              context,
               title: "Photography",
               icon: Icons.camera_alt_outlined,
               price: "\$1900",
@@ -161,7 +162,8 @@ class MilestoneDetailsScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildDetailCard({
+  Widget _buildDetailCard(
+      BuildContext context,{
     required String title,
     required IconData icon,
     required String price,
@@ -216,7 +218,7 @@ class MilestoneDetailsScreen extends StatelessWidget {
           if (items.isNotEmpty) ...[
             SizedBox(height: 15.h),
             ...items.map(
-              (item) => Padding(
+                  (item) => Padding(
                 padding: EdgeInsets.only(bottom: 6.h),
                 child: Row(
                   children: [
@@ -248,7 +250,12 @@ class MilestoneDetailsScreen extends StatelessWidget {
 
           SizedBox(height: 10.h),
 
-          PrimaryButton(title: "Find Vendor", onTap: () {}),
+          PrimaryButton(title: "Find Vendor", onTap: () {
+            Navigator.pushNamed(
+              context,
+              RouteName.findVendorsScreen
+            );
+          }),
         ],
       ),
     );

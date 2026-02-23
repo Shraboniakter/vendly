@@ -2,6 +2,7 @@ import 'package:david_nlm_orderid/presentation/widgets/custom_outlined_button.da
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../../core/route/route_name.dart';
+import '../../../../../widgets/confirm_payment_bottom_sheet.dart';
 import '../../../../../widgets/primary_button.dart';
 
 class MilestonesPaymentScreen extends StatelessWidget {
@@ -54,16 +55,19 @@ class MilestonesPaymentScreen extends StatelessWidget {
                 SizedBox(height: 30.h),
 
                 _buildTimelineItem(
+                  context: context,
                   title: "Catering",
                   isCompleted: true,
                   isLast: false,
                 ),
                 _buildTimelineItem(
+                  context: context,
                   title: "Decoration",
                   isCompleted: true,
                   isLast: false,
                 ),
                 _buildTimelineItem(
+                  context: context,
                   title: "Photography",
                   isCompleted: false,
                   isLast: true,
@@ -80,7 +84,13 @@ class MilestonesPaymentScreen extends StatelessWidget {
             child: PrimaryButton(
               title: "Payment",
               onTap: () {
-                Navigator.pushNamed(context, RouteName.milestoneDetailsScreen);
+                showModalBottomSheet(
+                  context: context,
+                  isScrollControlled: true,
+                  backgroundColor: Colors.transparent,
+                  builder: (context) => const ConfirmPaymentBottomSheet(),
+                );
+
               },
             ),
           ),
@@ -173,6 +183,7 @@ class MilestonesPaymentScreen extends StatelessWidget {
   }
 
   Widget _buildTimelineItem({
+    required BuildContext context,
     required String title,
     required bool isCompleted,
     required bool isLast,
@@ -278,7 +289,10 @@ class MilestonesPaymentScreen extends StatelessWidget {
                         Expanded(
                           child: CustomOutlinedButton(
                             text: "View Details",
-                            onTap: () {},
+                            onTap: () {
+                              Navigator.pushNamed(context, RouteName.milestoneDetailsScreen);
+
+                            },
                           ),
                         ),
                         SizedBox(width: 10.w),
