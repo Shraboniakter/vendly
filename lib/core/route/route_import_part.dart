@@ -21,6 +21,7 @@ import '../../presentation/auth/signUp/view/new_password_screen.dart';
 import '../../presentation/auth/signUp/view/sign_up_screen.dart';
 
 import '../../presentation/customerScreen/Home/find_vendord/agreemeent/view/agreement_screen.dart';
+import '../../presentation/customerScreen/Home/find_vendord/all_reviews/view/all_reviews_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dJ_order_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_booking_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_details_screen.dart';

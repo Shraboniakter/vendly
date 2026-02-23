@@ -145,6 +145,13 @@ TextStyle getSemiBold600Style28({
 }) {
   return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
 }
+TextStyle getSemiBold600Style32({
+  double fontSize = FontSize.s32,
+  FontWeight fontWeight = FontWeightManager.semiBold600,
+  required Color color,
+}) {
+  return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
+}
 
 //bold text style
 TextStyle getBold700Style14({
