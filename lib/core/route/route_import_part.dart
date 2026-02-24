@@ -15,6 +15,7 @@ import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen
 import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/create_payment_screen .dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/payment_breakdown_Screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/review_approval/view/review_approval_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/service_contract/view/service_contract_screen.dart';
 
 import 'package:flutter/material.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.dart';
@@ -69,7 +70,7 @@ import '../../presentation/customerScreen/Home/find_vendord/food/food/view/food_
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_booking_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_designer_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_designer_screen.dart';
-import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_information_screen.dart';
+
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_specialties_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/luxury/view/luxury_booking.dart';
 import '../../presentation/customerScreen/Home/find_vendord/luxury/view/luxury_details.dart';
