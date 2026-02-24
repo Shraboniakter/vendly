@@ -111,4 +111,5 @@ class RouteName {
   static const String invitationsScreen= "/invitationsScreen";
   static const String invitations2ndScreen= "/invitations2ndScreen";
   static const String  invitationDetailsScreen= "/ invitationDetailsScreen";
+  static const String  serviceContractScreen= "/serviceContractScreen";
 }

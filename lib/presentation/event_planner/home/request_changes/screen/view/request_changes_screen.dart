@@ -17,7 +17,6 @@ class RequestChangesScreen extends StatelessWidget {
         scrolledUnderElevation: 0,
         surfaceTintColor: Colors.transparent,
         backgroundColor: Colors.transparent,
-        elevation: 0,
         leading: Padding(
           padding: const EdgeInsets.all(8.0),
           child: Container(
