@@ -1,10 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../core/constansts/color_manger.dart';
-import '../../core/resource/style_manager.dart';
-
-
 class CustomFromField extends StatelessWidget {
   final String? hintText;
   final String? labelText;
@@ -24,7 +20,6 @@ class CustomFromField extends StatelessWidget {
   final VoidCallback? onTap;
   final bool readOnly;
   final BoxConstraints? suffixIconConstraints;
-
 
   CustomFromField({
     super.key,
@@ -46,11 +41,11 @@ class CustomFromField extends StatelessWidget {
     this.onTap,
     this.readOnly = false,
     this.suffixIconConstraints,
-
   });
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return TextFormField(
       controller: controller,
       keyboardType: keyboardType ?? TextInputType.text,
@@ -58,40 +53,41 @@ class CustomFromField extends StatelessWidget {
       validator: validator,
       onChanged: onChanged,
       onTap: onTap,
+
       readOnly: readOnly,
-      style: style ?? getRegular400Style16(color: ColorManager.black700),
+      style: style ?? theme.textTheme.bodyLarge,
       decoration: InputDecoration(
         contentPadding:
             contentPadding ??
             EdgeInsets.symmetric(horizontal: 16.w, vertical: 15.w),
         filled: filled ?? false,
-        fillColor: fillColor ?? ColorManager.normal25,
+        fillColor: fillColor ?? theme.colorScheme.surface,
         hintText: hintText,
         labelText: labelText,
-        hintStyle: getRegular400Style16(color: ColorManager.black200),
+        hintStyle: theme.textTheme.bodyLarge,
         prefixIcon: prefixIcon,
         suffixIcon: suffixIcon,
         suffixIconConstraints: suffixIconConstraints,
-        enabledBorder:
-            enabledBorder ??
-            OutlineInputBorder(
-              borderRadius: BorderRadius.circular(24.r),
-              borderSide: BorderSide(color: ColorManager.black4),
-            ),
-        focusedBorder:
-            focusedBorder ??
-            OutlineInputBorder(
-              borderRadius: BorderRadius.circular(24.r),
-              borderSide: BorderSide(color: ColorManager.black4, width: 1.5),
-            ),
-        errorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(24.r),
-          borderSide: BorderSide(color: Colors.red),
-        ),
-        focusedErrorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(24.r),
-          borderSide: BorderSide(color: Colors.red),
-        ),
+        // enabledBorder:
+        //     enabledBorder ??
+        //     OutlineInputBorder(
+        //       borderRadius: BorderRadius.circular(24.r),
+        //       borderSide: BorderSide(color: ColorManager.black4),
+        //     ),
+        // focusedBorder:
+        //     focusedBorder ??
+        //     OutlineInputBorder(
+        //       borderRadius: BorderRadius.circular(24.r),
+        //       borderSide: BorderSide(color: ColorManager.black4, width: 1.5),
+        //     ),
+        // errorBorder: OutlineInputBorder(
+        //   borderRadius: BorderRadius.circular(24.r),
+        //   borderSide: BorderSide(color: Colors.red),
+        // ),
+        // focusedErrorBorder: OutlineInputBorder(
+        //   borderRadius: BorderRadius.circular(24.r),
+        //   borderSide: BorderSide(color: Colors.red),
+        // ),
       ),
     );
   }

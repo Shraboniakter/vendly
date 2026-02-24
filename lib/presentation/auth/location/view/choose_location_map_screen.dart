@@ -1,13 +1,12 @@
-import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
+
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/constansts/icon_manager.dart';
-import '../../../../core/resource/style_manager.dart';
+import '../../../../core/constansts/image_manager.dart';
 import '../../../widgets/custom_back_button.dart';
 import '../../../widgets/custom_text_field.dart';
-
 
 class ChooseLocationMapScreen extends StatefulWidget {
   const ChooseLocationMapScreen({super.key});
@@ -20,194 +19,184 @@ class ChooseLocationMapScreen extends StatefulWidget {
 class _ChooseLocationMapScreenState extends State<ChooseLocationMapScreen> {
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return Scaffold(
-      body: SingleChildScrollView(
-        scrollDirection: Axis.vertical,
-        child: Column(
-          children: [
-            Container(
-              height: 382.h,
-              width: double.maxFinite,
-              decoration: BoxDecoration(
-                image: DecorationImage(
-                  image: AssetImage(ImageManager.map),
-                  fit: BoxFit.fill,
+      extendBodyBehindAppBar: true,
+      resizeToAvoidBottomInset: false,
+      appBar: AppBar(
+        backgroundColor: Colors.transparent,
+        leading: CustomBackButton(context),
+        title: Text("Choose Location", style: theme.textTheme.titleLarge),
+        centerTitle: true,
+        actions: [
+          IconButton(
+            onPressed: () {},
+            icon: Icon(Icons.more_vert, color: theme.iconTheme.color),
+          ),
+        ],
+      ),
+      body: Stack(
+        children: [
+          Positioned.fill(
+            child: Image.asset(ImageManager.map, fit: BoxFit.cover),
+          ),
+          Positioned(
+            right: 20.w,
+            bottom: MediaQuery.of(context).size.height * 0.42,
+            child: GestureDetector(
+              onTap: () {},
+              child: Container(
+                alignment: Alignment.center,
+                height: 48.h,
+                width: 48.w,
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(14.r),
+                  color: theme.colorScheme.surface,
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black.withOpacity(0.1),
+                      blurRadius: 10,
+                      offset: const Offset(0, 5),
+                    ),
+                  ],
+                ),
+                child: Image(
+                  image: AssetImage(ImageManager.currentLocation),
+                  color: theme.colorScheme.secondary,
+                  height: 24.h,
+                  width: 24.w,
                 ),
               ),
-              child: Padding(
-                padding: EdgeInsets.only(
-                  left: 20.w,
-                  right: 20.w,
-                  top: 57.w,
-                  bottom: 24.w,
+            ),
+          ),
+          _buildDraggableLocationSheet(theme),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildDraggableLocationSheet(ThemeData theme) {
+    return DraggableScrollableSheet(
+      initialChildSize: 0.4,
+      minChildSize: 0.4,
+      maxChildSize: 0.6,
+      builder: (BuildContext context, ScrollController scrollController) {
+        return Container(
+          decoration: BoxDecoration(
+            color: theme.cardColor,
+            borderRadius: BorderRadius.vertical(top: Radius.circular(32.r)),
+            boxShadow: [
+              BoxShadow(color: Colors.black12, blurRadius: 10, spreadRadius: 2),
+            ],
+          ),
+          child: Column(
+            children: [
+              SizedBox(height: 12.h),
+              Center(
+                child: Container(
+                  width: 40.w,
+                  height: 5.h,
+                  decoration: BoxDecoration(
+                    color: Colors.grey[300],
+                    borderRadius: BorderRadius.circular(10),
+                  ),
                 ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.end,
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              ),
+              Expanded(
+                child: ListView(
+                  controller: scrollController,
+                  padding: EdgeInsets.symmetric(
+                    horizontal: 20.w,
+                    vertical: 20.h,
+                  ),
                   children: [
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        SizedBox(
-                          height: 54.h,
-                          width: 54.w,
-                          child: CustomBackButton(context),
-                        ),
-                        Text(
-                          "Choose Location",
-                          style: getSemiBold600Style18(
-                            color: ColorManager.black700,
+                    CustomFromField(
+                      filled: true,
+                      hintText: "Search location..",
+                      prefixIcon: Icon(
+                        Icons.search,
+                        size: 24.sp,
+                        color: theme.colorScheme.secondary,
+                      ),
+                      suffixIcon: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Container(
+                            height: 18.h,
+                            width: 1.w,
+                            color: theme.colorScheme.secondary,
                           ),
-                        ),
-                        GestureDetector(
-                          onTap: () {},
-                          child: Image(
-                            image: AssetImage(ImageManager.manu),
-                            height: 24.h,
-                            width: 24.w,
+                          SizedBox(width: 8.w),
+                          SvgPicture.asset(
+                            IconManager.filter,
+                            height: 18,
+                            width: 18,
+                            colorFilter: ColorFilter.mode(
+                              theme.colorScheme.secondary,
+                              BlendMode.srcIn,
+                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
-                    Container(
-                      alignment: Alignment.center,
-                      height: 48.h,
-                      width: 48.w,
-                      decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(14.r),
-                        color: ColorManager.white,
+                    SizedBox(height: 24.h),
+                    Text("Popular Location", style: theme.textTheme.titleLarge),
+                    SizedBox(height: 20.h),
+                    ListView.separated(
+                      itemCount: 12,
+                      shrinkWrap: true,
+                      padding: EdgeInsets.zero,
+                      physics: const NeverScrollableScrollPhysics(),
+                      separatorBuilder: (context, index) => Padding(
+                        padding: EdgeInsets.symmetric(vertical: 14.h),
+                        child: Divider(
+                          thickness: 1,
+                          color: ColorManager.black50,
+                        ),
                       ),
-                      child: Image(
-                        image: AssetImage(ImageManager.currentLocation),
-                        height: 24.h,
-                        width: 24.w,
-                      ),
+                      itemBuilder: (context, index) {
+                        return Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Row(
+                              children: [
+                                SvgPicture.asset(
+                                  IconManager.location,
+                                  height: 24,
+                                  width: 24,
+                                  colorFilter: ColorFilter.mode(
+                                    theme.colorScheme.secondary,
+                                    BlendMode.srcIn,
+                                  ),
+                                ),
+                                SizedBox(width: 14.w),
+                                Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      "Los Angeles",
+                                      style: theme.textTheme.bodyMedium,
+                                    ),
+                                    Text(
+                                      "Popular Location",
+                                      style: theme.textTheme.bodySmall,
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
+                            Text("3.21 KM", style: theme.textTheme.bodyMedium),
+                          ],
+                        );
+                      },
                     ),
                   ],
                 ),
               ),
-            ),
-            Transform.translate(
-              offset: Offset(0, -10),
-              child: Container(
-                height: 450.h,
-                width: double.maxFinite,
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.only(
-                    topLeft: Radius.circular(32.r),
-                    topRight: Radius.circular(32.r),
-                  ),
-                  color: Colors.white,
-                ),
-                child: Padding(
-                  padding: EdgeInsets.symmetric(
-                    vertical: 47.w,
-                    horizontal: 20.w,
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      CustomFromField(
-                        filled: true,
-                        hintText: "Search location..",
-                        prefixIcon: Icon(
-                          Icons.search,
-                          size: 24.sp,
-                          color: ColorManager.black300,
-                        ),
-                        suffixIcon: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Container(
-                              height: 18.h,
-                              width: 1.w,
-                              color: ColorManager.black700,
-                            ),
-                            SizedBox(width: 8.w),
-                        SvgPicture.asset(
-                          IconManager.filter,
-                          height:18,
-                          width:18,
-                          colorFilter: ColorFilter.mode(
-                            ColorManager.black700,
-                            BlendMode.srcIn,
-                          ),
-                        )
-                          ],
-                        ),
-                      ),
-                      SizedBox(height: 24.h),
-                      Text(
-                        "Popular Location",
-                        style: getSemiBold600Style18(
-                          color: ColorManager.black700,
-                        ),
-                      ),
-                      ListView.separated(
-                        itemCount: 3,
-                        shrinkWrap: true,
-                        physics: NeverScrollableScrollPhysics(),
-                        separatorBuilder: (context, index) => Padding(
-                          padding: EdgeInsets.symmetric(vertical: 14.h),
-                          child: Divider(
-                            thickness: 1,
-                            color: ColorManager.black50,
-                          ),
-                        ),
-                        itemBuilder: (context, index) {
-                          return Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              Row(
-                                children: [
-                                  SvgPicture.asset(
-                                    IconManager.location,
-                                    height:24,
-                                    width:24,
-                                    colorFilter: ColorFilter.mode(
-                                      ColorManager.black700,
-                                      BlendMode.srcIn,
-                                    ),
-                                  ),
-                                  SizedBox(width: 14.w),
-                                  Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        "Los Angeles",
-                                        style: getMedium500Style14(
-                                          color: ColorManager.black700,
-                                        ),
-                                      ),
-                                      Text(
-                                        "Popular Location",
-                                        style: getRegular400Style12(
-                                          color: ColorManager.black300,
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                ],
-                              ),
-                              Text(
-                                "3.21 KM",
-                                style: getMedium500Style12(
-                                  color: ColorManager.black700,
-                                ),
-                              ),
-                            ],
-                          );
-                        },
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ],
-        ),
-      ),
+            ],
+          ),
+        );
+      },
     );
   }
 }
