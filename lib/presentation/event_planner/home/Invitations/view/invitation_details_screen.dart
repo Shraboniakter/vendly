@@ -25,7 +25,7 @@ class InvitationDetailsScreen extends StatelessWidget {
         ),
         title: Text(
           "Invitation Details",
-          style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: 18.sp),
+          style: TextStyle(color: Colors.black, fontWeight: FontWeight.w500, fontSize: 18.sp),
         ),
         centerTitle: true,
       ),
@@ -106,12 +106,8 @@ class InvitationDetailsScreen extends StatelessWidget {
 
             ClipRRect(
               borderRadius: BorderRadius.circular(16.r),
-              child: Image.network(
-                "https://storage.googleapis.com/support-kms-prod/m966kyV0zX0j37k5O8n7S2W4p9Q4l9Q9l9Q9", // ডামি ম্যাপ লিঙ্ক
-                height: 150.h,
-                width: double.infinity,
-                fit: BoxFit.cover,
-              ),
+              child: Image.asset("assets/images/Map.png")
+
             ),
 
             SizedBox(height: 30.h),
@@ -132,6 +128,7 @@ class InvitationDetailsScreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             _infoRow(Icons.calendar_month_outlined, "Sat, 24 Jan 2025"),
+            SizedBox(width: 10.w),
             _infoRow(Icons.payments_outlined, "\$1900"),
           ],
         ),
@@ -140,23 +137,36 @@ class InvitationDetailsScreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             _infoRow(Icons.location_on_outlined, "San Francisco, CA"),
+            SizedBox(width: 10.w),
             _infoRow(Icons.people_outline, "100 Guests"),
           ],
         ),
         SizedBox(height: 12.h),
-        _infoRow(Icons.access_time, "01 PM - 03 PM"),
+        Row(
+          children: [
+            _infoRow(Icons.access_time, "01 PM - 03 PM"),
+            const Spacer(),
+          ],
+        ),
       ],
     );
   }
 
   Widget _infoRow(IconData icon, String text) {
-    return SizedBox(
-      width: 0.4.sw,
+    return Expanded(
       child: Row(
+        mainAxisSize: MainAxisSize.min,
         children: [
           Icon(icon, size: 18.sp, color: Colors.black54),
           SizedBox(width: 8.w),
-          Expanded(child: Text(text, style: TextStyle(fontSize: 13.sp, color: Colors.black87))),
+          Flexible(
+            child: Text(
+              text,
+              overflow: TextOverflow.ellipsis,
+              maxLines: 1,
+              style: TextStyle(fontSize: 13.sp, color: Colors.black87),
+            ),
+          ),
         ],
       ),
     );
