@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../core/constansts/color_manger.dart';
-
 class CustomFromField extends StatelessWidget {
   final String? hintText;
   final String? labelText;
@@ -55,7 +53,7 @@ class CustomFromField extends StatelessWidget {
       validator: validator,
       onChanged: onChanged,
       onTap: onTap,
-      cursorColor: theme.colorScheme.secondary,
+
       readOnly: readOnly,
       style: style ?? theme.textTheme.bodyLarge,
       decoration: InputDecoration(
@@ -70,26 +68,26 @@ class CustomFromField extends StatelessWidget {
         prefixIcon: prefixIcon,
         suffixIcon: suffixIcon,
         suffixIconConstraints: suffixIconConstraints,
-        enabledBorder:
-            enabledBorder ??
-            OutlineInputBorder(
-              borderRadius: BorderRadius.circular(24.r),
-              borderSide: BorderSide(color: ColorManager.black4),
-            ),
-        focusedBorder:
-            focusedBorder ??
-            OutlineInputBorder(
-              borderRadius: BorderRadius.circular(24.r),
-              borderSide: BorderSide(color: ColorManager.black4, width: 1.5),
-            ),
-        errorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(24.r),
-          borderSide: BorderSide(color: Colors.red),
-        ),
-        focusedErrorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(24.r),
-          borderSide: BorderSide(color: Colors.red),
-        ),
+        // enabledBorder:
+        //     enabledBorder ??
+        //     OutlineInputBorder(
+        //       borderRadius: BorderRadius.circular(24.r),
+        //       borderSide: BorderSide(color: ColorManager.black4),
+        //     ),
+        // focusedBorder:
+        //     focusedBorder ??
+        //     OutlineInputBorder(
+        //       borderRadius: BorderRadius.circular(24.r),
+        //       borderSide: BorderSide(color: ColorManager.black4, width: 1.5),
+        //     ),
+        // errorBorder: OutlineInputBorder(
+        //   borderRadius: BorderRadius.circular(24.r),
+        //   borderSide: BorderSide(color: Colors.red),
+        // ),
+        // focusedErrorBorder: OutlineInputBorder(
+        //   borderRadius: BorderRadius.circular(24.r),
+        //   borderSide: BorderSide(color: Colors.red),
+        // ),
       ),
     );
   }

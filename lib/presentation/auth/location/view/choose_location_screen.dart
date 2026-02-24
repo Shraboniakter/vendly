@@ -23,11 +23,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Scaffold(
-      backgroundColor: theme.scaffoldBackgroundColor,
       appBar: AppBar(
-        //backgroundColor: ColorManager.white,
-        // surfaceTintColor: Colors.transparent,
-        //elevation: 0,
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
@@ -82,10 +78,11 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                     // height:56.h,
                     // width:double.maxFinite,
                     decoration: BoxDecoration(
+                      color: theme.primaryColor,
                       borderRadius: BorderRadius.circular(24.r),
                       border: Border.all(
                         width: 1.w,
-                        color: ColorManager.black700,
+                        color: theme.colorScheme.secondary,
                       ),
                     ),
                     child: Padding(
@@ -98,7 +95,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                             height: 24,
                             width: 24,
                             colorFilter: ColorFilter.mode(
-                              ColorManager.black700,
+                              theme.colorScheme.secondary,
                               BlendMode.srcIn,
                             ),
                           ),
@@ -106,7 +103,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                           Text(
                             "Set Location on Map",
                             style: getMedium500Style16(
-                              color: ColorManager.black700,
+                              color: theme.colorScheme.secondary,
                             ),
                           ),
                         ],
@@ -115,10 +112,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                   ),
                 ),
                 SizedBox(height: 40.h),
-                Text(
-                  "Current Location",
-                  style: getSemiBold600Style16(color: ColorManager.black700),
-                ),
+                Text("Current Location", style: theme.textTheme.titleLarge),
                 SizedBox(height: 9.h),
                 GestureDetector(
                   onTap: () {

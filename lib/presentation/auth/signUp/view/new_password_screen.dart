@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
-
 import '../../../widgets/custom_back_button.dart';
 import '../../../widgets/custom_text_field.dart';
 import '../../../widgets/primary_button.dart';
@@ -18,25 +18,21 @@ class NewPasswordScreen extends ConsumerStatefulWidget {
 }
 
 class _NewPasswordScreenState extends ConsumerState<NewPasswordScreen> {
+  final passController = TextEditingController();
+  final confirmController = TextEditingController();
   @override
   Widget build(BuildContext context) {
     final password = ref.watch(newPasswordProvider);
+    final theme = Theme.of(context);
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
-        surfaceTintColor: Colors.transparent,
-        elevation: 0,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
           child: CustomBackButton(context),
         ),
-        title: Text(
-          "Sign Up",
-          style: getSemiBold600Style18(color: ColorManager.black700),
-        ),
+        title: Text("Sign Up"),
       ),
       body: SingleChildScrollView(
         scrollDirection: Axis.vertical,
@@ -53,28 +49,22 @@ class _NewPasswordScreenState extends ConsumerState<NewPasswordScreen> {
                     children: [
                       Text(
                         "New Password",
-                        style: getSemiBold600Style24(
-                          color: ColorManager.black700,
-                        ),
+                        style: theme.textTheme.headlineMedium,
                       ),
                       SizedBox(height: 8.h),
                       Text(
                         textAlign: TextAlign.center,
                         "Your new password must be different from previously used passwords.",
-                        style: getRegular400Style16(
-                          color: ColorManager.black300,
-                        ),
+                        style: theme.textTheme.bodyMedium,
                       ),
                     ],
                   ),
                 ),
                 SizedBox(height: 28.h),
-                Text(
-                  "New Password",
-                  style: getMedium500Style16(color: ColorManager.black700),
-                ),
+                Text("New Password"),
                 SizedBox(height: 8.h),
                 CustomFromField(
+                  controller: passController,
                   isSecured: password,
                   filled: true,
                   hintText: "Enter new password..",
@@ -92,12 +82,10 @@ class _NewPasswordScreenState extends ConsumerState<NewPasswordScreen> {
                   ),
                 ),
                 SizedBox(height: 16.h),
-                Text(
-                  "Confirm Password",
-                  style: getMedium500Style16(color: ColorManager.black700),
-                ),
+                Text("Confirm Password", style: theme.textTheme.titleMedium),
                 SizedBox(height: 8.h),
                 CustomFromField(
+                  controller: confirmController,
                   isSecured: password,
                   filled: true,
                   hintText: "Confirm your password..",

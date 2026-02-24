@@ -65,4 +65,12 @@ class ColorManager {
 
   static const Color surfaceLight = Color(0xffF6F8FA);
   static const Color surfaceDark = Color(0xFF2E2745);
+
+  static const Color cardDark = Color(0xFF1A1627);
+  static const Color cardLight = Color(0xFFFFFFFF);
+
+  static const Color greyLightText = Color(0xffA5A5AB);
+  static const Color greyDarkText = Color(0xffD1D1D6);
+
+  static const Color grey300 = Color(0xFF707076);
 }

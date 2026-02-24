@@ -20,11 +20,9 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
   @override
   Widget build(BuildContext context) {
     final selectedIndex = ref.watch(userSelection);
-    //final isDarkMode = Theme.of(context).brightness == Brightness.dark;
     final theme = Theme.of(context);
 
     return Scaffold(
-      backgroundColor: theme.scaffoldBackgroundColor,
       body: SafeArea(
         child: Padding(
           padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 28.w),
