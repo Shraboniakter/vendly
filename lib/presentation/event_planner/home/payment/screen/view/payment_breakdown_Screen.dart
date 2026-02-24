@@ -1,12 +1,18 @@
 import 'package:flutter/material.dart';
 
+
+import '../../../../../../core/route/route_name.dart';
+import '../../../../../widgets/primary_button.dart';
+
 class PaymentBreakdownView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar:AppBar(
-        backgroundColor: Colors.white,
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         elevation: 0,
         leading: Padding(
           padding: const EdgeInsets.all(8.0),
@@ -28,28 +34,24 @@ class PaymentBreakdownView extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Total Budget Header Card
+
             _buildHeaderCard(),
 
             SizedBox(height: 30),
             Text("Payment Breakdown", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18)),
             SizedBox(height: 20),
 
-            // Timeline with Payment Cards
+
             _buildTimelineSection(),
 
             SizedBox(height: 30),
 
-            // Send to Customer Button
-            ElevatedButton(
-              onPressed: () {},
-              style: ElevatedButton.styleFrom(
-                backgroundColor: Color(0xFF8161FF), // Purple color
-                minimumSize: Size(double.infinity, 55),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-              ),
-              child: Text("Send To Customer", style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.bold)),
-            ),
+            PrimaryButton(onTap: () {
+              Navigator.pushNamed(
+                context,
+                RouteName.reviewApprovalScreen,
+              );
+            }, title: "Send To Customer"),
             SizedBox(height: 20),
           ],
         ),

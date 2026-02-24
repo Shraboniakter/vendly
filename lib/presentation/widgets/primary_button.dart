@@ -37,7 +37,7 @@ class PrimaryButton extends StatelessWidget {
       child: Container(
         width: width ?? double.infinity,
 
-        padding: padding ?? EdgeInsets.all(Utils.isTablet(context) ? 20 : 10.h),
+        padding: padding ?? EdgeInsets.all(Utils.isTablet(context) ? 20 : 16.h),
 
         // padding ?? EdgeInsets.symmetric(horizontal: 12.w, vertical: 4.h),
         decoration: BoxDecoration(

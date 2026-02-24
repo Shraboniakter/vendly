@@ -5,7 +5,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../Home/home_screen/view/home_screen.dart';
 import '../../booking/view/booking_screen.dart';
 import '../../message/message_scrreen/view/message_screen.dart';
-import '../../more/view/more_screen.dart';
+import '../../profile_setting/profile_setting/view/profile_setting_screen.dart';
 import '../viewmodel/bottom_nav_bar_viewmodel.dart';
 
 
@@ -23,7 +23,7 @@ class _CustomerBottomNavScreenState
     HomeScreen(),
     MessageScreen(),
     BookingScreen(),
-    MoreScreen(),
+    ProfileSettingScreen(),
   ];
   @override
   void initState() {

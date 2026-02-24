@@ -37,6 +37,7 @@ class ColorManager {
   static const Color purpleShade = Color(0xff795FF4);
   static const Color purpleShade1 = Color(0xff8F6CFD);
   static const Color purpleShade2 = Color(0xff8E5EF3);
+  static const Color purpleShade3 = Color(0xffEDE9FF);
   static const Color black700 = Color(0xff070707);
   static const Color black100 = Color(0xffD2D2D5);
   static const Color black300 = Color(0xff777980);

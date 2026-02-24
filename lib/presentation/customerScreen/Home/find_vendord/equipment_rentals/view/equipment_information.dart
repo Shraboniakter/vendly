@@ -5,6 +5,7 @@ import 'package:flutter_svg/svg.dart';
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
+import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
 import '../../../../../widgets/custom_text_field.dart';
 import '../../../../../widgets/primary_button.dart';
@@ -119,12 +120,15 @@ class _EquipmentInformationState extends State<EquipmentInformation> {
                               color: ColorManager.black100,
                             ),
                             SizedBox(width: 8.w),
-                            Text(
-                              "(120 Reviews)",
-                              style: getRegular400Style12(
-                                color: ColorManager.black300,
+                            GestureDetector(
+                              onTap:(){
+                                Navigator.pushNamed(context, RouteName.allReviewsScreen);
+                              },
+                              child: Text(
+                                "(124 Reviews)",
+                                style: getRegular400Style12(color: ColorManager.black300),
                               ),
-                            ),
+                            )
                           ],
                         ),
                       ],

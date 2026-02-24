@@ -3,7 +3,7 @@ class IconManager {
   static String home = '$baseUrl/Component_2.svg';
   static String message = '$baseUrl/message-02.svg';
   static String booking = '$baseUrl/Component_4.svg';
-  static String more = '$baseUrl/more-vertical.svg';
+  static String more = '$baseUrl/profile_setting-vertical.svg';
   static String information = '$baseUrl/Frame 2147227328.svg';
   static String location = '$baseUrl/location-10.svg';
   static String current = '$baseUrl/Current Location Button.svg';
@@ -66,4 +66,8 @@ class IconManager {
   static String alert = '$baseUrl/alert-01.svg';
   static String guest = '$baseUrl/guests.svg';
   static String profile_icon = '$baseUrl/profile_icon.png';
+  static String camera = '$baseUrl/camera.png';
+  static String delete = '$baseUrl/delete.png';
+  static String file = '$baseUrl/file.png';
+  static String creditCard = '$baseUrl/creditCard.png';
 }

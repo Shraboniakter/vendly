@@ -5,7 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../customerScreen/booking/view/booking_screen.dart';
 import '../../../customerScreen/message/message_scrreen/view/message_screen.dart';
-import '../../../customerScreen/more/view/more_screen.dart';
+import '../../../customerScreen/profile_setting/profile_setting/view/profile_setting_screen.dart';
 import '../../home/dashboard/view/events_dashboard_screen.dart';
 import '../../home/events/view/add_your_first_event_screen.dart';
 
@@ -23,11 +23,11 @@ class EventBottomNavScreen extends ConsumerStatefulWidget {
 
 class _EventBottomNavScreenState
     extends ConsumerState<EventBottomNavScreen > {
-  final List<Widget> _pageList = const [
+  final List<Widget> _pageList = [
     AddYourFirstEvent(),
     MessageScreen(),
     BookingScreen(),
-    MoreScreen(),
+    ProfileSettingScreen(),
     CreateServiceScreen(),
     EventsDashboard(),
 
@@ -65,7 +65,7 @@ class _EventBottomNavScreenState
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               crossAxisAlignment: CrossAxisAlignment.center,
-              children: List.generate(4, (index) {
+              children: List.generate(3, (index) {
                 return Expanded(
                   child: GestureDetector(
                     onTap: () {
@@ -96,8 +96,7 @@ class _EventBottomNavScreenState
         return "Message";
       case 2:
         return "Booking";
-      case 3:
-        return "More";
+
       default:
         return "";
     }
@@ -111,8 +110,7 @@ class _EventBottomNavScreenState
         return ImageManager.message;
       case 2:
         return ImageManager.booking;
-      case 3:
-        return ImageManager.more;
+
       default:
         return ImageManager.home;
     }
