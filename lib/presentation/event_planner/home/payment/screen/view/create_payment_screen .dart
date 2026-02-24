@@ -2,6 +2,7 @@ import 'package:david_nlm_orderid/presentation/widgets/common_input_field.dart';
 import 'package:david_nlm_orderid/presentation/widgets/field_label.dart';
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_outlined_button.dart';
@@ -79,8 +80,9 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
               },
             ),
 
-            SizedBox(height: 20),
+            SizedBox(height: 20.h),
             PrimaryButton(
+              borderRadius: 32.r,
               title: "Save & Continue",
               onTap: () {
                 Navigator.pushNamed(context, RouteName.paymentBreakdownView);
