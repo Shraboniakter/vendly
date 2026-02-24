@@ -33,7 +33,7 @@ class MilestonesScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Event Countdown Card
+
             _buildCountdownCard(),
 
             const SizedBox(height: 24),
@@ -41,7 +41,7 @@ class MilestonesScreen extends StatelessWidget {
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.w500)),
             const SizedBox(height: 16),
 
-            // Milestone Empty State
+
             _buildEmptyMilestoneState(context),
           ],
         ),
@@ -55,13 +55,13 @@ class MilestonesScreen extends StatelessWidget {
     );
   }
 
-  // Countdown Card Widget
+
   Widget _buildCountdownCard() {
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
-        color: const Color(0xFFEEF4F4), // Light greenish/gray tint
+        color: const Color(0xFFEEF4F4),
         borderRadius: BorderRadius.circular(20),
       ),
       child: Column(
@@ -82,7 +82,7 @@ class MilestonesScreen extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 20),
-          // Timer Grid
+
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -97,7 +97,7 @@ class MilestonesScreen extends StatelessWidget {
     );
   }
 
-  // Timer Unit Widget
+
   Widget _buildTimerItem(String value, String unit) {
     return Container(
       width: 70,
@@ -118,7 +118,7 @@ class MilestonesScreen extends StatelessWidget {
     );
   }
 
-  // Empty State Widget
+
   Widget _buildEmptyMilestoneState(BuildContext context) {
     return Container(
       width: double.infinity,

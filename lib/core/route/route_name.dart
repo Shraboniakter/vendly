@@ -112,4 +112,8 @@ class RouteName {
   static const String invitations2ndScreen= "/invitations2ndScreen";
   static const String  invitationDetailsScreen= "/ invitationDetailsScreen";
   static const String  serviceContractScreen= "/serviceContractScreen";
+  static const String milestonesUpdateScreen= "/milestonesUpdateScreen";
+  static const String milestonesTimelineScreen= "/milestonesTimelineScreen";
+  static const String  createGroupScreen= "/createGroupScreen";
+  static const String  groupScreen= "/groupScreen";
 }
