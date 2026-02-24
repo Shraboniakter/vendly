@@ -6,9 +6,12 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../../core/constansts/color_manger.dart';
 import '../../../../../core/resource/style_manager.dart';
+import '../../../../../core/route/route_name.dart';
 
 class AddCard extends StatefulWidget {
-  const AddCard({super.key});
+  final ScrollController scrollController;
+
+  const AddCard({super.key,required this.scrollController});
 
   @override
   State<AddCard> createState() => _AddCardState();
@@ -22,8 +25,9 @@ class _AddCardState extends State<AddCard> {
          color:ColorManager.white,
          borderRadius:BorderRadius.only(topLeft:Radius.circular(16.r),topRight:Radius.circular(16.r))
        ),
-      child:Column(
-        crossAxisAlignment:CrossAxisAlignment.start,
+      child:ListView(
+        controller: widget.scrollController,
+        padding:EdgeInsets.symmetric(horizontal:20.w,vertical:25.w),
         children: [
           Align(
             alignment:Alignment.topRight,
@@ -31,7 +35,7 @@ class _AddCardState extends State<AddCard> {
               Navigator.pop(context);
             }, icon:Icon(Icons.clear,size:20.sp,)),
           ),
-          SizedBox(height:12.h),
+          SizedBox(height:5.h),
           Align(
             alignment:Alignment.center,
             child: Text(
@@ -101,7 +105,9 @@ class _AddCardState extends State<AddCard> {
           SizedBox(height:16.h),
           PrimaryButton(
             padding:EdgeInsets.symmetric(vertical:16.w),
-              title:"Save Card",onTap:(){})
+              title:"Save Card",onTap:(){
+            Navigator.pushReplacementNamed(context, RouteName.savedCreditCards);
+          })
         ],
       ),
     );

@@ -54,6 +54,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
             ),
             SizedBox(height:8.h),
             CustomFromField(
+              isSecured:passwordCheck,
               filled:true,
               hintText:"Enter your password",
               suffixIcon:IconButton(onPressed:(){
@@ -103,6 +104,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
             ),
             SizedBox(height:8.h),
             CustomFromField(
+              isSecured:confirmPasswordCheck,
               filled:true,
                 hintText:"Enter your password",
               suffixIcon:IconButton(onPressed:(){
@@ -111,6 +113,7 @@ class _ChangePasswordScreenState extends State<ChangePasswordScreen> {
                 });
               }, icon:Icon( confirmPasswordCheck ? Icons.visibility_off : Icons.visibility,)),
             ),
+            SizedBox(height:40.h),
             PrimaryButton(
               padding:EdgeInsets.symmetric(vertical:16.w),
                 title:"Submit", onTap:(){})

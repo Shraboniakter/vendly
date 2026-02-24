@@ -2,6 +2,7 @@ import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 import '../../Home/home_screen/view/home_screen.dart';
 import '../../booking/view/booking_screen.dart';
 import '../../message/message_scrreen/view/message_screen.dart';
@@ -107,7 +108,7 @@ class _CustomerBottomNavScreenState
       case 3:
         return ImageManager.more;
       default:
-        return ImageManager.home;
+        return "";
     }
   }
 }
@@ -144,7 +145,7 @@ class BottomNavItem extends StatelessWidget {
           ),
           child: Padding(
             padding:EdgeInsets.all(8.w),
-            child: Image.asset(
+            child: SvgPicture.asset(
               icon,
               width:24.w,
               height:24.h,

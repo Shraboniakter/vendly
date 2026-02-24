@@ -89,6 +89,14 @@ class RouteName {
   static const String changePasswordOtpScreen = "/ChangePasswordOtpScreen";
   static const String profileScreen = "/ProfileScreen";
   static const String paymentsPayoutScreen = "/PaymentsPayoutScreen";
+  static const String savedCreditCards = "/SavedCreditCards";
+  static const String profileNotification = "/ProfileNotification";
+  static const String notificationScreen = "/NotificationScreen";
+  static const String additionalChargesScreen = "/AdditionalChargesScreen";
+  static const String helpSupport = "/HelpSupport";
+  static const String rewardLevelsScreen = "/RewardLevelsScreen";
+  static const String rewardScreen = "/RewardScreen";
+  static const String promoCodeScreen= "/ promoCodeScreen";
 
   //Role Event
   static const String eventBottomNavScreen = "/eventBottomNavScreen";
