@@ -67,6 +67,17 @@ class IconManager {
   static String guest = '$baseUrl/guests.svg';
   static String camera = '$baseUrl/camera.png';
   static String delete = '$baseUrl/delete.png';
+  //profile
   static String file = '$baseUrl/file.png';
   static String creditCard = '$baseUrl/creditCard.png';
+  static String user = '$baseUrl/user.svg';
+  static String wallet = '$baseUrl/Wallet.svg';
+  static String refer = '$baseUrl/reder.svg';
+  static String userQuestion = '$baseUrl/userQuestion.svg';
+  static String addOns = '$baseUrl/addOns.svg';
+  static String darkMode = '$baseUrl/darkMode.svg';
+  static String lock = '$baseUrl/Lock.svg';
+  static String unlock = '$baseUrl/Unlock.svg';
+  static String security = '$baseUrl/security.svg';
+  static String logout = '$baseUrl/logout.svg';
 }

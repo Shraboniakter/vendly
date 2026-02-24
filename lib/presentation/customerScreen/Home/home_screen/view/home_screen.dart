@@ -97,17 +97,22 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     ),
                   ],
                 ),
-                trailing: Container(
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: ColorManager.gray,
-                  ),
-                  child: Padding(
-                    padding: EdgeInsets.all(12.w),
-                    child: SvgPicture.asset(
-                      IconManager.location,
-                      height: 20,
-                      width: 20,
+                trailing: GestureDetector(
+                  onTap:(){
+                    Navigator.pushReplacementNamed(context, RouteName.notificationScreen);
+                  },
+                  child: Container(
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: ColorManager.gray,
+                    ),
+                    child: Padding(
+                      padding: EdgeInsets.all(12.w),
+                      child: SvgPicture.asset(
+                        IconManager.notification,
+                        height: 20,
+                        width: 20,
+                      ),
                     ),
                   ),
                 ),
