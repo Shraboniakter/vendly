@@ -2,10 +2,10 @@ import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import '../../../../core/constansts/color_manger.dart';
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
-
 import '../../../widgets/custom_text_field.dart';
 import '../../../widgets/primary_button.dart';
 import '../viewmodel/signin_viewmodel.dart';
@@ -18,18 +18,26 @@ class SignInScreen extends ConsumerStatefulWidget {
 }
 
 class _SignInScreenState extends ConsumerState<SignInScreen> {
+  final emailController = TextEditingController();
+  final passwordController = TextEditingController();
   @override
   Widget build(BuildContext context) {
     final password = ref.watch(signInPasswordProvider);
+    final isDarkMode = Theme.of(context).brightness == Brightness.dark;
+    final theme = Theme.of(context);
+
     return Scaffold(
       body: Container(
         height: double.maxFinite,
         width: double.maxFinite,
         decoration: BoxDecoration(
-          image: DecorationImage(
-            image: AssetImage(ImageManager.splash),
-            fit: BoxFit.fill,
-          ),
+          gradient: isDarkMode
+              ? const LinearGradient(colors: [Colors.black, Colors.black])
+              : const LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [Color(0xFF795FF4), Color(0xFFFFFFFF)],
+                ),
         ),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -44,12 +52,9 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                     Text(
                       "Hi, Welcome Back! 👋",
                       textAlign: TextAlign.center,
-                      style: getSemiBold600Style24(color: ColorManager.white),
+                      style: theme.textTheme.headlineLarge,
                     ),
-                    Text(
-                      "Naznin Islam",
-                      style: getMedium500Style14(color: ColorManager.white),
-                    ),
+                    Text("Naznin Islam", style: theme.textTheme.titleMedium),
                   ],
                 ),
               ),
@@ -59,7 +64,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                 // height:638.h,
                 width: double.maxFinite,
                 decoration: BoxDecoration(
-                  color: ColorManager.white,
+                  color: theme.cardColor,
                   borderRadius: BorderRadius.only(
                     topLeft: Radius.circular(28.r),
                     topRight: Radius.circular(28.r),
@@ -72,26 +77,18 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          "Email",
-                          style: getMedium500Style16(
-                            color: ColorManager.black700,
-                          ),
-                        ),
+                        Text("Email", style: theme.textTheme.titleMedium),
                         SizedBox(height: 8.h),
                         CustomFromField(
+                          controller: emailController,
                           filled: true,
                           hintText: "Enter your email address..",
                         ),
                         SizedBox(height: 16.h),
-                        Text(
-                          "Password",
-                          style: getMedium500Style16(
-                            color: ColorManager.black700,
-                          ),
-                        ),
+                        Text("Password", style: theme.textTheme.titleMedium),
                         SizedBox(height: 8.h),
                         CustomFromField(
+                          controller: passwordController,
                           filled: true,
                           isSecured: password,
                           hintText: "Enter your password..",
@@ -170,7 +167,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                             borderRadius: BorderRadius.circular(24.r),
                             border: Border.all(
                               width: 1.w,
-                              color: ColorManager.black50,
+                              color: theme.colorScheme.onPrimary,
                             ),
                           ),
                           child: Row(
@@ -184,9 +181,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                               SizedBox(width: 12.w),
                               Text(
                                 "Continue with Google",
-                                style: getMedium500Style16(
-                                  color: ColorManager.black700,
-                                ),
+                                style: theme.textTheme.titleMedium,
                               ),
                             ],
                           ),
@@ -199,7 +194,7 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                             borderRadius: BorderRadius.circular(24.r),
                             border: Border.all(
                               width: 1.w,
-                              color: ColorManager.black50,
+                              color: theme.colorScheme.onPrimary,
                             ),
                           ),
                           child: Row(
@@ -207,15 +202,14 @@ class _SignInScreenState extends ConsumerState<SignInScreen> {
                             children: [
                               Image(
                                 image: AssetImage(ImageManager.apple),
+                                color: theme.colorScheme.secondary,
                                 height: 24.h,
                                 width: 24.w,
                               ),
                               SizedBox(width: 12.w),
                               Text(
                                 "Continue with Apple",
-                                style: getMedium500Style16(
-                                  color: ColorManager.black700,
-                                ),
+                                style: theme.textTheme.titleMedium,
                               ),
                             ],
                           ),

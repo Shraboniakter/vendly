@@ -1,6 +1,6 @@
 class ImageManager {
   static const String baseUrl = 'assets/images';
-  static const String splash = '$baseUrl/Splash Screen (4).png';
+  static const String splash = '$baseUrl/Splash 0Screen (4).png';
   static const String splashLogo =
       '$baseUrl/7E9389DD-410B-4D6E-8AE5-E79441A8A03F 2.png';
   static const String google = '$baseUrl/google-symbol 1 (1).png';
@@ -25,4 +25,5 @@ class ImageManager {
   static const String mastercard = '$baseUrl/Mastercard.png';
   static const String dark_logo = '$baseUrl/dark_logo.png';
   static const String light_logo = '$baseUrl/light_logo.png';
+  static const String creditCard = '$baseUrl/creditCard.png';
 }
