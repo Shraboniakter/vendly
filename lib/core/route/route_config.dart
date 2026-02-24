@@ -231,6 +231,10 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => FindVendorsScreen());
       case RouteName.invitationsScreen:
         return MaterialPageRoute(builder: (_) => InvitationsScreen());
+      case RouteName.invitations2ndScreen:
+        return MaterialPageRoute(builder: (_) => Invitations2ndScreen());
+      case RouteName.invitationDetailsScreen:
+        return MaterialPageRoute(builder: (_) => InvitationDetailsScreen());
 
       default:
         return unDefineRoute();

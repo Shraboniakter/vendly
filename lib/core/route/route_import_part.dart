@@ -1,5 +1,6 @@
 import 'package:david_nlm_orderid/presentation/customerScreen/Home/find_vendord/find_vendors/viewmodel/find_vendor_viewmodel.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/bottom_nav/view/event_bottom_nav_screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/Invitations/view/invitation_details_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/Invitations/view/invitations_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/booking_request/view/booking_request_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/cancel_event/view/cancel_event_screen.dart';
@@ -91,6 +92,7 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
 import '../../presentation/event_planner/home/FindVendors/view/find_vendors_screen.dart';
+import '../../presentation/event_planner/home/Invitations/view/invitation_2nd_screen.dart';
 import '../../presentation/event_planner/home/milestones/screen/view/milestones_screen.dart';
 import '../../presentation/event_planner/home/payment/screen/view/payment_confirmation_screen.dart';
 import '../../presentation/onboarding/view/onboarding_screen.dart';

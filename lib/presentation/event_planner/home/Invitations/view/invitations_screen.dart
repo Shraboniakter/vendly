@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 
+import '../../../../../core/route/route_name.dart';
+
 class InvitationsScreen extends StatelessWidget {
   const InvitationsScreen({super.key});
 
@@ -38,6 +40,7 @@ class InvitationsScreen extends StatelessWidget {
         padding: EdgeInsets.all(20.w),
         children: [
           _buildInvitationCard(
+            context,
             vendorName: "Gourmet Bites Catering",
             role: "Event Planner",
             eventName: "Wedding Ceremony",
@@ -47,6 +50,7 @@ class InvitationsScreen extends StatelessWidget {
           ),
           SizedBox(height: 15.h),
           _buildInvitationCard(
+            context,
             vendorName: "Royal Bloom Decor",
             role: "Event Planner",
             eventName: "Birthday Celebration",
@@ -56,6 +60,7 @@ class InvitationsScreen extends StatelessWidget {
           ),
           SizedBox(height: 15.h),
           _buildInvitationCard(
+            context,
             vendorName: "Royal Bloom Decor",
             role: "Event Planner",
             eventName: "Birthday Celebration",
@@ -68,7 +73,8 @@ class InvitationsScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildInvitationCard({
+  Widget _buildInvitationCard(
+      BuildContext context,{
     required String vendorName,
     required String role,
     required String eventName,
@@ -158,7 +164,13 @@ class InvitationsScreen extends StatelessWidget {
           ),
           SizedBox(height: 20.h),
 
-          PrimaryButton(title: "Cancel Invite", onTap: () {}),
+          PrimaryButton(title: "Cancel Invite", onTap: () {
+            Navigator.pushNamed(
+              context,
+              RouteName.invitations2ndScreen
+            );
+          },
+         ),
         ],
       ),
     );
