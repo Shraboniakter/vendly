@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
+import '../../../../../../core/route/route_name.dart';
+
 class GroupsScreen extends StatefulWidget {
   const GroupsScreen({super.key});
 
@@ -47,8 +49,9 @@ class _GroupsScreenState extends State<GroupsScreen> {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
         backgroundColor: Colors.transparent,
-        elevation: 0,
         leading: Padding(
           padding: EdgeInsets.all(8.0.r),
           child: CircleAvatar(
@@ -110,7 +113,10 @@ class _GroupsScreenState extends State<GroupsScreen> {
                 final group = groups[index];
                 return InkWell(
                   onTap: () {
-                    print("oonj");
+                    Navigator.pushNamed(
+                        context,
+                        RouteName.groupChatScreen
+                    );
                   },
                   child: _buildDismissibleTile(group, index),
                 );
@@ -149,7 +155,7 @@ class _GroupsScreenState extends State<GroupsScreen> {
         leading: CircleAvatar(
           radius: 28.r,
 
-          backgroundImage: AssetImage("assets/images/Ellipse 1.png"),
+          backgroundImage: AssetImage("assets/images/Imageee.png"),
         ),
         title: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,

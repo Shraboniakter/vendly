@@ -268,6 +268,12 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => CreateGroupScreen());
       case RouteName.groupScreen:
         return MaterialPageRoute(builder: (_) => GroupsScreen());
+      case RouteName.groupChatScreen:
+        return MaterialPageRoute(builder: (_) => GroupChatScreen());
+      case RouteName.eventSuccessScreen:
+        return MaterialPageRoute(builder: (_) => EventSuccessScreen());
+      case RouteName.leaveReviewScreen:
+        return MaterialPageRoute(builder: (_) => LeaveReviewScreen());
 
       default:
         return unDefineRoute();

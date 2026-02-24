@@ -12,8 +12,9 @@ class MilestonesTimelineScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
         backgroundColor: Colors.transparent,
-        elevation: 0,
         leading: Padding(
           padding: EdgeInsets.all(8.r),
           child: CircleAvatar(
