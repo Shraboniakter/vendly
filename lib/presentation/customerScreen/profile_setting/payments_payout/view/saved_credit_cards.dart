@@ -30,7 +30,6 @@ class _SavedCreditCardsState extends State<SavedCreditCards> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
         backgroundColor: ColorManager.white,
         centerTitle: true,
@@ -55,26 +54,30 @@ class _SavedCreditCardsState extends State<SavedCreditCards> {
                shrinkWrap:true,
                physics: NeverScrollableScrollPhysics(),
                itemBuilder:(context,index){
-              return Container(
-                decoration:BoxDecoration(
-                  borderRadius:BorderRadius.circular(30.r),
-                  border:Border.all(width:1.w,color:ColorManager.black50)
-                ),
-                child:Padding(
-                  padding:EdgeInsets.symmetric(horizontal:15.w,vertical:12.w),
-                  child: Row(
-                    children: [
-                      Image(image:AssetImage(cardName[index]),height:20.h,width:40.w,),
-                      SizedBox(width:15.w),
-                      Text(
-                        title[index],
-                        style: getRegular400Style14(color: ColorManager.black300),
-                      ),
-                    ],
+              return Padding(
+                padding:EdgeInsets.only(top:12.w),
+                child: Container(
+                  decoration:BoxDecoration(
+                    borderRadius:BorderRadius.circular(30.r),
+                    border:Border.all(width:1.w,color:ColorManager.black50)
+                  ),
+                  child:Padding(
+                    padding:EdgeInsets.symmetric(horizontal:15.w,vertical:12.w),
+                    child: Row(
+                      children: [
+                        Image(image:AssetImage(cardName[index]),height:20.h,width:40.w,),
+                        SizedBox(width:15.w),
+                        Text(
+                          title[index],
+                          style: getRegular400Style14(color: ColorManager.black300),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               );
            }),
+            SizedBox(height:40.h),
             PrimaryButton(
               padding:EdgeInsets.symmetric(vertical:16.w),
                 title:"Add New Card", onTap:(){})

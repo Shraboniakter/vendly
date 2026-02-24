@@ -26,6 +26,13 @@ TextStyle getLight300Style12({
 }
 
 //regular  text style
+TextStyle getRegular400Style10({
+  double fontSize = FontSize.s10,
+  FontWeight fontWeight = FontWeightManager.regular400,
+  required Color color,
+}) {
+  return _getTextStyle(fontSize, FontConstants.fontFamily, fontWeight, color);
+}
 TextStyle getRegular400Style12({
   double fontSize = FontSize.s12,
   FontWeight fontWeight = FontWeightManager.regular400,

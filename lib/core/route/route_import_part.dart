@@ -96,11 +96,17 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
+import '../../presentation/customerScreen/notification/notification/view/notification_screen.dart';
+import '../../presentation/customerScreen/notification/profile_notification/view/profile_notification.dart';
+import '../../presentation/customerScreen/profile_setting/additional_charges/view/additional_charges_screen.dart';
 import '../../presentation/customerScreen/profile_setting/change_password/view/change_password_screen.dart';
 import '../../presentation/customerScreen/profile_setting/change_password_oTP/view/change_password_otp_screen.dart';
+import '../../presentation/customerScreen/profile_setting/help_support/view/help_support.dart';
 import '../../presentation/customerScreen/profile_setting/payments_payout/view/payments_payout_screen.dart';
+import '../../presentation/customerScreen/profile_setting/payments_payout/view/saved_credit_cards.dart';
 import '../../presentation/customerScreen/profile_setting/profile/view/profile_screen.dart';
 import '../../presentation/customerScreen/profile_setting/profile_forgot_password/view/profile_forgot_password_screen.dart';
+import '../../presentation/customerScreen/profile_setting/reward_levels/view/reward_levels_screen.dart';
 import '../../presentation/event_planner/home/FindVendors/view/find_vendors_screen.dart';
 import '../../presentation/event_planner/home/Invitations/view/invitation_2nd_screen.dart';
 import '../../presentation/event_planner/home/event_success/view/event_success_screen.dart';

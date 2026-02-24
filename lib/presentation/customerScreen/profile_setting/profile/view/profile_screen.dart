@@ -102,10 +102,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
             CustomFromField(
               filled:true,
               hintText:"Date of Birth",
-              prefixIcon:SvgPicture.asset(IconManager.calendar,height:24.h,width:24.w,   colorFilter: ColorFilter.mode(
-                ColorManager.black300,
-                BlendMode.srcIn,
-              ),),
+              prefixIcon:Padding(
+                padding:EdgeInsets.symmetric(horizontal:16.w,vertical:10.w),
+                child: SvgPicture.asset(IconManager.calendar,height:24.h,width:24.w,   colorFilter: ColorFilter.mode(
+                  ColorManager.black300,
+                  BlendMode.srcIn,
+                ),),
+              ),
             ),
             SizedBox(height:16.h),
             Text(
@@ -116,10 +119,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
             CustomFromField(
               filled:true,
               hintText:"Location",
-              prefixIcon:SvgPicture.asset(IconManager.location,height:24.h,width:24.w,   colorFilter: ColorFilter.mode(
-               ColorManager.black300,
-                BlendMode.srcIn,
-              ),),
+              prefixIcon:Padding(
+                padding:EdgeInsets.symmetric(horizontal:16.w,vertical:10.w),
+                child: SvgPicture.asset(IconManager.location,height:24.h,width:24.w,   colorFilter: ColorFilter.mode(
+                 ColorManager.black300,
+                  BlendMode.srcIn,
+                ),),
+              ),
             ),
             SizedBox(height:16.h),
             Text(
@@ -128,6 +134,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
             ),
             SizedBox(height:8.h),
             Row(
+              mainAxisAlignment:MainAxisAlignment.spaceBetween,
               children:List.generate(2,(index){
                 bool isSelected = selectedIndex == index;
                 return GestureDetector(
@@ -138,7 +145,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   },
                   child: Container(
                     height:48.h,
-                    width:160.w,
+                    width:150.w,
                     decoration:BoxDecoration(
                         borderRadius:BorderRadius.circular(24.r),
                         border:Border.all(width:1.w,color:isSelected?ColorManager.purpleShade:ColorManager.black300),
@@ -172,7 +179,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ),
                 );
               })
-            )
+            ),
+            SizedBox(height:20.h),
           ],
         ),
       ),

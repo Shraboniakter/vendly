@@ -211,6 +211,18 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const PaymentsPayoutScreen(),);
       case RouteName.profileScreen:
         return MaterialPageRoute(builder: (_) => const ProfileScreen());
+      case RouteName.savedCreditCards:
+        return MaterialPageRoute(builder: (_) => const SavedCreditCards());
+     case RouteName.profileNotification:
+        return MaterialPageRoute(builder: (_) => const ProfileNotification());
+       case RouteName.notificationScreen:
+        return MaterialPageRoute(builder: (_) =>const NotificationScreen());
+     case RouteName.additionalChargesScreen:
+        return MaterialPageRoute(builder: (_) =>const AdditionalChargesScreen());
+     case RouteName.helpSupport:
+        return MaterialPageRoute(builder: (_) =>const HelpSupport());
+     case RouteName.rewardLevelsScreen:
+        return MaterialPageRoute(builder: (_) =>const RewardLevelsScreen());
       case RouteName.eventPlannerScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
 
