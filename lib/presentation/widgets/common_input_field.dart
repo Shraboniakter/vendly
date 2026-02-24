@@ -9,6 +9,8 @@ class CommonInputField extends StatelessWidget {
   final String? Function(String?)? validator;
   final Function(String)? onChanged;
   final Color ? color;
+  final int? max;
+  final bool? obscureText;
 
   const CommonInputField({
     super.key,
@@ -18,12 +20,13 @@ class CommonInputField extends StatelessWidget {
     this.isPassword = false,
     this.prefixIcon,
     this.validator,
-    this.onChanged, this.color,
+    this.onChanged, this.color, this.max, this.obscureText,
   });
 
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      maxLines: obscureText == true ? 1 : max,
       controller: controller,
       keyboardType: keyboardType,
       obscureText: isPassword,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../../../../core/route/route_name.dart';
 import '../../../../widgets/custom_outlined_button.dart';
 import '../../../../widgets/primary_button.dart';
 
@@ -9,7 +10,9 @@ class ReviewApprovalScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         elevation: 0,
         leading: Padding(
           padding: const EdgeInsets.all(8.0),
@@ -147,6 +150,10 @@ class ReviewApprovalScreen extends StatelessWidget {
 
             SizedBox(height: 20),
             PrimaryButton(onTap: () {
+              Navigator.pushNamed(
+                context,
+                RouteName.requestChangesScreen,
+              );
 
             }, title: "Approve & Pay"),
 

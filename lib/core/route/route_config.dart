@@ -223,6 +223,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) =>const HelpSupport());
      case RouteName.rewardLevelsScreen:
         return MaterialPageRoute(builder: (_) =>const RewardLevelsScreen());
+      case RouteName.eventPlannerScreen:
+        return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
 
       //Role Event
       case RouteName.addYourFirstEvent:
@@ -248,6 +250,42 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => PaymentBreakdownView());
       case RouteName.reviewApprovalScreen:
         return MaterialPageRoute(builder: (_) => ReviewApprovalScreen());
+      case RouteName.requestChangesScreen:
+        return MaterialPageRoute(builder: (_) => RequestChangesScreen());
+      case RouteName.changeRequestReviewScreen:
+        return MaterialPageRoute(builder: (_) => ChangeRequestReviewScreen());
+      case RouteName.approvedPaymentScreen:
+        return MaterialPageRoute(builder: (_) => ApprovedPaymentScreen());
+      case RouteName.paymentConfirmationScreen:
+        return MaterialPageRoute(builder: (_) =>PaymentConfirmationScreen());
+      case RouteName.milestonesPaymentScreen:
+        return MaterialPageRoute(builder: (_) =>MilestonesPaymentScreen());
+      case RouteName.milestoneDetailsScreen:
+        return MaterialPageRoute(builder: (_) =>MilestoneDetailsScreen());
+      case RouteName.findVendorsScreen:
+        return MaterialPageRoute(builder: (_) => FindVendorsScreen());
+      case RouteName.invitationsScreen:
+        return MaterialPageRoute(builder: (_) => InvitationsScreen());
+      case RouteName.invitations2ndScreen:
+        return MaterialPageRoute(builder: (_) => Invitations2ndScreen());
+      case RouteName.invitationDetailsScreen:
+        return MaterialPageRoute(builder: (_) => InvitationDetailsScreen());
+      case RouteName.serviceContractScreen:
+        return MaterialPageRoute(builder: (_) => ServiceContractScreen());
+      case RouteName.milestonesUpdateScreen:
+        return MaterialPageRoute(builder: (_) => MilestonesUpdateScreen());
+      case RouteName.milestonesTimelineScreen:
+        return MaterialPageRoute(builder: (_) => MilestonesTimelineScreen());
+      case RouteName.createGroupScreen:
+        return MaterialPageRoute(builder: (_) => CreateGroupScreen());
+      case RouteName.groupScreen:
+        return MaterialPageRoute(builder: (_) => GroupsScreen());
+      case RouteName.groupChatScreen:
+        return MaterialPageRoute(builder: (_) => GroupChatScreen());
+      case RouteName.eventSuccessScreen:
+        return MaterialPageRoute(builder: (_) => EventSuccessScreen());
+      case RouteName.leaveReviewScreen:
+        return MaterialPageRoute(builder: (_) => LeaveReviewScreen());
 
       default:
         return unDefineRoute();

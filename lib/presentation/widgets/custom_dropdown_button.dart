@@ -15,61 +15,78 @@ class CustomMultiSelectDropdown extends StatefulWidget {
   });
 
   @override
-  State<CustomMultiSelectDropdown> createState() =>
-      _CustomMultiSelectDropdownState();
+  State<CustomMultiSelectDropdown> createState() => _CustomMultiSelectDropdownState();
 }
 
-class _CustomMultiSelectDropdownState
-    extends State<CustomMultiSelectDropdown> {
+class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
+  // Select kora items gulo ekhane thakbe
   final List<String> selectedItems = [];
 
-  // Open multi-select bottom sheet
   void _openMultiSelect() async {
+    // Modal-er bhetore temporary kaj korar jonno list
+    List<String> tempSelected = List.from(selectedItems);
+
     final result = await showModalBottomSheet<List<String>>(
       context: context,
+      isScrollControlled: true,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20.r)),
       ),
       builder: (context) {
-        List<String> tempSelected = List.from(selectedItems);
-
         return StatefulBuilder(
           builder: (context, setModalState) {
             return Padding(
-              padding: EdgeInsets.all(12.w),
+              padding: EdgeInsets.all(16.w),
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text(
                     "Operated Services",
-                    style: TextStyle(
-                        fontSize: 18.sp, fontWeight: FontWeight.bold),
+                    style: TextStyle(fontSize: 18.sp, fontWeight: FontWeight.bold),
                   ),
                   SizedBox(height: 16.h),
-                  ...widget.items.map((item) {
-                    final isSelected = tempSelected.contains(item);
-                    return CheckboxListTile(
-                      value: isSelected,
-                      activeColor: ColorManager.purpleShade,
-                      title: Text(item),
-                      onChanged: (value) {
-                        setModalState(() {
-                          if (value == true) {
-                            tempSelected.add(item);
-                          } else {
-                            tempSelected.remove(item);
-                          }
-                        });
-                      },
-                    );
-                  }).toList(),
-                  SizedBox(height: 12.h),
-                  ElevatedButton(
-                    onPressed: () {
-                      Navigator.pop(context, tempSelected);
-                    },
-                    child: Text("Done"),
+
+                  // Scrollable list of items
+                  ConstrainedBox(
+                    constraints: BoxConstraints(maxHeight: 400.h),
+                    child: ListView(
+                      shrinkWrap: true,
+                      children: widget.items.map((item) {
+                        final isSelected = tempSelected.contains(item);
+                        return CheckboxListTile(
+                          value: isSelected,
+                          activeColor: ColorManager.purpleShade,
+                          title: Text(item),
+                          onChanged: (value) {
+                            setModalState(() {
+                              if (value == true) {
+                                tempSelected.add(item);
+                              } else {
+                                tempSelected.remove(item);
+                              }
+                            });
+                          },
+                        );
+                      }).toList(),
+                    ),
                   ),
+
+                  SizedBox(height: 16.h),
+
+                  // Done Button
+                  SizedBox(
+                    width: double.infinity,
+                    child: ElevatedButton(
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: ColorManager.purpleShade,
+                        padding: EdgeInsets.symmetric(vertical: 14.h),
+                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(25.r)),
+                      ),
+                      onPressed: () => Navigator.pop(context, tempSelected),
+                      child: const Text("Done", style: TextStyle(color: Colors.white)),
+                    ),
+                  ),
+                  SizedBox(height: 10.h),
                 ],
               ),
             );
@@ -78,20 +95,19 @@ class _CustomMultiSelectDropdownState
       },
     );
 
+    // Modal bondho hole main state update hobe
     if (result != null) {
       setState(() {
-        selectedItems
-          ..clear()
-          ..addAll(result);
+        selectedItems.clear();
+        selectedItems.addAll(result);
       });
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    String displayText = selectedItems.isEmpty
-        ? widget.hint
-        : selectedItems.join(", ");
+    // Multiple selection join kore dekhano
+    String displayText = selectedItems.isEmpty ? widget.hint : selectedItems.join(", ");
 
     return GestureDetector(
       onTap: _openMultiSelect,
@@ -100,7 +116,7 @@ class _CustomMultiSelectDropdownState
         decoration: BoxDecoration(
           color: widget.color ?? ColorManager.normal25,
           borderRadius: BorderRadius.circular(12.r),
-          border: Border.all(color: ColorManager.black200),
+          border: Border.all(color: ColorManager.black200.withOpacity(0.5)),
         ),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -108,10 +124,14 @@ class _CustomMultiSelectDropdownState
             Expanded(
               child: Text(
                 displayText,
+                style: TextStyle(
+                  color: selectedItems.isEmpty ? Colors.grey : Colors.black,
+                  fontSize: 14.sp,
+                ),
                 overflow: TextOverflow.ellipsis,
               ),
             ),
-            Icon(Icons.keyboard_arrow_down),
+            const Icon(Icons.keyboard_arrow_down, color: Colors.grey),
           ],
         ),
       ),

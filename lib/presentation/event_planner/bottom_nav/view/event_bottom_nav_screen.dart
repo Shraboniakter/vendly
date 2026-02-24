@@ -65,7 +65,7 @@ class _EventBottomNavScreenState
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               crossAxisAlignment: CrossAxisAlignment.center,
-              children: List.generate(4, (index) {
+              children: List.generate(3, (index) {
                 return Expanded(
                   child: GestureDetector(
                     onTap: () {
@@ -96,8 +96,7 @@ class _EventBottomNavScreenState
         return "Message";
       case 2:
         return "Booking";
-      case 3:
-        return "More";
+
       default:
         return "";
     }
@@ -111,8 +110,7 @@ class _EventBottomNavScreenState
         return ImageManager.message;
       case 2:
         return ImageManager.booking;
-      case 3:
-        return ImageManager.more;
+
       default:
         return ImageManager.home;
     }

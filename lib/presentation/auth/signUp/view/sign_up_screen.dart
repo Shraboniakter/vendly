@@ -1,4 +1,5 @@
 import 'package:david_nlm_orderid/core/constansts/color_manger.dart';
+import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -8,7 +9,6 @@ import '../../../widgets/custom_back_button.dart';
 import '../../../widgets/custom_text_field.dart';
 import '../../../widgets/primary_button.dart';
 
-
 class SignUpScreen extends StatefulWidget {
   const SignUpScreen({super.key});
 
@@ -17,27 +17,28 @@ class SignUpScreen extends StatefulWidget {
 }
 
 class _SignUpScreenState extends State<SignUpScreen> {
+  final firstNameController = TextEditingController();
+  final lastNameController = TextEditingController();
+  final emailController = TextEditingController();
+  final dobController = TextEditingController();
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
+        backgroundColor: Colors.transparent,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
           child: CustomBackButton(context),
         ),
-        title: Text(
-          "Sign Up",
-          style: getSemiBold600Style18(color: ColorManager.black700),
-        ),
+        title: Text("Sign Up"),
       ),
       body: SingleChildScrollView(
         scrollDirection: Axis.vertical,
         child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 28.w),
+          padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 12.w),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -49,62 +50,56 @@ class _SignUpScreenState extends State<SignUpScreen> {
                     Text(
                       "Complete Your Account",
                       textAlign: TextAlign.center,
-                      style: getSemiBold600Style24(
-                        color: ColorManager.black700,
-                      ),
+                      style: theme.textTheme.headlineMedium,
                     ),
                     SizedBox(height: 8.h),
                     Text(
                       "Fill your information below or register with your social account.",
                       textAlign: TextAlign.center,
-                      style: getRegular400Style16(color: ColorManager.black300),
+                      style: theme.textTheme.bodyMedium,
                     ),
                     SizedBox(height: 28.h),
                     Container(
-                      height: 118.h,
-                      width: 118.w,
+                      height: 100.h,
+                      width: 100.w,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
-                        color: ColorManager.black200,
+                        color: theme.colorScheme.surface,
                       ),
+                      child: Image.asset(IconManager.profile_icon),
                     ),
                   ],
                 ),
               ),
-              SizedBox(height: 18.h),
-              Text(
-                "First Name",
-                style: getMedium500Style16(color: ColorManager.black700),
-              ),
+              SizedBox(height: 12.h),
+              Text("First Name", style: theme.textTheme.titleMedium),
               SizedBox(height: 8.h),
               CustomFromField(
+                controller: firstNameController,
                 filled: true,
                 hintText: "Enter your first name..",
               ),
               SizedBox(height: 16.h),
-              Text(
-                "Last Name",
-                style: getMedium500Style16(color: ColorManager.black700),
-              ),
-              SizedBox(height: 8.h),
-              CustomFromField(filled: true, hintText: "Enter your last name.."),
-              SizedBox(height: 16.h),
-              Text(
-                "Email",
-                style: getMedium500Style16(color: ColorManager.black700),
-              ),
+              Text("Last Name", style: theme.textTheme.titleMedium),
               SizedBox(height: 8.h),
               CustomFromField(
+                controller: lastNameController,
+                filled: true,
+                hintText: "Enter your last name..",
+              ),
+              SizedBox(height: 16.h),
+              Text("Email", style: theme.textTheme.titleMedium),
+              SizedBox(height: 8.h),
+              CustomFromField(
+                controller: emailController,
                 filled: true,
                 hintText: "Enter your email address..",
               ),
               SizedBox(height: 16.h),
-              Text(
-                "Date of Birth",
-                style: getMedium500Style16(color: ColorManager.black700),
-              ),
+              Text("Date of Birth", style: theme.textTheme.titleMedium),
               SizedBox(height: 8.h),
               CustomFromField(
+                controller: dobController,
                 filled: true,
                 hintText: "Enter your Date of Birth..",
               ),

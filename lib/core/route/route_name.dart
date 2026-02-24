@@ -83,7 +83,8 @@ class RouteName {
   static const String eventPlannerScreen = "/eventPlannerScreen";
   static const String allReviewsScreen = "/AllReviewsScreen";
   // profile
-  static const String profileForgotPasswordScreen = "/ProfileForgotPasswordScreen";
+  static const String profileForgotPasswordScreen =
+      "/ProfileForgotPasswordScreen";
   static const String changePasswordScreen = "/ChangePasswordScreen";
   static const String changePasswordOtpScreen = "/ChangePasswordOtpScreen";
   static const String profileScreen = "/ProfileScreen";
@@ -104,7 +105,25 @@ class RouteName {
   static const String createServiceScreen = "/createServiceScreen";
   static const String milestonesScreen = "/milestonesScreen";
   static const String createMilestoneScreen = "/createMilestoneScreen ";
-  static const String  createPaymentScreen= "/createPaymentScreen ";
-  static const String  paymentBreakdownView = "/paymentBreakdownView ";
-  static const String  reviewApprovalScreen = "/reviewApprovalScreen ";
+  static const String createPaymentScreen = "/createPaymentScreen ";
+  static const String paymentBreakdownView = "/paymentBreakdownView ";
+  static const String reviewApprovalScreen = "/reviewApprovalScreen ";
+  static const String requestChangesScreen = "/requestChangesScreen ";
+  static const String changeRequestReviewScreen = "/ changeRequestReviewScreen";
+  static const String approvedPaymentScreen = "/ approvedPaymentScreen";
+  static const String paymentConfirmationScreen = "/paymentConfirmationScreen";
+  static const String milestonesPaymentScreen = "/milestonesPaymentScreen";
+  static const String milestoneDetailsScreen = "/milestoneDetailsScreen";
+  static const String findVendorsScreen = "/findVendorsScreen";
+  static const String invitationsScreen = "/invitationsScreen";
+  static const String invitations2ndScreen = "/invitations2ndScreen";
+  static const String invitationDetailsScreen = "/ invitationDetailsScreen";
+  static const String serviceContractScreen = "/serviceContractScreen";
+  static const String milestonesUpdateScreen = "/milestonesUpdateScreen";
+  static const String milestonesTimelineScreen = "/milestonesTimelineScreen";
+  static const String createGroupScreen = "/createGroupScreen";
+  static const String groupScreen = "/groupScreen";
+  static const String groupChatScreen = "/groupChatScreen";
+  static const String eventSuccessScreen = "/eventSuccessScreen";
+  static const String leaveReviewScreen = "/leaveReviewScreen ";
 }

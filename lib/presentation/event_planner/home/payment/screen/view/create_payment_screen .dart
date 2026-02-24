@@ -1,5 +1,8 @@
+import 'package:david_nlm_orderid/presentation/widgets/common_input_field.dart';
+import 'package:david_nlm_orderid/presentation/widgets/field_label.dart';
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_outlined_button.dart';
@@ -17,7 +20,9 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.transparent,
         elevation: 0,
         leading: Padding(
           padding: const EdgeInsets.all(8.0),
@@ -48,7 +53,7 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
             ),
             SizedBox(height: 10),
-            _buildTextField("Enter your total budget"),
+            CommonInputField(hint: "Enter your total budget"),
 
             SizedBox(height: 25),
             Text(
@@ -75,9 +80,9 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
               },
             ),
 
-
-            SizedBox(height: 20),
+            SizedBox(height: 20.h),
             PrimaryButton(
+              borderRadius: 32.r,
               title: "Save & Continue",
               onTap: () {
                 Navigator.pushNamed(context, RouteName.paymentBreakdownView);
@@ -102,46 +107,16 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _buildLabelAndField("Payment Type", "Enter your payment type"),
+          FieldLabel(text: "Payment Type"),
+          CommonInputField(hint: "Enter your payment type",color: Colors.white,),
           SizedBox(height: 15),
-          _buildLabelAndField("Budget", "Enter your budget"),
+          FieldLabel(text: "Budget"),
+          CommonInputField(hint: "Enter your budget",color: Colors.white,),
+
           SizedBox(height: 15),
-          _buildLabelAndField("Due Date", "Enter your due date"),
+          FieldLabel(text: "Due Date"),
+          CommonInputField(hint: "Enter your due date",color: Colors.white,),
         ],
-      ),
-    );
-  }
-
-  Widget _buildLabelAndField(String label, String hint) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(
-          label,
-          style: TextStyle(fontWeight: FontWeight.w600, color: Colors.black87),
-        ),
-        SizedBox(height: 8),
-        _buildTextField(hint),
-      ],
-    );
-  }
-
-  Widget _buildTextField(String hint) {
-    return TextField(
-      decoration: InputDecoration(
-        hintText: hint,
-        hintStyle: TextStyle(color: Colors.grey[400], fontSize: 14),
-        filled: true,
-        fillColor: Colors.white,
-        contentPadding: EdgeInsets.symmetric(horizontal: 20, vertical: 15),
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(30),
-          borderSide: BorderSide(color: Colors.grey.shade200),
-        ),
-        enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(30),
-          borderSide: BorderSide(color: Colors.grey.shade200),
-        ),
       ),
     );
   }
