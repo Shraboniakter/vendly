@@ -56,7 +56,7 @@ class AppRouter {
       case RouteName.makeupPackage:
         return MaterialPageRoute(builder: (_) => const MakeupPackage());
       case RouteName.calendarScreen:
-        return MaterialPageRoute(builder: (_) => const CalendarScreen());
+        return MaterialPageRoute(builder: (_) =>  CalendarScreen());
       case RouteName.makeupBookingDetailsScreen:
         return MaterialPageRoute(
           builder: (_) => const MakeupBookingDetailsScreen(),
@@ -222,9 +222,13 @@ class AppRouter {
      case RouteName.helpSupport:
         return MaterialPageRoute(builder: (_) =>const HelpSupport());
      case RouteName.rewardLevelsScreen:
-        return MaterialPageRoute(builder: (_) =>const RewardLevelsScreen());
+        return MaterialPageRoute(builder: (_) => RewardLevelsScreen());
+      case RouteName.rewardScreen:
+        return MaterialPageRoute(builder: (_) => RewardsScreen());
       case RouteName.eventPlannerScreen:
         return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
+      case RouteName.promoCodeScreen:
+        return MaterialPageRoute(builder: (_) => const PromoCodeScreen());
 
       //Role Event
       case RouteName.addYourFirstEvent:

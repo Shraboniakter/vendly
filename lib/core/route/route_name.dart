@@ -95,6 +95,8 @@ class RouteName {
   static const String additionalChargesScreen = "/AdditionalChargesScreen";
   static const String helpSupport = "/HelpSupport";
   static const String rewardLevelsScreen = "/RewardLevelsScreen";
+  static const String rewardScreen = "/RewardScreen";
+  static const String promoCodeScreen= "/ promoCodeScreen";
 
   //Role Event
   static const String eventBottomNavScreen = "/eventBottomNavScreen";
