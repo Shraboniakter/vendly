@@ -2,6 +2,8 @@ import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
+import '../../../../../core/route/route_name.dart';
+
 
 class ServiceContractScreen extends StatefulWidget {
   const ServiceContractScreen({super.key});
@@ -119,11 +121,12 @@ class _ServiceContractScreenState extends State<ServiceContractScreen> {
                     ),
                     SizedBox(height: 20.h),
 
-                    SizedBox(
-                      width: double.infinity,
-                      child: PrimaryButton(title: "Accept and Continue", onTap: (){}),
-
-                    ),
+                    PrimaryButton(title: "Accept and Continue", onTap: (){
+                      Navigator.pushNamed(
+                        context,
+                        RouteName.milestonesUpdateScreen
+                      );
+                    }),
                   ],
                 ),
               ),

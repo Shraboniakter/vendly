@@ -260,6 +260,14 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => InvitationDetailsScreen());
       case RouteName.serviceContractScreen:
         return MaterialPageRoute(builder: (_) => ServiceContractScreen());
+      case RouteName.milestonesUpdateScreen:
+        return MaterialPageRoute(builder: (_) => MilestonesUpdateScreen());
+      case RouteName.milestonesTimelineScreen:
+        return MaterialPageRoute(builder: (_) => MilestonesTimelineScreen());
+      case RouteName.createGroupScreen:
+        return MaterialPageRoute(builder: (_) => CreateGroupScreen());
+      case RouteName.groupScreen:
+        return MaterialPageRoute(builder: (_) => GroupsScreen());
 
       default:
         return unDefineRoute();
