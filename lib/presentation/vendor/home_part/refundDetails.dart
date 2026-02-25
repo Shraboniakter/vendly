@@ -7,7 +7,6 @@ class RefundDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
       body: Padding(
         padding: EdgeInsets.symmetric(horizontal: 20.w),
         child: SafeArea(
@@ -35,7 +34,7 @@ class RefundDetailScreen extends StatelessWidget {
                   ),
                 ],
               ),
-          
+
               Container(
                 width: double.infinity,
                 padding: EdgeInsets.all(24.w),
@@ -89,14 +88,14 @@ class RefundDetailScreen extends StatelessWidget {
                   ],
                 ),
               ),
-          
+
               SizedBox(height: 32.h),
               Text(
                 "Refund Status",
                 style: TextStyle(fontSize: 18.sp, fontWeight: FontWeight.bold),
               ),
               SizedBox(height: 24.h),
-          
+
               _buildTimelineItem(
                 title: "Cancel Request",
                 subtitle: "24 Dec, 10:30 AM",
@@ -115,13 +114,11 @@ class RefundDetailScreen extends StatelessWidget {
                 isCompleted: false,
                 isLast: true,
               ),
-          
 
-          
               Container(
                 padding: EdgeInsets.all(16.w),
                 decoration: BoxDecoration(
-                  color:  Color(0xffF6F8FA),
+                  color: Color(0xffF6F8FA),
                   borderRadius: BorderRadius.circular(12.r),
                 ),
                 child: Row(
@@ -129,7 +126,7 @@ class RefundDetailScreen extends StatelessWidget {
                   children: [
                     Icon(
                       Icons.info_outline,
-                      color:  Color(0xFF7C4DFF),
+                      color: Color(0xFF7C4DFF),
                       size: 20.sp,
                     ),
                     SizedBox(width: 12.w),
@@ -138,7 +135,7 @@ class RefundDetailScreen extends StatelessWidget {
                         "Refunds typically take 1-3 working days to appear on your statement after processing is complete.",
                         style: TextStyle(
                           fontSize: 12.sp,
-                          color:    Color(0xff4A4C56),
+                          color: Color(0xff4A4C56),
                           height: 1.5,
                         ),
                       ),
@@ -147,8 +144,6 @@ class RefundDetailScreen extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 20.h),
-
-
             ],
           ),
         ),
@@ -190,7 +185,7 @@ class RefundDetailScreen extends StatelessWidget {
                         ),
                       ),
                     ),
-              // Vertical Line
+
               if (!isLast)
                 Expanded(
                   child: Container(
@@ -223,7 +218,7 @@ class RefundDetailScreen extends StatelessWidget {
                     color: const Color(0xff777980),
                   ),
                 ),
-                SizedBox(height: 24.h), // Spacing between items
+                SizedBox(height: 24.h),
               ],
             ),
           ),
@@ -232,7 +227,6 @@ class RefundDetailScreen extends StatelessWidget {
     );
   }
 
-  // Gradient Check Icon Helper (Your requirement)
   Widget _buildGradientCheck() {
     return ShaderMask(
       blendMode: BlendMode.srcIn,

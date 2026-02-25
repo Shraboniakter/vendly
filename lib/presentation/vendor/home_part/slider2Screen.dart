@@ -12,7 +12,6 @@ class Slider2Screen extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-
           Container(
             width: double.infinity,
             height: 55,
@@ -33,26 +32,33 @@ class Slider2Screen extends StatelessWidget {
                 children: const [
                   Icon(Icons.add_a_photo_outlined, color: Colors.black54),
                   SizedBox(width: 10),
-                  Text("Add Business Cover Image",
-                      style: TextStyle(color: Colors.black87, fontWeight: FontWeight.w500)),
+                  Text(
+                    "Add Business Cover Image",
+                    style: TextStyle(
+                      color: Colors.black87,
+                      fontWeight: FontWeight.w500,
+                    ),
+                  ),
                 ],
               ),
             ),
           ),
-           SizedBox(height: 25),
+          SizedBox(height: 25),
 
-
-           Text("Package Name", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-           SizedBox(height: 8),
+          Text(
+            "Package Name",
+            style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
+          ),
+          SizedBox(height: 8),
           TextFormField(
             decoration: InputDecoration(
               hintText: "Enter your business name",
-              prefixIcon:  Icon(Icons.storefront),
+              prefixIcon: Icon(Icons.storefront),
               filled: true,
               fillColor: Colors.grey[50],
               border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(15),
-                  borderSide: BorderSide.none
+                borderRadius: BorderRadius.circular(15),
+                borderSide: BorderSide.none,
               ),
             ),
           ),
@@ -66,8 +72,8 @@ class Slider2Screen extends StatelessWidget {
             decoration: InputDecoration(
               hintText: "Enter text here...",
               prefixIcon: Padding(
-                  padding: EdgeInsets.only(bottom: 60),
-                  child: Image.asset('assets/icons/editBar.png')
+                padding: EdgeInsets.only(bottom: 60),
+                child: Image.asset('assets/icons/editBar.png'),
               ),
               filled: true,
               fillColor: Colors.blueGrey.withOpacity(0.05),
@@ -79,35 +85,53 @@ class Slider2Screen extends StatelessWidget {
           ),
           const SizedBox(height: 20),
 
-
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: const [
-              Text("Side choices", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-              Text("Add more", style: TextStyle(color: Colors.purple, fontSize: 12, fontWeight: FontWeight.bold)),
+              Text(
+                "Side choices",
+                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
+              ),
+              Text(
+                "Add more",
+                style: TextStyle(
+                  color: Colors.purple,
+                  fontSize: 12,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
             ],
           ),
           const SizedBox(height: 8),
           TextFormField(
             decoration: InputDecoration(
               hintText: "Enter text here...",
-              prefixIcon:Image.asset('assets/icons/editBar.png'),
+              prefixIcon: Image.asset('assets/icons/editBar.png'),
               filled: true,
               fillColor: Colors.grey[50],
               border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(15),
-                  borderSide: BorderSide.none
+                borderRadius: BorderRadius.circular(15),
+                borderSide: BorderSide.none,
               ),
             ),
           ),
           const SizedBox(height: 20),
 
-
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: const [
-              Text("Service Price", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-              Text("Create offer", style: TextStyle(color: Colors.purple, fontSize: 12, fontWeight: FontWeight.bold)),
+              Text(
+                "Service Price",
+                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
+              ),
+              Text(
+                "Create offer",
+                style: TextStyle(
+                  color: Colors.purple,
+                  fontSize: 12,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
             ],
           ),
           const SizedBox(height: 8),
@@ -115,18 +139,18 @@ class Slider2Screen extends StatelessWidget {
             keyboardType: TextInputType.number,
             decoration: InputDecoration(
               hintText: "\$",
-              hintStyle: TextStyle(fontSize: 16.sp,color: Color(0xff777980,)),
+              hintStyle: TextStyle(fontSize: 16.sp, color: Color(0xff777980)),
               filled: true,
               fillColor: Colors.grey[50],
               border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(15),
-                  borderSide: BorderSide.none
+                borderRadius: BorderRadius.circular(15),
+                borderSide: BorderSide.none,
               ),
             ),
           ),
-          SizedBox(height: 20,),
-          PrimaryButton(title: 'Next', onTap: (){}),
-           SizedBox(height: 20.h),
+          SizedBox(height: 20),
+          PrimaryButton(title: 'Next', onTap: () {}),
+          SizedBox(height: 20.h),
         ],
       ),
     );

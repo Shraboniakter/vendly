@@ -11,8 +11,6 @@ class RequestBooking extends StatefulWidget {
 }
 
 class _RequestBookingState extends State<RequestBooking> {
-  bool _isConfirmed = true;
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -78,7 +76,11 @@ class _RequestBookingState extends State<RequestBooking> {
                             ),
                             Row(
                               children: [
-                                Icon(Icons.star, color: Colors.amber, size: 16.sp),
+                                Icon(
+                                  Icons.star,
+                                  color: Colors.amber,
+                                  size: 16.sp,
+                                ),
                                 Text(
                                   ' 4.5  |  (120 Reviews)',
                                   style: TextStyle(
@@ -92,29 +94,49 @@ class _RequestBookingState extends State<RequestBooking> {
                         ),
                       ],
                     ),
-SizedBox(height: 12.h,),
-                    Container(decoration: BoxDecoration(
+                    SizedBox(height: 12.h),
+                    Container(
+                      decoration: BoxDecoration(
                         color: Color(0xffF6F8FA),
-                        borderRadius: BorderRadius.circular(12.r)),
-                      child: Row(children: [
-                        SizedBox(width: 12.w,),
-                        Image.asset('assets/images/doctor.png'),
-                        SizedBox(width: 8.w,),
-                        Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                          Text('Robert Fox',style: TextStyle(fontSize: 14.sp,fontWeight: FontWeight.bold),),
-Text('Pending Booking',style: TextStyle(fontSize: 12.sp,color: Colors.deepPurpleAccent),)
-                        ],),
-SizedBox(width: 100.w,),
-Image.asset('assets/images/star.png'),
-                        Text('4.5',style: TextStyle(fontSize: 12.sp,color: Color(0xff777980)),)
-                      ],),
-
-
-                    )
+                        borderRadius: BorderRadius.circular(12.r),
+                      ),
+                      child: Row(
+                        children: [
+                          SizedBox(width: 12.w),
+                          Image.asset('assets/images/doctor.png'),
+                          SizedBox(width: 8.w),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                'Robert Fox',
+                                style: TextStyle(
+                                  fontSize: 14.sp,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                              Text(
+                                'Pending Booking',
+                                style: TextStyle(
+                                  fontSize: 12.sp,
+                                  color: Colors.deepPurpleAccent,
+                                ),
+                              ),
+                            ],
+                          ),
+                          SizedBox(width: 100.w),
+                          Image.asset('assets/images/star.png'),
+                          Text(
+                            '4.5',
+                            style: TextStyle(
+                              fontSize: 12.sp,
+                              color: Color(0xff777980),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
                   ],
-
                 ),
               ),
 
@@ -184,42 +206,48 @@ Image.asset('assets/images/star.png'),
                 ),
               ),
               SizedBox(height: 24.h),
-Text('Promo',style: TextStyle(fontSize: 14.sp,fontWeight: FontWeight.w500,color: Color(0xff777980)),),
-
-            Container(
-              height:52.h ,
-              width: double.infinity,
-              padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              decoration: BoxDecoration(
-                color: Color(0xFFF4F6F9),
-                borderRadius: BorderRadius.circular(30),
+              Text(
+                'Promo',
+                style: TextStyle(
+                  fontSize: 14.sp,
+                  fontWeight: FontWeight.w500,
+                  color: Color(0xff777980),
+                ),
               ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  // ডিসকাউন্ট আইকন
-                  Icon(
-                    Icons.hd_rounded,
-                    color: Colors.deepPurpleAccent,
-                    size: 20,
-                  ),
-                  SizedBox(width: 8),
-                  Text(
-                    'gp6544142',
-                    style: TextStyle(
-                      color: Colors.black87,
-                      fontSize: 16,
-                      fontWeight: FontWeight.w500,
+
+              Container(
+                height: 52.h,
+                width: double.infinity,
+                padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                decoration: BoxDecoration(
+                  color: Color(0xFFF4F6F9),
+                  borderRadius: BorderRadius.circular(30),
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+
+                    Icon(
+                      Icons.hd_rounded,
+                      color: Colors.deepPurpleAccent,
+                      size: 20,
                     ),
-                  ),
-                ],
+                    SizedBox(width: 8),
+                    Text(
+                      'gp6544142',
+                      style: TextStyle(
+                        color: Colors.black87,
+                        fontSize: 16,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                  ],
+                ),
               ),
-            ),
-
 
               SizedBox(height: 20.h),
 
-              PrimaryButton(title: 'Send Agreement', onTap: (){}),
+              PrimaryButton(title: 'Send Agreement', onTap: () {}),
               SizedBox(height: 20.h),
 
               Container(
@@ -231,7 +259,6 @@ Text('Promo',style: TextStyle(fontSize: 14.sp,fontWeight: FontWeight.w500,color:
                       Color(0xff795FF4),
                       Color(0xff8F6CFD),
                       Color(0xff8E5EF3),
-
                     ],
                     begin: Alignment.centerLeft,
                     end: Alignment.centerRight,
@@ -258,15 +285,13 @@ Text('Promo',style: TextStyle(fontSize: 14.sp,fontWeight: FontWeight.w500,color:
                             Color(0xff795FF4),
                             Color(0xff8F6CFD),
                             Color(0xff8E5EF3),
-
                           ],
                         ).createShader(bounds),
                         child: Center(
                           child: Text(
                             'Decline',
                             style: TextStyle(
-                              color: Colors
-                                  .white,
+                              color: Colors.white,
                               fontSize: 16.sp,
                               fontWeight: FontWeight.w600,
                             ),
@@ -277,7 +302,7 @@ Text('Promo',style: TextStyle(fontSize: 14.sp,fontWeight: FontWeight.w500,color:
                   ),
                 ),
               ),
-              SizedBox(height: 20.h,)
+              SizedBox(height: 20.h),
             ],
           ),
         ),

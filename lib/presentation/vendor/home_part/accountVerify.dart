@@ -217,7 +217,6 @@ class AccountVerify extends StatelessWidget {
 
                     SizedBox(height: 20),
 
-                    // 4. Client Responsibilities
                     Text(
                       "4. Client Responsibilities",
                       style: TextStyle(
@@ -232,7 +231,6 @@ class AccountVerify extends StatelessWidget {
 
                     SizedBox(height: 20),
 
-                    // 5. Payments & Fees
                     RichText(
                       text: TextSpan(
                         style: TextStyle(color: Colors.black, fontSize: 14),
@@ -250,15 +248,20 @@ class AccountVerify extends StatelessWidget {
                     ),
                   ],
                 ),
-SizedBox(height: 24.h,),
-                Text('User Acknowledgment & Consent',style: TextStyle(fontSize: 18.sp,fontWeight: FontWeight.w500),),
+                SizedBox(height: 24.h),
+                Text(
+                  'User Acknowledgment & Consent',
+                  style: TextStyle(
+                    fontSize: 18.sp,
+                    fontWeight: FontWeight.w500,
+                  ),
+                ),
 
-                SizedBox(height: 12.h,),
-                Text('By creating an account or continuing to use this Platform, you acknowledge that you have read, understood, and agreed to the Privacy Policy and Terms of Agreement. You understand that the Platform functions as a neutral marketplace facilitating connections between independent vendors and clients, and that all services are provided at the discretion and responsibility of the vendors themselves. You acknowledge that data you provide may be used to improve trust, safety, personalization, and overall user experience, including identity verification, analytics, and service optimization. You consent to receiving essential service-related communications, notifications, and updates necessary for the operation of your account. You further acknowledge that while the Platform strives to create a secure, reliable, and transparent environment, ultimate responsibility for bookings, services, payments, and agreements rests with the participating users. Continued use of the Platform signifies your informed consent and acceptance of all applicable policies and terms.'
-,style: TextStyle(fontSize: 14.sp,color: Color(0xff4A4C56)),
-
-),
-
+                SizedBox(height: 12.h),
+                Text(
+                  'By creating an account or continuing to use this Platform, you acknowledge that you have read, understood, and agreed to the Privacy Policy and Terms of Agreement. You understand that the Platform functions as a neutral marketplace facilitating connections between independent vendors and clients, and that all services are provided at the discretion and responsibility of the vendors themselves. You acknowledge that data you provide may be used to improve trust, safety, personalization, and overall user experience, including identity verification, analytics, and service optimization. You consent to receiving essential service-related communications, notifications, and updates necessary for the operation of your account. You further acknowledge that while the Platform strives to create a secure, reliable, and transparent environment, ultimate responsibility for bookings, services, payments, and agreements rests with the participating users. Continued use of the Platform signifies your informed consent and acceptance of all applicable policies and terms.',
+                  style: TextStyle(fontSize: 14.sp, color: Color(0xff4A4C56)),
+                ),
 
                 SizedBox(height: 24),
                 Row(
@@ -288,7 +291,7 @@ SizedBox(height: 24.h,),
 
                 SizedBox(height: 24),
                 PrimaryButton(title: 'Get verified', onTap: () {}),
-                SizedBox(height: 20.h,)
+                SizedBox(height: 20.h),
               ],
             ),
           ),

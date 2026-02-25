@@ -10,7 +10,6 @@ class SelectId extends StatefulWidget {
 }
 
 class _SelectIdState extends State<SelectId> {
-  // কোন মেথডটি সিলেক্ট করা হয়েছে তা ট্র্যাক করার জন্য
   String selectedMethod = "passport";
 
   @override
@@ -26,11 +25,34 @@ class _SelectIdState extends State<SelectId> {
         ),
         title: Row(
           children: [
-            // টপ ইন্ডিকেটর বার
-            Expanded(child: Container(height: 4, color: Colors.deepPurpleAccent, margin: const EdgeInsets.symmetric(horizontal: 2))),
-            Expanded(child: Container(height: 4, color: Colors.grey.shade200, margin: const EdgeInsets.symmetric(horizontal: 2))),
-            Expanded(child: Container(height: 4, color: Colors.grey.shade200, margin: const EdgeInsets.symmetric(horizontal: 2))),
-            Expanded(child: Container(height: 4, color: Colors.grey.shade200, margin: const EdgeInsets.symmetric(horizontal: 2))),
+            Expanded(
+              child: Container(
+                height: 4,
+                color: Colors.deepPurpleAccent,
+                margin: const EdgeInsets.symmetric(horizontal: 2),
+              ),
+            ),
+            Expanded(
+              child: Container(
+                height: 4,
+                color: Colors.grey.shade200,
+                margin: const EdgeInsets.symmetric(horizontal: 2),
+              ),
+            ),
+            Expanded(
+              child: Container(
+                height: 4,
+                color: Colors.grey.shade200,
+                margin: const EdgeInsets.symmetric(horizontal: 2),
+              ),
+            ),
+            Expanded(
+              child: Container(
+                height: 4,
+                color: Colors.grey.shade200,
+                margin: const EdgeInsets.symmetric(horizontal: 2),
+              ),
+            ),
           ],
         ),
       ),
@@ -51,7 +73,6 @@ class _SelectIdState extends State<SelectId> {
             ),
             SizedBox(height: 15.h),
 
-            // কান্ট্রি সিলেক্টর ড্রপডাউন (London)
             Container(
               padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 5.h),
               decoration: BoxDecoration(
@@ -63,7 +84,10 @@ class _SelectIdState extends State<SelectId> {
                 children: [
                   const Text("🇬🇧", style: TextStyle(fontSize: 20)),
                   SizedBox(width: 10.w),
-                  const Text("London", style: TextStyle(fontWeight: FontWeight.w500)),
+                  const Text(
+                    "London",
+                    style: TextStyle(fontWeight: FontWeight.w500),
+                  ),
                   const Icon(Icons.arrow_drop_down),
                 ],
               ),
@@ -84,23 +108,25 @@ class _SelectIdState extends State<SelectId> {
 
             SizedBox(height: 15.h),
 
-            // অপশন ২: Business License
             _buildSelectionCard(
               id: "license",
               title: "Business License",
               icon: Icons.description_outlined,
             ),
-            
-            SizedBox(height: 20.h,),
-            PrimaryButton(title: 'Agree and continue', onTap: (){}   )
+
+            SizedBox(height: 20.h),
+            PrimaryButton(title: 'Agree and continue', onTap: () {}),
           ],
         ),
       ),
     );
   }
 
-  // সিলেকশন কার্ড তৈরির জন্য হেল্পার ফাংশন
-  Widget _buildSelectionCard({required String id, required String title, required IconData icon}) {
+  Widget _buildSelectionCard({
+    required String id,
+    required String title,
+    required IconData icon,
+  }) {
     bool isSelected = selectedMethod == id;
 
     return GestureDetector(
@@ -121,7 +147,6 @@ class _SelectIdState extends State<SelectId> {
         ),
         child: Row(
           children: [
-            // আইকন ব্যাকগ্রাউন্ড
             Container(
               padding: EdgeInsets.all(10.w),
               decoration: BoxDecoration(
@@ -131,7 +156,7 @@ class _SelectIdState extends State<SelectId> {
               child: Icon(icon, color: Colors.deepPurpleAccent, size: 24.sp),
             ),
             SizedBox(width: 15.w),
-            // টেক্সট
+
             Expanded(
               child: Text(
                 title,
@@ -142,14 +167,16 @@ class _SelectIdState extends State<SelectId> {
                 ),
               ),
             ),
-            // রেডিও সার্কেল
+
             Container(
               height: 20.h,
               width: 20.h,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 border: Border.all(
-                  color: isSelected ? Colors.deepPurpleAccent : Colors.grey.shade300,
+                  color: isSelected
+                      ? Colors.deepPurpleAccent
+                      : Colors.grey.shade300,
                   width: isSelected ? 6 : 2,
                 ),
               ),

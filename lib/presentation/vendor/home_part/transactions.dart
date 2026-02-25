@@ -28,7 +28,7 @@ class _TransactionsState extends State<Transactions> {
                     CircleAvatar(
                       backgroundColor: Colors.grey[100],
                       child: IconButton(
-                        icon:  Icon(Icons.arrow_back, color: Colors.black),
+                        icon: Icon(Icons.arrow_back, color: Colors.black),
                         onPressed: () => Navigator.pop(context),
                       ),
                     ),
@@ -88,12 +88,10 @@ class _TransactionsState extends State<Transactions> {
                 ),
               ),
 
-
-              SizedBox(height: 20.h,),
+              SizedBox(height: 20.h),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: [
-
                   Container(
                     decoration: BoxDecoration(
                       color: Color(0xffF6F8FA),
@@ -106,9 +104,7 @@ class _TransactionsState extends State<Transactions> {
                           Row(
                             children: [
                               SizedBox(height: 40.h),
-                              Image.asset(
-                                'assets/images/autoArrow.png',
-                              ),
+                              Image.asset('assets/images/autoArrow.png'),
                               SizedBox(width: 3),
                               Text(
                                 'Total Earning',
@@ -158,7 +154,6 @@ class _TransactionsState extends State<Transactions> {
                       child: Column(
                         children: [
                           Row(
-
                             children: [
                               SizedBox(height: 40.h),
                               Image.asset('assets/icons/moon.png'),

@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart'; // পিকারের জন্য লাগবে
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class Slider3Screen extends StatelessWidget {
@@ -7,9 +7,7 @@ class Slider3Screen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Business Settings'),
-      ),
+      appBar: AppBar(title: const Text('Business Settings')),
       body: _buildStep3(),
     );
   }
@@ -18,8 +16,10 @@ class Slider3Screen extends StatelessWidget {
     return _pageWrapper([
       SwitchListTile(
         contentPadding: EdgeInsets.zero,
-        title: const Text("Toggle Business Availability",
-            style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold)),
+        title: const Text(
+          "Toggle Business Availability",
+          style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold),
+        ),
         value: true,
         onChanged: (v) {},
         activeColor: Colors.deepPurpleAccent,
@@ -50,15 +50,16 @@ class Slider3Screen extends StatelessWidget {
       ),
 
       _label("Working Days"),
-      ...["Sunday", "Monday", "Tuesday", "Wednesday"].map((day) => CheckboxListTile(
-        title: Text(day, style: const TextStyle(fontSize: 14)),
-        value: true,
-        onChanged: (v) {},
-        controlAffinity: ListTileControlAffinity.trailing,
-      )),
+      ...["Sunday", "Monday", "Tuesday", "Wednesday"].map(
+        (day) => CheckboxListTile(
+          title: Text(day, style: const TextStyle(fontSize: 14)),
+          value: true,
+          onChanged: (v) {},
+          controlAffinity: ListTileControlAffinity.trailing,
+        ),
+      ),
 
       const SizedBox(height: 20),
-
 
       Container(
         height: 52,
@@ -70,7 +71,11 @@ class Slider3Screen extends StatelessWidget {
         ),
         child: const Row(
           children: [
-            Icon(Icons.discount_outlined, color: Colors.deepPurpleAccent, size: 20),
+            Icon(
+              Icons.discount_outlined,
+              color: Colors.deepPurpleAccent,
+              size: 20,
+            ),
             SizedBox(width: 10),
             Text('gp6544142', style: TextStyle(fontWeight: FontWeight.w500)),
           ],
@@ -79,15 +84,17 @@ class Slider3Screen extends StatelessWidget {
 
       const SizedBox(height: 20),
 
-      // আপনার প্াইমারি বাটন
       ElevatedButton(
-          style: ElevatedButton.styleFrom(
-              backgroundColor: Colors.deepPurpleAccent,
-              minimumSize: const Size(double.infinity, 50),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))
-          ),
-          onPressed: () {},
-          child: const Text("Save And Proceed", style: TextStyle(color: Colors.white))
+        style: ElevatedButton.styleFrom(
+          backgroundColor: Colors.deepPurpleAccent,
+          minimumSize: const Size(double.infinity, 50),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+        ),
+        onPressed: () {},
+        child: const Text(
+          "Save And Proceed",
+          style: TextStyle(color: Colors.white),
+        ),
       ),
     ]);
   }
@@ -108,7 +115,10 @@ class Slider3Screen extends StatelessWidget {
             ),
           ),
           onSelectedItemChanged: (i) {},
-          children: List.generate(count, (i) => Center(child: Text("$i $label"))),
+          children: List.generate(
+            count,
+            (i) => Center(child: Text("$i $label")),
+          ),
         ),
       ),
     );
@@ -124,7 +134,10 @@ class Slider3Screen extends StatelessWidget {
   Widget _label(String text) {
     return Padding(
       padding: const EdgeInsets.only(top: 16.0, bottom: 8.0),
-      child: Text(text, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+      child: Text(
+        text,
+        style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+      ),
     );
   }
 

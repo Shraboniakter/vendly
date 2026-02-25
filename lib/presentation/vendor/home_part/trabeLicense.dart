@@ -13,7 +13,6 @@ class TradeLicense extends StatelessWidget {
         backgroundColor: Colors.white,
         elevation: 0,
 
-
         title: Row(
           children: [
             _buildStepIndicator(isActive: true),
@@ -40,9 +39,9 @@ class TradeLicense extends StatelessWidget {
               ),
               child: Center(
                 child: Icon(
-                    Icons.article_outlined,
-                    size: 100.sp,
-                    color: Colors.deepPurpleAccent.withOpacity(0.4)
+                  Icons.article_outlined,
+                  size: 100.sp,
+                  color: Colors.deepPurpleAccent.withOpacity(0.4),
                 ),
               ),
             ),
@@ -67,7 +66,7 @@ class TradeLicense extends StatelessWidget {
 
             const Spacer(),
 
-            PrimaryButton(title: '', onTap: (){}),
+            PrimaryButton(title: '', onTap: () {}),
             SizedBox(height: 30.h),
           ],
         ),

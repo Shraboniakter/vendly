@@ -36,7 +36,7 @@ class CompleteRefund extends StatelessWidget {
                     ),
                   ],
                 ),
-            
+
                 Container(
                   height: 185.h,
                   width: double.infinity,
@@ -49,7 +49,7 @@ class CompleteRefund extends StatelessWidget {
                       SizedBox(height: 16.h),
                       Image.asset('assets/images/completeRefund.png'),
                       SizedBox(height: 20.h),
-            
+
                       Text(
                         'Refund Completed',
                         style: TextStyle(
@@ -58,7 +58,7 @@ class CompleteRefund extends StatelessWidget {
                         ),
                       ),
                       SizedBox(height: 8.h),
-            
+
                       Text(
                         'Dec 24, 2025, 10:30 AM',
                         style: TextStyle(
@@ -93,7 +93,7 @@ class CompleteRefund extends StatelessWidget {
                           fontWeight: FontWeight.w500,
                         ),
                       ),
-            
+
                       SizedBox(height: 8.h),
                       Container(
                         height: 27.h,
@@ -153,7 +153,7 @@ class CompleteRefund extends StatelessWidget {
                             ),
                           ),
                           SizedBox(width: 75.w),
-            
+
                           Text(
                             '#JV-16844',
                             style: TextStyle(
@@ -192,7 +192,7 @@ class CompleteRefund extends StatelessWidget {
                     ],
                   ),
                 ),
-            
+
                 SizedBox(height: 32.h),
                 Container(
                   width: double.infinity,
