@@ -1,7 +1,7 @@
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
-import 'package:table_calendar/table_calendar.dart';
 import 'package:intl/intl.dart';
+import 'package:table_calendar/table_calendar.dart';
 
 class CalendarScreen extends StatefulWidget {
   const CalendarScreen({super.key});
@@ -92,7 +92,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
               ),
               calendarStyle: CalendarStyle(
                 selectedDecoration: BoxDecoration(color: Color(0xFF7B61FF), shape: BoxShape.circle),
-                todayDecoration: BoxDecoration(color: Color(0xFF7B61FF).withOpacity(0.2), shape: BoxShape.circle),
+                todayDecoration: BoxDecoration(color: Color(0xFF7B61FF).withValues(alpha: 0.2), shape: BoxShape.circle),
                 defaultTextStyle: TextStyle(color: Colors.black),
                 weekendTextStyle: TextStyle(color: Colors.redAccent),
               ),

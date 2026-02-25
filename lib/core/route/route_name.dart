@@ -1,5 +1,5 @@
 class RouteName {
-  static const String splashRoute = "/";
+  static const String splashRoute = "/splashRoute";
   static const String onboardingScreen = "/OnboardingScreen";
   static const String userSelection = "/UserSelection";
   static const String signInScreen = "/SignInScreen";
@@ -112,14 +112,38 @@ class RouteName {
   static const String reviewApprovalScreen = "/reviewApprovalScreen ";
   static const String requestChangesScreen = "/requestChangesScreen ";
   static const String changeRequestReviewScreen = "/ changeRequestReviewScreen";
-  static const String approvedPaymentScreen = "/ approvedPaymentScreen";
-  static const String paymentConfirmationScreen = "/paymentConfirmationScreen";
-  static const String milestonesPaymentScreen = "/milestonesPaymentScreen";
-  static const String milestoneDetailsScreen = "/milestoneDetailsScreen";
-  static const String findVendorsScreen = "/findVendorsScreen";
-  static const String invitationsScreen = "/invitationsScreen";
-  static const String invitations2ndScreen = "/invitations2ndScreen";
-  static const String invitationDetailsScreen = "/ invitationDetailsScreen";
+
+  static const String approvedPaymentScreen= "/ approvedPaymentScreen";
+  static const String paymentConfirmationScreen= "/paymentConfirmationScreen";
+  static const String milestonesPaymentScreen= "/milestonesPaymentScreen";
+  static const String milestoneDetailsScreen= "/milestoneDetailsScreen";
+  static const String findVendorsScreen= "/findVendorsScreen";
+  static const String invitationsScreen= "/invitationsScreen";
+  static const String invitations2ndScreen= "/invitations2ndScreen";
+  static const String  invitationDetailsScreen= "/ invitationDetailsScreen";
+
+
+
+  ////////==================vendor=======================//
+static const String accountVerify="/accountVerify";
+  static const String business="/business";
+  static const String completeRefund="/completeRefund";
+  static const String createAgreement="/createAgreement";
+  static const String createBusiness="/createBusiness";
+  static const String dashBoard="/dashBoard";
+  static const String refundDetails="/refundDetails";
+  static const String refundRequest="/refundRequest";
+  static const String reviewContract="/reviewContract";
+  static const String serviceContract="/serviceContract";
+  static const String slider1Screen="/slider1Screen";
+  static const String slider2Screen="/slider2Screen";
+  static const String slider3Screen="/slider3Screen";
+  static const String unlockVendor="/unlockVendor";
+  static const String transactions="/transactions";
+static const String requestBooking="/requestBooking";
+  static const String selectId="/selectId";
+  static const String tradeLicense="/tradeLicense";
+
   static const String serviceContractScreen = "/serviceContractScreen";
   static const String milestonesUpdateScreen = "/milestonesUpdateScreen";
   static const String milestonesTimelineScreen = "/milestonesTimelineScreen";
@@ -128,4 +152,5 @@ class RouteName {
   static const String groupChatScreen = "/groupChatScreen";
   static const String eventSuccessScreen = "/eventSuccessScreen";
   static const String leaveReviewScreen = "/leaveReviewScreen ";
+
 }
