@@ -3,8 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../../core/constansts/color_manger.dart';
+import '../../../../../core/route/route_name.dart';
 import '../../../../widgets/custom_back_button.dart';
-import '../../../bottom_nav/viewModel/event_bottom_nav_viewModel.dart';
+
 
 class AddYourFirstEvent extends ConsumerWidget {
   const AddYourFirstEvent({super.key});
@@ -62,9 +63,7 @@ class AddYourFirstEvent extends ConsumerWidget {
 
                   OutlinedButton(
                     onPressed: () {
-                      ref
-                          .read(eventNavBarProvider.notifier)
-                          .onTabIndex(4);
+                      Navigator.pushNamed(context, RouteName.createServiceScreen);
                     },
                     style: OutlinedButton.styleFrom(
                       side: const BorderSide(color: Color(0xFF8B66FF), width: 1.5),

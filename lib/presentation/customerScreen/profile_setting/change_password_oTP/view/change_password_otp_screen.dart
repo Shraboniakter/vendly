@@ -73,6 +73,7 @@ class _ChangePasswordOtpScreenState extends State<ChangePasswordOtpScreen> {
               focusedPinTheme: defaultPinTheme,
               onCompleted: (v) {},
             ),
+            SizedBox(height:40.h),
             PrimaryButton(
                 padding:EdgeInsets.symmetric(vertical:16.w),
                 title:"Verify OTP", onTap:(){})

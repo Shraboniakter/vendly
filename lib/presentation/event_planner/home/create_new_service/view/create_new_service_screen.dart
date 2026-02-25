@@ -2,12 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constansts/color_manger.dart';
+import '../../../../../core/route/route_name.dart';
 import '../../../../widgets/common_input_field.dart';
 import '../../../../widgets/custom_back_button.dart';
 import '../../../../widgets/custom_dropdown_button.dart';
 import '../../../../widgets/field_label.dart';
 import '../../../../widgets/primary_button.dart';
-import '../../../bottom_nav/viewModel/event_bottom_nav_viewModel.dart';
+
 
 class CreateServiceScreen extends ConsumerWidget {
   CreateServiceScreen({super.key});
@@ -35,7 +36,7 @@ class CreateServiceScreen extends ConsumerWidget {
           child: CustomBackButton(
             context,
             onPressed: () {
-              ref.read(eventNavBarProvider.notifier).onTabIndex(0);
+              Navigator.pop(context);
             },
           ),
         ),
@@ -100,7 +101,7 @@ class CreateServiceScreen extends ConsumerWidget {
             PrimaryButton(
               title: "Save",
               onTap: () {
-                ref.read(eventNavBarProvider.notifier).onTabIndex(5);
+                Navigator.pushNamed(context, RouteName.eventsDashboard);
               },
             ),
           ],

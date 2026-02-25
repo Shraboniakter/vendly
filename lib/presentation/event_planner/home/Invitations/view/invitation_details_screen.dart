@@ -3,6 +3,8 @@ import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
+import '../../../../../core/route/route_name.dart';
+
 class InvitationDetailsScreen extends StatelessWidget {
   const InvitationDetailsScreen({super.key});
 
@@ -11,8 +13,9 @@ class InvitationDetailsScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
+        scrolledUnderElevation: 0,
+        surfaceTintColor: Colors.transparent,
         backgroundColor: Colors.transparent,
-        elevation: 0,
         leading: Padding(
           padding: EdgeInsets.all(8.r),
           child: CircleAvatar(
@@ -112,7 +115,7 @@ class InvitationDetailsScreen extends StatelessWidget {
 
             SizedBox(height: 30.h),
 
-            _buildActionButtons(),
+            _buildActionButtons(context),
             SizedBox(height: 20.h),
           ],
         ),
@@ -185,10 +188,15 @@ class InvitationDetailsScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildActionButtons() {
+  Widget _buildActionButtons(BuildContext context) {
     return Column(
       children: [
-        PrimaryButton(title: "Accept & Send Contract", onTap:(){}),
+        PrimaryButton(title: "Accept & Send Contract", onTap:(){
+          Navigator.pushNamed(
+              context,
+              RouteName.serviceContractScreen
+          );
+        }),
 
         SizedBox(height: 12.h),
         CustomOutlinedButton(text: "Cancel Invitation", onTap: (){})

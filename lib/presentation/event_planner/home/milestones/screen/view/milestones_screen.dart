@@ -1,31 +1,18 @@
+import 'package:david_nlm_orderid/presentation/widgets/custom_back_button.dart';
 import 'package:flutter/material.dart';
 
 import '../../../../../../core/route/route_name.dart';
-
 
 class MilestonesScreen extends StatelessWidget {
   const MilestonesScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final them = Theme.of(context);
     return Scaffold(
-      backgroundColor: Colors.white,
       appBar: AppBar(
-        backgroundColor: Colors.white,
-        elevation: 0,
-        leading: Padding(
-          padding: const EdgeInsets.all(8.0),
-          child: Container(
-            decoration: const BoxDecoration(
-                color: Color(0xFFF6F7F9), shape: BoxShape.circle),
-            child: IconButton(
-              icon: const Icon(Icons.arrow_back, color: Colors.black, size: 20),
-              onPressed: () => Navigator.pop(context),
-            ),
-          ),
-        ),
-        title: const Text('Milestones',
-            style: TextStyle(color: Colors.black, fontWeight: FontWeight.w500)),
+        leading: CustomBackButton(context),
+        title: const Text('Milestones'),
         centerTitle: true,
       ),
       body: SingleChildScrollView(
@@ -33,15 +20,15 @@ class MilestonesScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Event Countdown Card
-            _buildCountdownCard(),
+            _buildCountdownCard(context),
 
             const SizedBox(height: 24),
-            const Text('Milestone',
-                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w500)),
+            const Text(
+              'Milestone',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.w500),
+            ),
             const SizedBox(height: 16),
 
-            // Milestone Empty State
             _buildEmptyMilestoneState(context),
           ],
         ),
@@ -55,20 +42,22 @@ class MilestonesScreen extends StatelessWidget {
     );
   }
 
-  // Countdown Card Widget
-  Widget _buildCountdownCard() {
+  Widget _buildCountdownCard(BuildContext context) {
+    final them = Theme.of(context);
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
-        color: const Color(0xFFEEF4F4), // Light greenish/gray tint
+        color: them.colorScheme.surface,
         borderRadius: BorderRadius.circular(20),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text('Wedding Event',
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold)),
+          const Text(
+            'Wedding Event',
+            style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+          ),
           const SizedBox(height: 8),
           Row(
             children: const [
@@ -82,7 +71,7 @@ class MilestonesScreen extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 20),
-          // Timer Grid
+
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -97,7 +86,6 @@ class MilestonesScreen extends StatelessWidget {
     );
   }
 
-  // Timer Unit Widget
   Widget _buildTimerItem(String value, String unit) {
     return Container(
       width: 70,
@@ -108,17 +96,23 @@ class MilestonesScreen extends StatelessWidget {
       ),
       child: Column(
         children: [
-          Text(value, style: const TextStyle(fontSize: 22,
+          Text(
+            value,
+            style: const TextStyle(
+              fontSize: 22,
               fontWeight: FontWeight.bold,
-              color: Color(0xFF8B66FF))),
-          Text(unit,
-              style: const TextStyle(fontSize: 12, color: Colors.black54)),
+              color: Color(0xFF8B66FF),
+            ),
+          ),
+          Text(
+            unit,
+            style: const TextStyle(fontSize: 12, color: Colors.black54),
+          ),
         ],
       ),
     );
   }
 
-  // Empty State Widget
   Widget _buildEmptyMilestoneState(BuildContext context) {
     return Container(
       width: double.infinity,
@@ -130,26 +124,31 @@ class MilestonesScreen extends StatelessWidget {
       child: Column(
         children: [
           const Icon(
-              Icons.event_busy_rounded, size: 70, color: Color(0xFF8B66FF)),
+            Icons.event_busy_rounded,
+            size: 70,
+            color: Color(0xFF8B66FF),
+          ),
           const SizedBox(height: 16),
-          const Text('Milestone Not Found',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
+          const Text(
+            'Milestone Not Found',
+            style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+          ),
           const SizedBox(height: 16),
           OutlinedButton(
             onPressed: () {
-              Navigator.pushNamed(
-                context,
-                RouteName.createMilestoneScreen,
-              );
+              Navigator.pushNamed(context, RouteName.createMilestoneScreen);
             },
             style: OutlinedButton.styleFrom(
               side: const BorderSide(color: Color(0xFF8B66FF)),
               shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(25)),
+                borderRadius: BorderRadius.circular(25),
+              ),
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
             ),
-            child: const Text('Add your milestone',
-                style: TextStyle(color: Color(0xFF8B66FF))),
+            child: const Text(
+              'Add your milestone',
+              style: TextStyle(color: Color(0xFF8B66FF)),
+            ),
           ),
         ],
       ),

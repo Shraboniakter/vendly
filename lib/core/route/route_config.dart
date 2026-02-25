@@ -56,7 +56,7 @@ class AppRouter {
       case RouteName.makeupPackage:
         return MaterialPageRoute(builder: (_) => const MakeupPackage());
       case RouteName.calendarScreen:
-        return MaterialPageRoute(builder: (_) => const CalendarScreen());
+        return MaterialPageRoute(builder: (_) =>  CalendarScreen());
       case RouteName.makeupBookingDetailsScreen:
         return MaterialPageRoute(
           builder: (_) => const MakeupBookingDetailsScreen(),
@@ -215,15 +215,30 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const PaymentsPayoutScreen());
       case RouteName.profileScreen:
         return MaterialPageRoute(builder: (_) => const ProfileScreen());
-      case RouteName.eventPlannerScreen:
-        return MaterialPageRoute(builder: (_) => const EventPlannerScreen());
+      case RouteName.savedCreditCards:
+        return MaterialPageRoute(builder: (_) => const SavedCreditCards());
+     case RouteName.profileNotification:
+        return MaterialPageRoute(builder: (_) => const ProfileNotification());
+       case RouteName.notificationScreen:
+        return MaterialPageRoute(builder: (_) =>const NotificationScreen());
+     case RouteName.additionalChargesScreen:
+        return MaterialPageRoute(builder: (_) =>const AdditionalChargesScreen());
+     case RouteName.helpSupport:
+        return MaterialPageRoute(builder: (_) =>const HelpSupport());
+     case RouteName.rewardLevelsScreen:
+        return MaterialPageRoute(builder: (_) => RewardLevelsScreen());
+      case RouteName.rewardScreen:
+        return MaterialPageRoute(builder: (_) => RewardsScreen());
+
+      case RouteName.promoCodeScreen:
+        return MaterialPageRoute(builder: (_) => const PromoCodeScreen());
 
       //Role Event
       case RouteName.addYourFirstEvent:
         return MaterialPageRoute(builder: (_) => const AddYourFirstEvent());
 
-      case RouteName.eventBottomNavScreen:
-        return MaterialPageRoute(builder: (_) => const EventBottomNavScreen());
+      // case RouteName.eventBottomNavScreen:
+      //   return MaterialPageRoute(builder: (_) => const EventBottomNavScreen());
       case RouteName.bookingRequestScreen:
         return MaterialPageRoute(builder: (_) => const BookingRequestScreen());
       case RouteName.createServiceScreen:
@@ -262,6 +277,22 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => Invitations2ndScreen());
       case RouteName.invitationDetailsScreen:
         return MaterialPageRoute(builder: (_) => InvitationDetailsScreen());
+      case RouteName.serviceContractScreen:
+        return MaterialPageRoute(builder: (_) => ServiceContractScreen());
+      case RouteName.milestonesUpdateScreen:
+        return MaterialPageRoute(builder: (_) => MilestonesUpdateScreen());
+      case RouteName.milestonesTimelineScreen:
+        return MaterialPageRoute(builder: (_) => MilestonesTimelineScreen());
+      case RouteName.createGroupScreen:
+        return MaterialPageRoute(builder: (_) => CreateGroupScreen());
+      case RouteName.groupScreen:
+        return MaterialPageRoute(builder: (_) => GroupsScreen());
+      case RouteName.groupChatScreen:
+        return MaterialPageRoute(builder: (_) => GroupChatScreen());
+      case RouteName.eventSuccessScreen:
+        return MaterialPageRoute(builder: (_) => EventSuccessScreen());
+      case RouteName.leaveReviewScreen:
+        return MaterialPageRoute(builder: (_) => LeaveReviewScreen());
 
       ////=================Vendor=====================///
 
