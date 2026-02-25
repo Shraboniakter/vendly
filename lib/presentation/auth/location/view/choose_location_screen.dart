@@ -78,7 +78,7 @@ class _ChooseLocationScreenState extends State<ChooseLocationScreen> {
                     // height:56.h,
                     // width:double.maxFinite,
                     decoration: BoxDecoration(
-                      color: theme.primaryColor,
+                     // color: theme.primaryColor,
                       borderRadius: BorderRadius.circular(24.r),
                       border: Border.all(
                         width: 1.w,

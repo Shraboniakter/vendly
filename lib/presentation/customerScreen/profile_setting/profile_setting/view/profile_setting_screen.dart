@@ -56,7 +56,6 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -65,7 +64,6 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
         ),
         title: Text(
           "Settings",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body: SingleChildScrollView(

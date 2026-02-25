@@ -50,10 +50,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     final selectedIndex = ref.watch(homeSelection);
 
     return Scaffold(
-      backgroundColor: ColorManager.white,
       body: SingleChildScrollView(
         padding: EdgeInsets.symmetric(vertical: 12.w),
         scrollDirection: Axis.vertical,
@@ -77,7 +77,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 ),
                 title: Text(
                   "Hello Nazanin!",
-                  style: getSemiBold600Style20(color: ColorManager.black700),
+                  style:theme.textTheme.headlineLarge
                 ),
                 subtitle: Row(
                   children: [
@@ -93,8 +93,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     SizedBox(width: 4.w),
                     Text(
                       "New York, NY",
-                      style: getRegular400Style14(color: ColorManager.black300),
-                    ),
+                        style:theme.textTheme.titleSmall                    ),
                   ],
                 ),
                 trailing: GestureDetector(

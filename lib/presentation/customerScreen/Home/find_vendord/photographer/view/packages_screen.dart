@@ -34,66 +34,59 @@ class _PackagesScreenState extends State<PackagesScreen> {
   }
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return Scaffold(
+      appBar:AppBar(
+        centerTitle:true,
+        leading: SizedBox(
+          height: 54.h,
+          width: 54.w,
+          child: CustomBackButton(context),
+        ),
+        title: Text(
+          textAlign:TextAlign.start,
+          "Details",
+        ),
+      ),
      body:SingleChildScrollView(
        scrollDirection:Axis.vertical,
        child: Column(
          children: [
            SizedBox(
-             height:315.h,
-             child: PageView.builder(
-               controller: _pageController,
-               scrollDirection: Axis.horizontal,
-               itemCount: 4,
-               itemBuilder: (context, index) {
-                 return    Container(
-                   height:315.h,
-                   width:double.maxFinite,
-                   decoration:BoxDecoration(
-                       image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
-                   ),
-                   child:Padding(
-                     padding:EdgeInsets.only(top:57.w,left:20.w,bottom:16.w),
-                     child: Column(
-                       crossAxisAlignment:CrossAxisAlignment.start,
-                       mainAxisAlignment:MainAxisAlignment.spaceBetween,
-                       children: [
-                         Row(
-                           children: [
-                             SizedBox(
-                               height: 54.h,
-                               width: 54.w,
-                               child: CustomBackButton(context),
-                             ),
-                             SizedBox(width:89.w),
-                             Text(
-                               textAlign:TextAlign.start,
-                               "Details",
-                               style: getSemiBold600Style18(color: ColorManager.white),
-                             ),
-
-                           ],
+             height: 315.h,
+             child: Stack(
+               alignment: Alignment.bottomCenter,
+               children: [
+                 PageView.builder(
+                   controller: _pageController,
+                   itemCount: 4,
+                   itemBuilder: (context, index) {
+                     return Container(
+                       decoration: BoxDecoration(
+                         image: DecorationImage(
+                           image: NetworkImage(
+                               "https://i.pravatar.cc/150?u=a042581f4e29026704d"),
+                           fit: BoxFit.fill,
                          ),
-                         Align(
-                           alignment: Alignment.center,
-                           child: SmoothPageIndicator(
-                             controller: _pageController,
-                             count: 4,
-                             axisDirection: Axis.horizontal,
-                             effect: ScrollingDotsEffect(
-                               dotHeight:8.h,
-                               dotWidth:8.w,
-                               spacing:6,
-                               activeDotColor: ColorManager.purpleShade,
-                               dotColor: ColorManager.gray,
-                             ),
-                           ),
-                         ),
-                       ],
+                       ),
+                     );
+                   },
+                 ),
+                 Positioned(
+                   bottom: 16.h,
+                   child: SmoothPageIndicator(
+                     controller: _pageController,
+                     count: 4,
+                     effect: ScrollingDotsEffect(
+                       dotHeight: 8.h,
+                       dotWidth: 8.w,
+                       spacing: 6,
+                       activeDotColor: ColorManager.purpleShade,
+                       dotColor: ColorManager.gray,
                      ),
                    ),
-                 );
-               },
+                 ),
+               ],
              ),
            ),
            Padding(
@@ -107,7 +100,7 @@ class _PackagesScreenState extends State<PackagesScreen> {
                      Flexible(
                        child: Text(
                          "Full Wedding Coverage",
-                         style: getSemiBold600Style18(color: ColorManager.black700),
+                         style:theme.textTheme.titleLarge
                        ),
                      ),
                      Row(
@@ -155,7 +148,7 @@ class _PackagesScreenState extends State<PackagesScreen> {
                    width:double.maxFinite,
                    decoration:BoxDecoration(
                      borderRadius:BorderRadius.circular(16.r),
-                     color:ColorManager.gray
+                     color:theme.colorScheme.secondary
                    ),
                    child:Padding(
                      padding:EdgeInsets.all(16.w),

@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../../../../../core/constansts/color_manger.dart';
-import '../../../../../core/resource/style_manager.dart';
 import '../../../../widgets/custom_back_button.dart';
 
 class RewardLevelsScreen extends StatefulWidget {
@@ -16,7 +14,6 @@ class _RewardLevelsScreenState extends State<RewardLevelsScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -25,7 +22,6 @@ class _RewardLevelsScreenState extends State<RewardLevelsScreen> {
         ),
         title: Text(
           "Reward Levels",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body:SingleChildScrollView(
@@ -33,11 +29,6 @@ class _RewardLevelsScreenState extends State<RewardLevelsScreen> {
         padding:EdgeInsets.all(20.w),
         child: Column(
           children: [
-            Container(
-              decoration:BoxDecoration(
-                borderRadius:BorderRadius.circular(16.r)
-              ),
-            )
           ],
         ),
       ),

@@ -58,11 +58,8 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
   @override
   Widget build(BuildContext context) {
     final selectedIndex = ref.watch(findVendorsSelection);
-
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -71,7 +68,6 @@ class _FindVendorsState extends ConsumerState<FindVendors> {
         ),
         title: Text(
           "Find Vendors",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body: SafeArea(

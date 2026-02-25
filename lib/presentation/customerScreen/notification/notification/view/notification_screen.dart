@@ -18,7 +18,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -27,7 +26,6 @@ class _NotificationScreenState extends State<NotificationScreen> {
         ),
         title: Text(
           "Notifications",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body:SingleChildScrollView(

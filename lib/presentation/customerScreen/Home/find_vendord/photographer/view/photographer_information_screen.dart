@@ -38,9 +38,7 @@ class _PhotographerInformationScreenState extends State<PhotographerInformationS
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -49,7 +47,6 @@ class _PhotographerInformationScreenState extends State<PhotographerInformationS
         ),
         title: Text(
           "Booking Information's",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body: SingleChildScrollView(

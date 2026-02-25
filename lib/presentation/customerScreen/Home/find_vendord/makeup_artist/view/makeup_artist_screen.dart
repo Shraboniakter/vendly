@@ -26,9 +26,7 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -37,99 +35,97 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
         ),
         title: Text(
           "Makeup Artist",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
-      body: SafeArea(
-        child: SingleChildScrollView(
-          scrollDirection: Axis.vertical,
-          padding: EdgeInsets.all(20.w),
-          child: Column(
-            children: [
-              CustomFromField2(
-                prefixIcon: Icon(
-                  Icons.search,
-                  size: 20.sp,
-                  color: ColorManager.black300,
-                ),
-                suffixIcon: Padding(
-                  padding: EdgeInsets.only(right: 12.w),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      GestureDetector(
-                        onTap: () {},
-                        child:  SvgPicture.asset(
-                          IconManager.preference,
-                          height:20,
-                          width:20,
-                          colorFilter: ColorFilter.mode(
-                            ColorManager.black300,
-                            BlendMode.srcIn,
-                          ),
-                        ),
-                      ),
-                      SizedBox(width: 12.w),
-                      GestureDetector(
-                        onTap: () {},
-                        child:  SvgPicture.asset(
-                          IconManager.album,
-                          height:20,
-                          width:20,
-                          colorFilter: ColorFilter.mode(
-                            ColorManager.black300,
-                            BlendMode.srcIn,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                suffixIconConstraints: BoxConstraints(minWidth: 65.w),
+      body: Padding(
+        padding: EdgeInsets.all(20.w),
+        child: Column(
+          children: [
+            CustomFromField2(
+              prefixIcon: Icon(
+                Icons.search,
+                size: 20.sp,
+                color: ColorManager.black300,
               ),
-              SizedBox(height: 20.h),
-              // ======================= tabVar ========================
-              SingleChildScrollView(
-                scrollDirection: Axis.horizontal,
+              suffixIcon: Padding(
+                padding: EdgeInsets.only(right: 12.w),
                 child: Row(
-                  children: List.generate(tabVarTitle.length, (index) {
-                    final isSelected = selectedIndex == index;
-                    return Padding(
-                      padding: EdgeInsets.only(right:8.w),
-                      child: GestureDetector(
-                        onTap:(){
-                          setState(() {
-                            selectedIndex = index;
-                          });
-                        },
-                        child: Container(
-                          decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(99.r),
-                            color:isSelected?ColorManager.purpleShade:ColorManager.gray,
-                          ),
-                          padding: EdgeInsets.symmetric(
-                            horizontal: 16.w,
-                            vertical: 10.h,
-                          ),
-                          child: Text(
-                            tabVarTitle[index] ,
-                            style: getMedium500Style16(
-                              color:isSelected?ColorManager.white:ColorManager.black700,
-                            ),
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    GestureDetector(
+                      onTap: () {},
+                      child:  SvgPicture.asset(
+                        IconManager.preference,
+                        height:20,
+                        width:20,
+                        colorFilter: ColorFilter.mode(
+                          ColorManager.black300,
+                          BlendMode.srcIn,
+                        ),
+                      ),
+                    ),
+                    SizedBox(width: 12.w),
+                    GestureDetector(
+                      onTap: () {},
+                      child:  SvgPicture.asset(
+                        IconManager.album,
+                        height:20,
+                        width:20,
+                        colorFilter: ColorFilter.mode(
+                          ColorManager.black300,
+                          BlendMode.srcIn,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              suffixIconConstraints: BoxConstraints(minWidth: 65.w),
+            ),
+            SizedBox(height: 20.h),
+            // ======================= tabVar ========================
+            SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              child: Row(
+                children: List.generate(tabVarTitle.length, (index) {
+                  final isSelected = selectedIndex == index;
+                  return Padding(
+                    padding: EdgeInsets.only(right:8.w),
+                    child: GestureDetector(
+                      onTap:(){
+                        setState(() {
+                          selectedIndex = index;
+                        });
+                      },
+                      child: Container(
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(99.r),
+                          color:isSelected?ColorManager.purpleShade:ColorManager.gray,
+                        ),
+                        padding: EdgeInsets.symmetric(
+                          horizontal: 16.w,
+                          vertical: 10.h,
+                        ),
+                        child: Text(
+                          tabVarTitle[index] ,
+                          style: getMedium500Style16(
+                            color:isSelected?ColorManager.white:ColorManager.black700,
                           ),
                         ),
                       ),
-                    );
-                  }),
-                ),
+                    ),
+                  );
+                }),
               ),
-              SizedBox(height:4.h),
-              //================ if tebVar "all" select ===================
-              if(selectedIndex==0)
-                ListView.builder(
+            ),
+            SizedBox(height:4.h),
+            //================ if tebVar "all" select ===================
+            if(selectedIndex==0)
+              Expanded(
+                child: ListView.builder(
                     itemCount:5,
-                    shrinkWrap:true,
-                    physics:NeverScrollableScrollPhysics(),
+                    // shrinkWrap:true,
+                    // physics:NeverScrollableScrollPhysics(),
                     itemBuilder:(context,index){
                       return Padding(
                         padding:EdgeInsets.only(top:12.w),
@@ -297,9 +293,9 @@ class _MakeupArtistScreenState extends State<MakeupArtistScreen> {
                         ),
                       );
                     }),
+              ),
 
-            ],
-          ),
+          ],
         ),
       ),
     );

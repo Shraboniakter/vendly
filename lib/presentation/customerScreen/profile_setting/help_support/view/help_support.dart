@@ -25,7 +25,6 @@ class _HelpSupportState extends State<HelpSupport> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -34,7 +33,6 @@ class _HelpSupportState extends State<HelpSupport> {
         ),
         title: Text(
           "Help & Support",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body:SingleChildScrollView(
