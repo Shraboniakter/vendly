@@ -10,6 +10,7 @@ import '../../../../../widgets/custom_back_button.dart';
 import '../../../../../widgets/primary_button.dart';
 
 
+
 class EventRentalsSpecialtiesScreen extends StatefulWidget {
   const EventRentalsSpecialtiesScreen({super.key});
 

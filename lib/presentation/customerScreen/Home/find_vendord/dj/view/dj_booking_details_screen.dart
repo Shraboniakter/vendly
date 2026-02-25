@@ -11,6 +11,7 @@ import '../../../../../widgets/custom_text_field.dart';
 import '../../../../../widgets/primary_button.dart';
 
 
+
 class DjBookingDetailsScreen extends StatefulWidget {
   const DjBookingDetailsScreen({super.key});
 

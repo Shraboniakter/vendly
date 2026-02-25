@@ -1,10 +1,11 @@
-import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constansts/color_manger.dart';
 import '../../../../../core/resource/style_manager.dart';
 import '../../../../widgets/custom_back_button.dart';
 import '../../../../widgets/custom_text_field.dart';
+import '../../../../widgets/primary_button.dart';
 
 
 class ChangePasswordScreen extends StatefulWidget {

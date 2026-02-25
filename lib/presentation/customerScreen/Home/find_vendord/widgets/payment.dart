@@ -8,6 +8,7 @@ import '../../../../widgets/custom_text_field.dart';
 import '../../../../widgets/primary_button.dart';
 
 
+
 class Payment extends StatefulWidget {
   const Payment({super.key});
 
@@ -114,7 +115,7 @@ class _PaymentState extends State<Payment> {
               onTap: () {
                 showDialog(
                   context: context,
-                  barrierDismissible: false, // user background tap করলে close হবে না
+                  barrierDismissible: false,
                   builder: (BuildContext context) {
                     return const RequestDialog();
                   },

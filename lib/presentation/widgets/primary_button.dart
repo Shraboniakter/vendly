@@ -55,19 +55,19 @@ class PrimaryButton extends StatelessWidget {
         child: Center(
           child: isLoading
               ? SizedBox(
-                  height: 24.h,
-                  width: 24.h,
-                  child: CircularProgressIndicator(
-                    strokeWidth: 2,
-                    color: ColorManager.whiteColor,
-                  ),
-                )
+            height: 24.h,
+            width: 24.h,
+            child: CircularProgressIndicator(
+              strokeWidth: 2,
+              color: ColorManager.whiteColor,
+            ),
+          )
               : Text(
-                  title,
-                  style:
-                      textStyle ??
-                      getMedium500Style16(color: ColorManager.white),
-                ),
+            title,
+            style:
+            textStyle ??
+                getMedium500Style16(color: ColorManager.white),
+          ),
         ),
       ),
     );

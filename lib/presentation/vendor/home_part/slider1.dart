@@ -1,6 +1,7 @@
 import 'package:david_nlm_orderid/core/route/route_name.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import '../../widgets/primary_button.dart';
 
 class Slider1Screen extends StatefulWidget {

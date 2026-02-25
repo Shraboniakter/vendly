@@ -6,24 +6,27 @@ class CustomMultiSelectDropdown extends StatefulWidget {
   final List<String> items;
   final String hint;
   final Color? color;
+  final Widget? peffixIcon;
+  final Color? prefixIconColor;
+
 
   const CustomMultiSelectDropdown({
     super.key,
     required this.items,
     this.hint = "Select",
     this.color,
+    this.peffixIcon, this.prefixIconColor,
   });
 
   @override
-  State<CustomMultiSelectDropdown> createState() => _CustomMultiSelectDropdownState();
+  State<CustomMultiSelectDropdown> createState() =>
+      _CustomMultiSelectDropdownState();
 }
 
 class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
-  // Select kora items gulo ekhane thakbe
   final List<String> selectedItems = [];
 
   void _openMultiSelect() async {
-    // Modal-er bhetore temporary kaj korar jonno list
     List<String> tempSelected = List.from(selectedItems);
 
     final result = await showModalBottomSheet<List<String>>(
@@ -42,11 +45,11 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
                 children: [
                   Text(
                     "Operated Services",
-                    style: TextStyle(fontSize: 18.sp, fontWeight: FontWeight.bold),
+                    style:
+                    TextStyle(fontSize: 18.sp, fontWeight: FontWeight.bold),
                   ),
                   SizedBox(height: 16.h),
 
-                  // Scrollable list of items
                   ConstrainedBox(
                     constraints: BoxConstraints(maxHeight: 400.h),
                     child: ListView(
@@ -73,17 +76,21 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
 
                   SizedBox(height: 16.h),
 
-                  // Done Button
                   SizedBox(
                     width: double.infinity,
                     child: ElevatedButton(
                       style: ElevatedButton.styleFrom(
                         backgroundColor: ColorManager.purpleShade,
                         padding: EdgeInsets.symmetric(vertical: 14.h),
-                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(25.r)),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(25.r),
+                        ),
                       ),
                       onPressed: () => Navigator.pop(context, tempSelected),
-                      child: const Text("Done", style: TextStyle(color: Colors.white)),
+                      child: const Text(
+                        "Done",
+                        style: TextStyle(color: Colors.white),
+                      ),
                     ),
                   ),
                   SizedBox(height: 10.h),
@@ -95,7 +102,6 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
       },
     );
 
-    // Modal bondho hole main state update hobe
     if (result != null) {
       setState(() {
         selectedItems.clear();
@@ -106,8 +112,8 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
 
   @override
   Widget build(BuildContext context) {
-    // Multiple selection join kore dekhano
-    String displayText = selectedItems.isEmpty ? widget.hint : selectedItems.join(", ");
+    String displayText =
+    selectedItems.isEmpty ? widget.hint : selectedItems.join(", ");
 
     return GestureDetector(
       onTap: _openMultiSelect,
@@ -116,11 +122,23 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
         decoration: BoxDecoration(
           color: widget.color ?? ColorManager.normal25,
           borderRadius: BorderRadius.circular(12.r),
-          border: Border.all(color: ColorManager.black200.withOpacity(0.5)),
+          border: Border.all(
+            color: ColorManager.black200.withOpacity(0.5),
+          ),
         ),
         child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
+            if (widget.peffixIcon != null) ...[
+              IconTheme(
+                data: IconThemeData(
+                  color: widget.prefixIconColor ?? Colors.grey,
+                ),
+                child: widget.peffixIcon!,
+              ),
+              SizedBox(width: 8.w),
+            ],
+
+            /// Text Section
             Expanded(
               child: Text(
                 displayText,
@@ -131,6 +149,7 @@ class _CustomMultiSelectDropdownState extends State<CustomMultiSelectDropdown> {
                 overflow: TextOverflow.ellipsis,
               ),
             ),
+
             const Icon(Icons.keyboard_arrow_down, color: Colors.grey),
           ],
         ),

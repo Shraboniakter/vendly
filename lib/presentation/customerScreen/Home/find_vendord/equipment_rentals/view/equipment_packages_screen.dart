@@ -11,6 +11,7 @@ import '../../../../../widgets/custom_back_button.dart';
 import '../../../../../widgets/primary_button.dart';
 
 
+
 class EquipmentPackagesScreen extends StatefulWidget {
   const EquipmentPackagesScreen({super.key});
 

@@ -97,6 +97,10 @@ class RouteName {
   static const String rewardLevelsScreen = "/RewardLevelsScreen";
   static const String rewardScreen = "/RewardScreen";
   static const String promoCodeScreen= "/ promoCodeScreen";
+  static const String bookingRequestPendingScreen= "/bookingRequestPendingScreen";
+  static const String upcomingBookingScreen = "/upcomingBookingScreen";
+  static const String completeBookingScreen= "/completeBookingScreen";
+
 
   //Role Event
   static const String eventBottomNavScreen = "/eventBottomNavScreen";
@@ -121,7 +125,7 @@ class RouteName {
   static const String invitationsScreen= "/invitationsScreen";
   static const String invitations2ndScreen= "/invitations2ndScreen";
   static const String  invitationDetailsScreen= "/ invitationDetailsScreen";
-
+  static const String  searchResultDetailsScreen= "/ searchResultDetailsScreen";
 
 
   ////////==================vendor=======================//

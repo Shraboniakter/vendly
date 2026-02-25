@@ -10,6 +10,7 @@ import '../../../../../widgets/custom_back_button.dart';
 import '../../../../../widgets/custom_text_field.dart';
 import '../../../../../widgets/primary_button.dart';
 
+
 class PhotographerBookingDetails extends StatefulWidget {
   const PhotographerBookingDetails({super.key});
 

@@ -10,6 +10,7 @@ import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
 import '../../../../../widgets/primary_button.dart';
 
+
 class GraphicSpecialtiesScreen extends StatefulWidget {
   const GraphicSpecialtiesScreen({super.key});
 

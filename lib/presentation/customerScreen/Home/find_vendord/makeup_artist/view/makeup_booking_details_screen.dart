@@ -12,6 +12,7 @@ import '../../../../../widgets/custom_text_field.dart';
 import '../../../../../widgets/primary_button.dart';
 
 
+
 class MakeupBookingDetailsScreen extends StatefulWidget {
   const MakeupBookingDetailsScreen({super.key});
 
