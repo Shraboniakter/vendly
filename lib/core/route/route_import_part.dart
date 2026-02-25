@@ -1,3 +1,5 @@
+import 'package:david_nlm_orderid/presentation/customerScreen/booking/screen/view/booking_request_pending_screen.dart';
+import 'package:david_nlm_orderid/presentation/customerScreen/booking/screen/view/complete_booking_screen.dart';
 import 'package:david_nlm_orderid/presentation/customerScreen/profile_setting/promo_code/view/promo_code_screen.dart';
 
 import 'package:david_nlm_orderid/presentation/event_planner/home/Invitations/view/invitation_details_screen.dart';
@@ -116,6 +118,7 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_screen.dart';
+import '../../presentation/customerScreen/booking/screen/view/upcoming_booking_Screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
 import '../../presentation/customerScreen/notification/notification/view/notification_screen.dart';

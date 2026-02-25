@@ -4,7 +4,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import '../../Home/home_screen/view/home_screen.dart';
-import '../../booking/view/booking_screen.dart';
+import '../../booking/screen/view/booking_screen.dart';
+
 import '../../message/message_scrreen/view/message_screen.dart';
 import '../../profile_setting/profile_setting/view/profile_setting_screen.dart';
 import '../viewmodel/bottom_nav_bar_viewmodel.dart';
