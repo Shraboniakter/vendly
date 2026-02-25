@@ -114,7 +114,7 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
                   final routes = [
                     RouteName.chooseLocationScreen,
                     RouteName.chooseLocationScreen,
-                   RouteName.eventBottomNavScreen,
+                   RouteName.addYourFirstEvent
                   ];
 
                   Navigator.pushNamed(context, routes[selectedIndex]);

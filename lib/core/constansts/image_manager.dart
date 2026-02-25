@@ -9,10 +9,10 @@ class ImageManager {
   static const String map = '$baseUrl/Map.png';
   static const String manu = '$baseUrl/bx-dots-vertical-rounded 1.png';
   static const String currentLocation = '$baseUrl/Current Location Button.png';
-  static const String home = '$baseUrl/Vector (5).png';
-  static const String message = '$baseUrl/message-02.png';
-  static const String booking = '$baseUrl/booking.png';
-  static const String more = '$baseUrl/profile_setting-vertical.png';
+  static const String home = 'assets/icons/Component 2 (1).svg';
+  static const String message = 'assets/icons/message-02 (2).svg';
+  static const String booking = 'assets/icons/Component 4 (1).svg';
+  static const String more = 'assets/icons/more-vertical.svg';
   static const String onBoarding1 = '$baseUrl/wedding.jpg';
   static const String onBoarding2 = '$baseUrl/romantic.jpg';
   static const String onBoarding3 = '$baseUrl/flowers.jpg';

@@ -23,7 +23,6 @@ class LightTheme {
       onError: Colors.white,
     ),
 
-    // Customizes the top AppBar look and Status Bar icons
     appBarTheme: AppBarTheme(
       systemOverlayStyle: const SystemUiOverlayStyle(
         statusBarColor: Colors.transparent,
@@ -40,9 +39,9 @@ class LightTheme {
       ),
     ),
 
-    // Typography configuration for the entire app
+
     textTheme: ThemeData.light().textTheme.copyWith(
-      // Headline styles for large titles/headings
+
       headlineSmall: TextStyle(
         fontSize: FontSize.s20,
         fontWeight: FontWeight.bold,
