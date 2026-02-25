@@ -243,7 +243,7 @@ class _ReviewContractState extends State<ReviewContract> {
               ),
               SizedBox(height: 20.h),
 
-PrimaryButton(title: 'Approve', onTap: (){}),
+              PrimaryButton(title: 'Approve', onTap: () {}),
               SizedBox(height: 20.h),
 
               Container(
@@ -255,7 +255,6 @@ PrimaryButton(title: 'Approve', onTap: (){}),
                       Color(0xff795FF4),
                       Color(0xff8F6CFD),
                       Color(0xff8E5EF3),
-
                     ],
                     begin: Alignment.centerLeft,
                     end: Alignment.centerRight,
@@ -282,15 +281,13 @@ PrimaryButton(title: 'Approve', onTap: (){}),
                             Color(0xff795FF4),
                             Color(0xff8F6CFD),
                             Color(0xff8E5EF3),
-
                           ],
                         ).createShader(bounds),
                         child: Center(
                           child: Text(
                             'Saved Changes',
                             style: TextStyle(
-                              color: Colors
-                                  .white,
+                              color: Colors.white,
                               fontSize: 16.sp,
                               fontWeight: FontWeight.w600,
                             ),
@@ -301,7 +298,7 @@ PrimaryButton(title: 'Approve', onTap: (){}),
                   ),
                 ),
               ),
-SizedBox(height: 20.h,)
+              SizedBox(height: 20.h),
             ],
           ),
         ),

@@ -82,14 +82,20 @@ class _UnlockVendorState extends State<UnlockVendor> {
                     _showSuccessPopup();
                   },
                   style: ElevatedButton.styleFrom(
-                    backgroundColor:  Color(0xFF7C4DFF),
+                    backgroundColor: Color(0xFF7C4DFF),
                     padding: EdgeInsets.symmetric(vertical: 16.h),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16.r)),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16.r),
+                    ),
                     elevation: 0,
                   ),
                   child: Text(
                     "Confirm & Pay",
-                    style: TextStyle(color: Colors.white, fontSize: 16.sp, fontWeight: FontWeight.bold),
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 16.sp,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                 ),
               ),
@@ -106,7 +112,9 @@ class _UnlockVendorState extends State<UnlockVendor> {
       context: context,
       barrierDismissible: false,
       builder: (context) => Dialog(
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24.r)),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(24.r),
+        ),
         child: Padding(
           padding: EdgeInsets.all(24.w),
           child: Column(
@@ -122,10 +130,14 @@ class _UnlockVendorState extends State<UnlockVendor> {
               Container(
                 padding: EdgeInsets.all(15.w),
                 decoration: BoxDecoration(
-                  color:  Color(0xFFF0E6FF),
+                  color: Color(0xFFF0E6FF),
                   shape: BoxShape.circle,
                 ),
-                child: Icon(Icons.check_circle, color:  Color(0xFF7C4DFF), size: 60.r),
+                child: Icon(
+                  Icons.check_circle,
+                  color: Color(0xFF7C4DFF),
+                  size: 60.r,
+                ),
               ),
               SizedBox(height: 20.h),
               Text(
@@ -139,9 +151,18 @@ class _UnlockVendorState extends State<UnlockVendor> {
                 style: TextStyle(color: Colors.grey, fontSize: 13.sp),
               ),
               SizedBox(height: 30.h),
-              _buildPopupButton("Add Your Business",  Color(0xFF7C4DFF), Colors.white),
+              _buildPopupButton(
+                "Add Your Business",
+                Color(0xFF7C4DFF),
+                Colors.white,
+              ),
               SizedBox(height: 12.h),
-              _buildPopupButton("Go to Home", Colors.white,  Color(0xFF7C4DFF), isOutlined: true),
+              _buildPopupButton(
+                "Go to Home",
+                Colors.white,
+                Color(0xFF7C4DFF),
+                isOutlined: true,
+              ),
             ],
           ),
         ),
@@ -166,30 +187,40 @@ class _UnlockVendorState extends State<UnlockVendor> {
                     height: 40.h,
                     width: 40.w,
                     decoration: BoxDecoration(
-                        color:  Color(0xffF6F8FA),
-                        borderRadius: BorderRadius.circular(120.r)),
-                    child:  Icon(Icons.arrow_back, size: 20),
+                      color: Color(0xffF6F8FA),
+                      borderRadius: BorderRadius.circular(120.r),
+                    ),
+                    child: Icon(Icons.arrow_back, size: 20),
                   ),
                 ),
                 SizedBox(height: 10.h),
-                Center(child: Icon(Icons.diamond_outlined, size: 60.r, color: const Color(0xFF7C4DFF))),
+                Center(
+                  child: Icon(
+                    Icons.diamond_outlined,
+                    size: 60.r,
+                    color: const Color(0xFF7C4DFF),
+                  ),
+                ),
                 SizedBox(height: 20.h),
                 Text(
                   'Unlock Vendor Account',
-                  style: TextStyle(fontSize: 20.sp, fontWeight: FontWeight.bold),
+                  style: TextStyle(
+                    fontSize: 20.sp,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
                 SizedBox(height: 8.h),
                 Text(
                   'To add your business and receive bookings, you must subscribe to a plan.',
                   textAlign: TextAlign.center,
-                  style: TextStyle(fontSize: 14.sp, color:  Color(0xff777980)),
+                  style: TextStyle(fontSize: 14.sp, color: Color(0xff777980)),
                 ),
                 SizedBox(height: 30.h),
 
                 Container(
                   padding: EdgeInsets.all(4.w),
                   decoration: BoxDecoration(
-                    color:  Color(0xffF6F8FA),
+                    color: Color(0xffF6F8FA),
                     borderRadius: BorderRadius.circular(30.r),
                   ),
                   child: Row(
@@ -215,14 +246,13 @@ class _UnlockVendorState extends State<UnlockVendor> {
     );
   }
 
-
   Widget _buildPricingCard() {
     return Container(
       padding: EdgeInsets.all(24.w),
       decoration: BoxDecoration(
-        color:  Color(0xffF9FAFB),
+        color: Color(0xffF9FAFB),
         borderRadius: BorderRadius.circular(24.r),
-        border: Border.all(color:  Color(0xffE6E8EC)),
+        border: Border.all(color: Color(0xffE6E8EC)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -243,11 +273,19 @@ class _UnlockVendorState extends State<UnlockVendor> {
               children: [
                 TextSpan(
                   text: isMonthly ? "\$30.00" : "\$300",
-                  style: TextStyle(fontSize: 28.sp, fontWeight: FontWeight.bold, color: const Color(0xFF7C4DFF)),
+                  style: TextStyle(
+                    fontSize: 28.sp,
+                    fontWeight: FontWeight.bold,
+                    color: const Color(0xFF7C4DFF),
+                  ),
                 ),
                 TextSpan(
                   text: isMonthly ? " / month" : " / Year",
-                  style: TextStyle(fontSize: 16.sp, color: Colors.black, fontWeight: FontWeight.w500),
+                  style: TextStyle(
+                    fontSize: 16.sp,
+                    color: Colors.black,
+                    fontWeight: FontWeight.w500,
+                  ),
                 ),
               ],
             ),
@@ -259,12 +297,21 @@ class _UnlockVendorState extends State<UnlockVendor> {
             child: ElevatedButton(
               onPressed: _showPaymentDrawer,
               style: ElevatedButton.styleFrom(
-                backgroundColor:  Color(0xFF7C4DFF),
+                backgroundColor: Color(0xFF7C4DFF),
                 padding: EdgeInsets.symmetric(vertical: 16.h),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16.r)),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(16.r),
+                ),
                 elevation: 0,
               ),
-              child: Text("Upgrade Plan", style: TextStyle(color: Colors.white, fontSize: 16.sp, fontWeight: FontWeight.bold)),
+              child: Text(
+                "Upgrade Plan",
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 16.sp,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
             ),
           ),
 
@@ -282,7 +329,14 @@ class _UnlockVendorState extends State<UnlockVendor> {
   Widget _buildInputLabel(String label) {
     return Padding(
       padding: EdgeInsets.only(bottom: 8.h),
-      child: Text(label, style: TextStyle(fontSize: 14.sp, fontWeight: FontWeight.w600, color: Colors.black87)),
+      child: Text(
+        label,
+        style: TextStyle(
+          fontSize: 14.sp,
+          fontWeight: FontWeight.w600,
+          color: Colors.black87,
+        ),
+      ),
     );
   }
 
@@ -292,9 +346,12 @@ class _UnlockVendorState extends State<UnlockVendor> {
         hintText: hint,
         hintStyle: TextStyle(fontSize: 14.sp, color: Colors.grey[400]),
         filled: true,
-        fillColor:  Color(0xffF6F8FA),
-        suffixIcon: hasIcons ?  Icon(Icons.credit_card, size: 20) : null,
-        border: OutlineInputBorder(borderRadius: BorderRadius.circular(12.r), borderSide: BorderSide.none),
+        fillColor: Color(0xffF6F8FA),
+        suffixIcon: hasIcons ? Icon(Icons.credit_card, size: 20) : null,
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12.r),
+          borderSide: BorderSide.none,
+        ),
       ),
     );
   }
@@ -302,30 +359,48 @@ class _UnlockVendorState extends State<UnlockVendor> {
   Widget _buildDropDownField(String text) {
     return Container(
       padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 14.h),
-      decoration: BoxDecoration(color:  Color(0xffF6F8FA), borderRadius: BorderRadius.circular(12.r)),
+      decoration: BoxDecoration(
+        color: Color(0xffF6F8FA),
+        borderRadius: BorderRadius.circular(12.r),
+      ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Text(text, style: TextStyle(color: Colors.grey[500], fontSize: 14.sp)),
-           Icon(Icons.keyboard_arrow_down, color: Colors.grey),
+          Text(
+            text,
+            style: TextStyle(color: Colors.grey[500], fontSize: 14.sp),
+          ),
+          Icon(Icons.keyboard_arrow_down, color: Colors.grey),
         ],
       ),
     );
   }
 
-  Widget _buildPopupButton(String text, Color bg, Color txt, {bool isOutlined = false}) {
+  Widget _buildPopupButton(
+    String text,
+    Color bg,
+    Color txt, {
+    bool isOutlined = false,
+  }) {
     return SizedBox(
       width: double.infinity,
       child: ElevatedButton(
         onPressed: () => Navigator.pop(context),
         style: ElevatedButton.styleFrom(
           backgroundColor: bg,
-          side: isOutlined ?  BorderSide(color: Color(0xFF7C4DFF)) : BorderSide.none,
+          side: isOutlined
+              ? BorderSide(color: Color(0xFF7C4DFF))
+              : BorderSide.none,
           padding: EdgeInsets.symmetric(vertical: 16.h),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30.r)),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(30.r),
+          ),
           elevation: 0,
         ),
-        child: Text(text, style: TextStyle(color: txt, fontWeight: FontWeight.bold)),
+        child: Text(
+          text,
+          style: TextStyle(color: txt, fontWeight: FontWeight.bold),
+        ),
       ),
     );
   }
@@ -336,12 +411,16 @@ class _UnlockVendorState extends State<UnlockVendor> {
       child: Container(
         padding: EdgeInsets.symmetric(horizontal: 40.w, vertical: 12.h),
         decoration: BoxDecoration(
-          color: isActive ?  Color(0xFF7C4DFF) : Colors.transparent,
+          color: isActive ? Color(0xFF7C4DFF) : Colors.transparent,
           borderRadius: BorderRadius.circular(30.r),
         ),
         child: Text(
           text,
-          style: TextStyle(color: isActive ? Colors.white : Colors.grey, fontWeight: FontWeight.w600, fontSize: 14.sp),
+          style: TextStyle(
+            color: isActive ? Colors.white : Colors.grey,
+            fontWeight: FontWeight.w600,
+            fontSize: 14.sp,
+          ),
         ),
       ),
     );
@@ -352,10 +431,17 @@ class _UnlockVendorState extends State<UnlockVendor> {
       padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 6.h),
       decoration: BoxDecoration(
         color: Colors.white,
-        border: Border.all(color:  Color(0xffE6E8EC)),
+        border: Border.all(color: Color(0xffE6E8EC)),
         borderRadius: BorderRadius.circular(20.r),
       ),
-      child: Text(text, style: TextStyle(color:  Color(0xFF7C4DFF), fontSize: 12.sp, fontWeight: FontWeight.w500)),
+      child: Text(
+        text,
+        style: TextStyle(
+          color: Color(0xFF7C4DFF),
+          fontSize: 12.sp,
+          fontWeight: FontWeight.w500,
+        ),
+      ),
     );
   }
 
@@ -366,7 +452,7 @@ class _UnlockVendorState extends State<UnlockVendor> {
         children: [
           ShaderMask(
             blendMode: BlendMode.srcIn,
-            shaderCallback: (Rect bounds) =>  LinearGradient(
+            shaderCallback: (Rect bounds) => LinearGradient(
               colors: [Color(0xFF795FF4), Color(0xFF8F6CFD), Color(0xFF8E5EF3)],
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
@@ -374,7 +460,10 @@ class _UnlockVendorState extends State<UnlockVendor> {
             child: Icon(Icons.check, size: 18.w),
           ),
           SizedBox(width: 12.w),
-          Text(text, style: TextStyle(color:  Color(0xff4B5563), fontSize: 14.sp)),
+          Text(
+            text,
+            style: TextStyle(color: Color(0xff4B5563), fontSize: 14.sp),
+          ),
         ],
       ),
     );

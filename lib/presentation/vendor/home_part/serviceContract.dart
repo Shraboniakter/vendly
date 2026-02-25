@@ -20,7 +20,6 @@ class _ServiceContractState extends State<ServiceContract> {
       body: SafeArea(
         child: Column(
           children: [
-
             Padding(
               padding: EdgeInsets.symmetric(vertical: 20.h, horizontal: 20.w),
               child: Column(
@@ -37,15 +36,11 @@ class _ServiceContractState extends State<ServiceContract> {
                   Text(
                     'Please review and accept the\ncontract to continue your booking',
                     textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: Colors.white70,
-                      fontSize: 13.sp,
-                    ),
+                    style: TextStyle(color: Colors.white70, fontSize: 13.sp),
                   ),
                 ],
               ),
             ),
-
 
             Expanded(
               child: Container(
@@ -62,10 +57,12 @@ class _ServiceContractState extends State<ServiceContract> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // Payment Schedule Section
                       const Text(
                         "Payment Schedule",
-                        style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 16,
+                        ),
                       ),
                       SizedBox(height: 12.h),
                       Container(
@@ -76,31 +73,58 @@ class _ServiceContractState extends State<ServiceContract> {
                         ),
                         child: Column(
                           children: [
-                            _buildPaymentRow("Total Amount", "Due upon approval", "\$100.00"),
+                            _buildPaymentRow(
+                              "Total Amount",
+                              "Due upon approval",
+                              "\$100.00",
+                            ),
                             const Divider(),
-                            _buildPaymentRow("Deposit (30%)", "Due upon approval", "\$30.00"),
+                            _buildPaymentRow(
+                              "Deposit (30%)",
+                              "Due upon approval",
+                              "\$30.00",
+                            ),
                             const Divider(),
-                            _buildPaymentRow("Final Payment (70%)", "Due upon approval", "\$70.00"),
+                            _buildPaymentRow(
+                              "Final Payment (70%)",
+                              "Due upon approval",
+                              "\$70.00",
+                            ),
                           ],
                         ),
                       ),
 
                       SizedBox(height: 25.h),
 
-                      // Purpose Section
-                      const Text("Purpose of this contract", style: TextStyle(fontWeight: FontWeight.bold)),
+                      const Text(
+                        "Purpose of this contract",
+                        style: TextStyle(fontWeight: FontWeight.bold),
+                      ),
                       SizedBox(height: 5.h),
-                      const Text("Assigned contracts exist to:", style: TextStyle(color: Colors.grey, fontSize: 13)),
+                      const Text(
+                        "Assigned contracts exist to:",
+                        style: TextStyle(color: Colors.grey, fontSize: 13),
+                      ),
                       SizedBox(height: 10.h),
-                      _buildBulletPoint("Protect vendors by confirming serious booking"),
-                      _buildBulletPoint("Define cancellation and refund rules upfront"),
-                      _buildBulletPoint("Reduce disputes between customers and service providers"),
-                      _buildBulletPoint("Establish legally binding expectations for both parties"),
+                      _buildBulletPoint(
+                        "Protect vendors by confirming serious booking",
+                      ),
+                      _buildBulletPoint(
+                        "Define cancellation and refund rules upfront",
+                      ),
+                      _buildBulletPoint(
+                        "Reduce disputes between customers and service providers",
+                      ),
+                      _buildBulletPoint(
+                        "Establish legally binding expectations for both parties",
+                      ),
 
                       SizedBox(height: 25.h),
 
-                      // Cancellation Rules Section
-                      const Text("Cancellation & Refund Rules", style: TextStyle(fontWeight: FontWeight.bold)),
+                      const Text(
+                        "Cancellation & Refund Rules",
+                        style: TextStyle(fontWeight: FontWeight.bold),
+                      ),
                       SizedBox(height: 10.h),
                       Container(
                         width: double.infinity,
@@ -112,17 +136,26 @@ class _ServiceContractState extends State<ServiceContract> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            const Text("Customer Cancellations:", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+                            const Text(
+                              "Customer Cancellations:",
+                              style: TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 13,
+                              ),
+                            ),
                             SizedBox(height: 8.h),
-                            _buildBulletPoint("Cancellations within the vendor's allowed cancellation period may be partially refundable."),
-                            _buildBulletPoint("Late cancellations or no-shows are non-refundable."),
+                            _buildBulletPoint(
+                              "Cancellations within the vendor's allowed cancellation period may be partially refundable.",
+                            ),
+                            _buildBulletPoint(
+                              "Late cancellations or no-shows are non-refundable.",
+                            ),
                           ],
                         ),
                       ),
 
                       SizedBox(height: 15.h),
 
-                      // Vendor Cancellations
                       Container(
                         width: double.infinity,
                         padding: EdgeInsets.all(12.w),
@@ -133,27 +166,48 @@ class _ServiceContractState extends State<ServiceContract> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            const Text("Vendor Cancellations:", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+                            const Text(
+                              "Vendor Cancellations:",
+                              style: TextStyle(
+                                fontWeight: FontWeight.bold,
+                                fontSize: 13,
+                              ),
+                            ),
                             SizedBox(height: 4.h),
-                            const Text("If the vendor cancels a confirmed booking:", style: TextStyle(color: Colors.grey, fontSize: 12)),
+                            const Text(
+                              "If the vendor cancels a confirmed booking:",
+                              style: TextStyle(
+                                color: Colors.grey,
+                                fontSize: 12,
+                              ),
+                            ),
                             SizedBox(height: 8.h),
-                            _buildBulletPoint("The customer will receive a full refund of the paid deposit."),
-                            _buildBulletPoint("The vendor may be subject to platform penalties."),
+                            _buildBulletPoint(
+                              "The customer will receive a full refund of the paid deposit.",
+                            ),
+                            _buildBulletPoint(
+                              "The vendor may be subject to platform penalties.",
+                            ),
                           ],
                         ),
                       ),
 
                       SizedBox(height: 25.h),
 
-                 
-                      const Text("Refund Processing", style: TextStyle(fontWeight: FontWeight.bold)),
+                      const Text(
+                        "Refund Processing",
+                        style: TextStyle(fontWeight: FontWeight.bold),
+                      ),
                       SizedBox(height: 10.h),
-                      _buildBulletPoint("Approved refunds will be returned to the original payment method."),
-                      _buildBulletPoint("Refund processing may take 5-10 business days, depending on the payment provider."),
+                      _buildBulletPoint(
+                        "Approved refunds will be returned to the original payment method.",
+                      ),
+                      _buildBulletPoint(
+                        "Refund processing may take 5-10 business days, depending on the payment provider.",
+                      ),
 
                       SizedBox(height: 30.h),
 
-                 
                       Row(
                         children: [
                           SizedBox(
@@ -162,22 +216,25 @@ class _ServiceContractState extends State<ServiceContract> {
                             child: Checkbox(
                               value: _isAgreed,
                               activeColor: const Color(0xFF7B61FF),
-                              onChanged: (val) => setState(() => _isAgreed = val!),
+                              onChanged: (val) =>
+                                  setState(() => _isAgreed = val!),
                             ),
                           ),
                           SizedBox(width: 10.w),
                           const Expanded(
                             child: Text(
                               "I have read and agree to the service contract",
-                              style: TextStyle(fontSize: 13, fontWeight: FontWeight.w500),
+                              style: TextStyle(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w500,
+                              ),
                             ),
                           ),
                         ],
                       ),
-                      
+
                       SizedBox(height: 20.h),
-                      PrimaryButton(title: 'Send Agreement', onTap: (){})
-                      
+                      PrimaryButton(title: 'Send Agreement', onTap: () {}),
                     ],
                   ),
                 ),
@@ -198,11 +255,23 @@ class _ServiceContractState extends State<ServiceContract> {
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14)),
-              Text(sub, style: const TextStyle(color: Colors.grey, fontSize: 11)),
+              Text(
+                title,
+                style: const TextStyle(
+                  fontWeight: FontWeight.bold,
+                  fontSize: 14,
+                ),
+              ),
+              Text(
+                sub,
+                style: const TextStyle(color: Colors.grey, fontSize: 11),
+              ),
             ],
           ),
-          Text(amount, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15)),
+          Text(
+            amount,
+            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
+          ),
         ],
       ),
     );
@@ -214,7 +283,11 @@ class _ServiceContractState extends State<ServiceContract> {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Icon(Icons.check_circle_outline, color: const Color(0xFF7B61FF), size: 18.sp),
+          Icon(
+            Icons.check_circle_outline,
+            color: const Color(0xFF7B61FF),
+            size: 18.sp,
+          ),
           SizedBox(width: 8.w),
           Expanded(
             child: Text(

@@ -11,7 +11,6 @@ class Slider1Screen extends StatefulWidget {
 }
 
 class _Slider1ScreenState extends State<Slider1Screen> {
-
   Map<String, bool> categories = {
     "Beauty": false,
     "Creative & Media Services": false,
@@ -22,7 +21,6 @@ class _Slider1ScreenState extends State<Slider1Screen> {
     "Others": false,
   };
 
-
   Map<String, bool> beautySubCategories = {
     "Hair Stylist": true,
     "Nail Technician": false,
@@ -32,7 +30,6 @@ class _Slider1ScreenState extends State<Slider1Screen> {
     "Permanent Cosmetics": false,
   };
 
-  // সাব-ক্যাটাগরি ডায়ালগ ফাংশন
   void _showSubCategoryDialog(String parentCategory) {
     showDialog(
       context: context,
@@ -40,7 +37,9 @@ class _Slider1ScreenState extends State<Slider1Screen> {
         return StatefulBuilder(
           builder: (context, setSubState) {
             return Dialog(
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20.r)),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(20.r),
+              ),
               child: Padding(
                 padding: EdgeInsets.all(16.w),
                 child: Column(
@@ -49,8 +48,13 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
-                        Text("Subcategory Of $parentCategory",
-                            style: TextStyle(fontSize: 16.sp, fontWeight: FontWeight.bold)),
+                        Text(
+                          "Subcategory Of $parentCategory",
+                          style: TextStyle(
+                            fontSize: 16.sp,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
                         IconButton(
                           onPressed: () => Navigator.pop(context),
                           icon: const Icon(Icons.close),
@@ -67,7 +71,9 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                             value: beautySubCategories[key],
                             activeColor: Colors.deepPurpleAccent,
                             onChanged: (bool? value) {
-                              setSubState(() => beautySubCategories[key] = value!);
+                              setSubState(
+                                () => beautySubCategories[key] = value!,
+                              );
                               setState(() {});
                             },
                             controlAffinity: ListTileControlAffinity.leading,
@@ -86,7 +92,6 @@ class _Slider1ScreenState extends State<Slider1Screen> {
     );
   }
 
-
   void _showCategoryDialog() {
     showDialog(
       context: context,
@@ -94,7 +99,9 @@ class _Slider1ScreenState extends State<Slider1Screen> {
         return StatefulBuilder(
           builder: (context, setDialogState) {
             return Dialog(
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20.r)),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(20.r),
+              ),
               child: Padding(
                 padding: EdgeInsets.all(16.w),
                 child: Column(
@@ -103,8 +110,13 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
-                        Text("Category",
-                            style: TextStyle(fontSize: 18.sp, fontWeight: FontWeight.bold)),
+                        Text(
+                          "Category",
+                          style: TextStyle(
+                            fontSize: 18.sp,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
                         IconButton(
                           onPressed: () => Navigator.pop(context),
                           icon: const Icon(Icons.close),
@@ -127,7 +139,11 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                                     Navigator.pop(context);
                                     _showSubCategoryDialog(key);
                                   },
-                                  child: Icon(Icons.info_outline, size: 16.sp, color: Colors.grey),
+                                  child: Icon(
+                                    Icons.info_outline,
+                                    size: 16.sp,
+                                    color: Colors.grey,
+                                  ),
                                 ),
                               ],
                             ),
@@ -161,12 +177,13 @@ class _Slider1ScreenState extends State<Slider1Screen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Business Cover Image
             OutlinedButton(
               onPressed: () {},
               style: OutlinedButton.styleFrom(
                 minimumSize: Size(double.infinity, 50.h),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12.r)),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(12.r),
+                ),
                 side: BorderSide(color: Colors.grey.shade300),
               ),
               child: Row(
@@ -174,21 +191,34 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                 children: [
                   Image.asset('assets/images/gellery.png', height: 20.h),
                   SizedBox(width: 8.w),
-                  const Text("Add Business Cover Image", style: TextStyle(color: Colors.black87)),
+                  const Text(
+                    "Add Business Cover Image",
+                    style: TextStyle(color: Colors.black87),
+                  ),
                 ],
               ),
             ),
             SizedBox(height: 20.h),
-        
+
             _label("Business Name"),
             _textField("Enter your business name", Icons.storefront),
-        
+
             _label("Descriptions"),
-            _textField("Enter text here...", null, isLong: true, iconPath: 'assets/icons/editBar.png'),
-        
+            _textField(
+              "Enter text here...",
+              null,
+              isLong: true,
+              iconPath: 'assets/icons/editBar.png',
+            ),
+
             _label("Note"),
-            _textField("Enter text here...", null, isNote: true, iconPath: 'assets/icons/editBar.png'),
-        
+            _textField(
+              "Enter text here...",
+              null,
+              isNote: true,
+              iconPath: 'assets/icons/editBar.png',
+            ),
+
             _label("Category"),
             GestureDetector(
               onTap: _showCategoryDialog,
@@ -206,7 +236,10 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                     Expanded(
                       child: Text(
                         categories.values.contains(true)
-                            ? categories.entries.where((e) => e.value).map((e) => e.key).join(", ")
+                            ? categories.entries
+                                  .where((e) => e.value)
+                                  .map((e) => e.key)
+                                  .join(", ")
                             : "Select Category",
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -235,7 +268,10 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                     Expanded(
                       child: Text(
                         categories.values.contains(true)
-                            ? categories.entries.where((e) => e.value).map((e) => e.key).join(", ")
+                            ? categories.entries
+                                  .where((e) => e.value)
+                                  .map((e) => e.key)
+                                  .join(", ")
                             : "Select",
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -264,7 +300,10 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                     Expanded(
                       child: Text(
                         categories.values.contains(true)
-                            ? categories.entries.where((e) => e.value).map((e) => e.key).join(", ")
+                            ? categories.entries
+                                  .where((e) => e.value)
+                                  .map((e) => e.key)
+                                  .join(", ")
                             : "Home, Location, Mobile",
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -293,7 +332,10 @@ class _Slider1ScreenState extends State<Slider1Screen> {
                     Expanded(
                       child: Text(
                         categories.values.contains(true)
-                            ? categories.entries.where((e) => e.value).map((e) => e.key).join(", ")
+                            ? categories.entries
+                                  .where((e) => e.value)
+                                  .map((e) => e.key)
+                                  .join(", ")
                             : "Select Specialist",
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
@@ -307,7 +349,7 @@ class _Slider1ScreenState extends State<Slider1Screen> {
             ),
             _label("Service Area"),
             _textField("Enter your address", Icons.location_on_outlined),
-        
+
             _label("Portfolio"),
             Container(
               margin: EdgeInsets.only(top: 8.h),
@@ -320,20 +362,26 @@ class _Slider1ScreenState extends State<Slider1Screen> {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  const Icon(Icons.add_photo_alternate_outlined, size: 35, color: Colors.grey),
+                  const Icon(
+                    Icons.add_photo_alternate_outlined,
+                    size: 35,
+                    color: Colors.grey,
+                  ),
                   SizedBox(height: 8.h),
-                  const Text("Upload your portfolio image/video",
-                      style: TextStyle(color: Colors.grey, fontSize: 13)),
+                  const Text(
+                    "Upload your portfolio image/video",
+                    style: TextStyle(color: Colors.grey, fontSize: 13),
+                  ),
                 ],
               ),
             ),
             SizedBox(height: 30.h),
-        
+
             PrimaryButton(
-                title: 'Next',
-                onTap: () {
-                  Navigator.pushNamed(context, RouteName.slider2Screen);
-                }
+              title: 'Next',
+              onTap: () {
+                Navigator.pushNamed(context, RouteName.slider2Screen);
+              },
             ),
             SizedBox(height: 20.h),
           ],
@@ -349,16 +397,22 @@ class _Slider1ScreenState extends State<Slider1Screen> {
     );
   }
 
-  Widget _textField(String hint, IconData? icon, {bool isLong = false, bool isNote = false, String? iconPath}) {
+  Widget _textField(
+    String hint,
+    IconData? icon, {
+    bool isLong = false,
+    bool isNote = false,
+    String? iconPath,
+  }) {
     return TextFormField(
       maxLines: isLong ? 4 : (isNote ? 3 : 1),
       decoration: InputDecoration(
         hintText: hint,
         prefixIcon: iconPath != null
             ? Padding(
-          padding: EdgeInsets.only(bottom: isLong ? 60.h : 40.h),
-          child: Image.asset(iconPath, height: 20.h),
-        )
+                padding: EdgeInsets.only(bottom: isLong ? 60.h : 40.h),
+                child: Image.asset(iconPath, height: 20.h),
+              )
             : Icon(icon, size: 20.sp),
         filled: true,
         fillColor: Colors.blueGrey.withOpacity(0.05),

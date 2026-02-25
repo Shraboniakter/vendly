@@ -124,7 +124,6 @@ class _CreateAgreementState extends State<CreateAgreement> {
                               Color(0xff795FF4),
                               Color(0xff8F6CFD),
                               Color(0xff8E5EF3),
-
                             ],
                             begin: Alignment.centerLeft,
                             end: Alignment.centerRight,
@@ -151,15 +150,13 @@ class _CreateAgreementState extends State<CreateAgreement> {
                                     Color(0xff795FF4),
                                     Color(0xff8F6CFD),
                                     Color(0xff8E5EF3),
-
                                   ],
                                 ).createShader(bounds),
                                 child: Center(
                                   child: Text(
                                     'Saved Changes',
                                     style: TextStyle(
-                                      color: Colors
-                                          .white,
+                                      color: Colors.white,
                                       fontSize: 16.sp,
                                       fontWeight: FontWeight.w600,
                                     ),
@@ -199,7 +196,14 @@ class _CreateAgreementState extends State<CreateAgreement> {
               color: Color(0xFFF6F8FA),
               borderRadius: BorderRadius.circular(15.r),
             ),
-            child: Text(value, style: TextStyle(color: Color(0xff4A4C56),fontSize: 16.sp,fontWeight: FontWeight.w400)),
+            child: Text(
+              value,
+              style: TextStyle(
+                color: Color(0xff4A4C56),
+                fontSize: 16.sp,
+                fontWeight: FontWeight.w400,
+              ),
+            ),
           ),
         ],
       ),
@@ -222,10 +226,8 @@ class _CreateAgreementState extends State<CreateAgreement> {
             textAlignVertical: TextAlignVertical.top,
             decoration: InputDecoration(
               prefixIcon: Padding(
-                padding: EdgeInsets.only(
-                  bottom: 50.h,
-                ),
-                child: Image.asset('assets/icons/editBar.png')
+                padding: EdgeInsets.only(bottom: 50.h),
+                child: Image.asset('assets/icons/editBar.png'),
               ),
               hintText: "Enter text here...",
               hintStyle: TextStyle(color: Colors.grey, fontSize: 16.sp),
