@@ -1,5 +1,5 @@
 class RouteName {
-  static const String splashRoute = "/";
+  static const String splashRoute = "/splashRoute";
   static const String onboardingScreen = "/OnboardingScreen";
   static const String userSelection = "/UserSelection";
   static const String signInScreen = "/SignInScreen";
@@ -111,4 +111,27 @@ class RouteName {
   static const String invitationsScreen= "/invitationsScreen";
   static const String invitations2ndScreen= "/invitations2ndScreen";
   static const String  invitationDetailsScreen= "/ invitationDetailsScreen";
+
+
+
+  ////////==================vendor=======================//
+static const String accountVerify="/accountVerify";
+  static const String business="/business";
+  static const String completeRefund="/completeRefund";
+  static const String createAgreement="/createAgreement";
+  static const String createBusiness="/createBusiness";
+  static const String dashBoard="/dashBoard";
+  static const String refundDetails="/refundDetails";
+  static const String refundRequest="/refundRequest";
+  static const String reviewContract="/reviewContract";
+  static const String serviceContract="/serviceContract";
+  static const String slider1Screen="/slider1Screen";
+  static const String slider2Screen="/slider2Screen";
+  static const String slider3Screen="/slider3Screen";
+  static const String unlockVendor="/unlockVendor";
+  static const String transactions="/transactions";
+static const String requestBooking="/requestBooking";
+  static const String selectId="/selectId";
+  static const String tradeLicense="/tradeLicense";
+
 }

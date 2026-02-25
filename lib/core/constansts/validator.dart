@@ -46,7 +46,6 @@ class ValidationManager {
     return null;
   }
 
-  // mask email
   static String maskEmail(String email) {
     if (email.isEmpty || !email.contains('@')) return email;
 

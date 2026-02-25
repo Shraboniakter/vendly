@@ -202,13 +202,17 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const AllReviewsScreen());
       // profile
       case RouteName.profileForgotPasswordScreen:
-        return MaterialPageRoute(builder: (_) => const ProfileForgotPasswordScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const ProfileForgotPasswordScreen(),
+        );
       case RouteName.changePasswordScreen:
         return MaterialPageRoute(builder: (_) => const ChangePasswordScreen());
       case RouteName.changePasswordOtpScreen:
-        return MaterialPageRoute(builder: (_) => const ChangePasswordOtpScreen(),);
-        case RouteName.paymentsPayoutScreen:
-        return MaterialPageRoute(builder: (_) => const PaymentsPayoutScreen(),);
+        return MaterialPageRoute(
+          builder: (_) => const ChangePasswordOtpScreen(),
+        );
+      case RouteName.paymentsPayoutScreen:
+        return MaterialPageRoute(builder: (_) => const PaymentsPayoutScreen());
       case RouteName.profileScreen:
         return MaterialPageRoute(builder: (_) => const ProfileScreen());
       case RouteName.eventPlannerScreen:
@@ -245,11 +249,11 @@ class AppRouter {
       case RouteName.approvedPaymentScreen:
         return MaterialPageRoute(builder: (_) => ApprovedPaymentScreen());
       case RouteName.paymentConfirmationScreen:
-        return MaterialPageRoute(builder: (_) =>PaymentConfirmationScreen());
+        return MaterialPageRoute(builder: (_) => PaymentConfirmationScreen());
       case RouteName.milestonesPaymentScreen:
-        return MaterialPageRoute(builder: (_) =>MilestonesPaymentScreen());
+        return MaterialPageRoute(builder: (_) => MilestonesPaymentScreen());
       case RouteName.milestoneDetailsScreen:
-        return MaterialPageRoute(builder: (_) =>MilestoneDetailsScreen());
+        return MaterialPageRoute(builder: (_) => MilestoneDetailsScreen());
       case RouteName.findVendorsScreen:
         return MaterialPageRoute(builder: (_) => FindVendorsScreen());
       case RouteName.invitationsScreen:
@@ -258,6 +262,57 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => Invitations2ndScreen());
       case RouteName.invitationDetailsScreen:
         return MaterialPageRoute(builder: (_) => InvitationDetailsScreen());
+
+      ////=================Vendor=====================///
+
+      case RouteName.accountVerify:
+        return MaterialPageRoute(builder: (_) => AccountVerify());
+      case RouteName.business:
+        return MaterialPageRoute(builder: (_) => Business());
+        case RouteName.completeRefund:
+        return MaterialPageRoute(builder: (_) => CompleteRefund());
+      case RouteName.createAgreement:
+        return MaterialPageRoute(builder: (_) =>CreateAgreement());
+
+      case RouteName.createBusiness:
+        return MaterialPageRoute(builder: (_) => CreateBusiness());
+      case RouteName.dashBoard:
+        return MaterialPageRoute(builder: (_) => DashBoard());
+      case RouteName.refundDetails:
+        return MaterialPageRoute(builder: (_) => RefundDetailScreen());
+      case RouteName.refundRequest:
+        return MaterialPageRoute(builder: (_) =>RefundRequest());
+      case RouteName.reviewContract:
+        return MaterialPageRoute(builder: (_) => ReviewContract());
+      case RouteName.serviceContract:
+        return MaterialPageRoute(builder: (_) => ServiceContract());
+      case RouteName.slider1Screen:
+        return MaterialPageRoute(builder: (_) => Slider1Screen());
+      case RouteName.slider2Screen:
+        return MaterialPageRoute(builder: (_) => Slider2Screen());
+      case RouteName.transactions:
+        return MaterialPageRoute(builder: (_) => Transactions());
+      case RouteName.unlockVendor:
+        return MaterialPageRoute(builder: (_) => UnlockVendor());
+      case RouteName.slider3Screen:
+        return MaterialPageRoute(builder: (_) => const Slider3Screen());
+
+      case RouteName.requestBooking:
+        return MaterialPageRoute(builder: (_) => const RequestBooking());
+      case RouteName.selectId:
+        return MaterialPageRoute(builder: (_) => const SelectId());
+
+      case RouteName.tradeLicense:
+        return MaterialPageRoute(builder: (_) => const TradeLicense());
+
+
+
+
+
+
+
+
+
 
       default:
         return unDefineRoute();

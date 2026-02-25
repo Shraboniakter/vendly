@@ -15,6 +15,24 @@ import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen
 import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/create_payment_screen .dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/payment_breakdown_Screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/review_approval/view/review_approval_screen.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/accountVerify.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/business.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/completeRefund.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/createAgreement.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/createBusiness.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/dashBoard.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/refundDetails.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/refundRequest.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/requestBooking.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/reviewContract.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/selectId.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/serviceContract.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/slider1.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/slider2Screen.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/slider3Screen.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/trabeLicense.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/transactions.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/unlockVendor.dart';
 
 import 'package:flutter/material.dart';
 import '../../presentation/auth/forgot_password/view/forgot_password_otp_screen.dart';
