@@ -32,9 +32,7 @@ class _ChangePasswordOtpScreenState extends State<ChangePasswordOtpScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor:ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -43,7 +41,6 @@ class _ChangePasswordOtpScreenState extends State<ChangePasswordOtpScreen> {
         ),
         title: Text(
           "Forgot Password",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body:SingleChildScrollView(

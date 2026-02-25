@@ -32,15 +32,14 @@ class _UserSelectionState extends ConsumerState<UserSelection> {
             children: [
               Text(
                 "To Get Started, Please Select Your Role",
-                style: getSemiBold600Style28(color: ColorManager.black700),
+                style:theme.textTheme.headlineLarge
               ),
               SizedBox(height: 28.h),
               Text(
                 "I am a",
-                style: getMedium500Style16(color: ColorManager.black700),
+                  style:theme.textTheme.titleLarge
               ),
               SizedBox(height: 6.h),
-
               Expanded(
                 child: ListView.builder(
                   itemCount: selectionName.length,

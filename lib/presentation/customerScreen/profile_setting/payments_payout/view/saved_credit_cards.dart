@@ -32,7 +32,6 @@ class _SavedCreditCardsState extends State<SavedCreditCards> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -41,7 +40,6 @@ class _SavedCreditCardsState extends State<SavedCreditCards> {
         ),
         title: Text(
           "Saved Credit Cards",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body:SingleChildScrollView(

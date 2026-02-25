@@ -81,4 +81,5 @@ class IconManager {
   static String unlock = '$baseUrl/Unlock.svg';
   static String security = '$baseUrl/security.svg';
   static String logout = '$baseUrl/logout.svg';
+  static String honourStar = '$baseUrl/honourStar.svg';
 }

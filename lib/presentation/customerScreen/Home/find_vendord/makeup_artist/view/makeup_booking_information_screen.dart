@@ -41,9 +41,7 @@ class _MakeupBookingInformationScreenState
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -52,7 +50,6 @@ class _MakeupBookingInformationScreenState
         ),
         title: Text(
           "Booking Information",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body: SingleChildScrollView(

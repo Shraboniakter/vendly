@@ -25,9 +25,7 @@ class _EventPlannerScreenState extends State<EventPlannerScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -36,12 +34,10 @@ class _EventPlannerScreenState extends State<EventPlannerScreen> {
         ),
         title: Text(
           "Event Planner",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body: SafeArea(
-        child: SingleChildScrollView(
-          scrollDirection: Axis.vertical,
+        child: Padding(
           padding: EdgeInsets.all(20.w),
           child: Column(
             children: [
@@ -125,177 +121,179 @@ class _EventPlannerScreenState extends State<EventPlannerScreen> {
               SizedBox(height:4.h),
               //================ if tebVar "all" select ===================
               if(selectedIndex==0)
-                ListView.builder(
-                    itemCount:5,
-                    shrinkWrap:true,
-                    physics:NeverScrollableScrollPhysics(),
-                    itemBuilder:(context,index){
-                      return Padding(
-                        padding:EdgeInsets.only(top:12.w),
-                        child: GestureDetector(
-                          onTap:(){
-                            Navigator.pushNamed(context, RouteName.eventPlannerDetailsScreen);
-                          },
-                          child: Container(
-                            decoration:BoxDecoration(
-                                borderRadius:BorderRadius.circular(12.r),
-                                border:Border.all(width:1.w,color:ColorManager.black50),
-                                color:ColorManager.white
-                            ),
-                            child:Padding(
-                              padding:EdgeInsets.all(8.0),
-                              child: Column(
-                                crossAxisAlignment:CrossAxisAlignment.start,
-                                children: [
-                                  Container(
-                                    height:180.h,
-                                    width:double.maxFinite,
-                                    decoration:BoxDecoration(
-                                        borderRadius:BorderRadius.circular(8.r),
-                                        image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
-                                    ),
-                                    child: Padding(
-                                      padding: EdgeInsets.all(8.w),
-                                      child: Row(
-                                        crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                        mainAxisAlignment:
-                                        MainAxisAlignment.spaceBetween,
-                                        children: [
-                                          Container(
-                                            decoration: BoxDecoration(
-                                              borderRadius:
-                                              BorderRadius.circular(12.r),
-                                              color: ColorManager.gray,
-                                            ),
-                                            child: Padding(
-                                              padding: EdgeInsets.all(6.w),
-                                              child: Text(
-                                                "40% Off",
-                                                style: getMedium500Style10(
-                                                  color:
-                                                  ColorManager.black500,
+                Expanded(
+                  child: ListView.builder(
+                      itemCount:5,
+                      // shrinkWrap:true,
+                      // physics:NeverScrollableScrollPhysics(),
+                      itemBuilder:(context,index){
+                        return Padding(
+                          padding:EdgeInsets.only(top:12.w),
+                          child: GestureDetector(
+                            onTap:(){
+                              Navigator.pushNamed(context, RouteName.eventPlannerDetailsScreen);
+                            },
+                            child: Container(
+                              decoration:BoxDecoration(
+                                  borderRadius:BorderRadius.circular(12.r),
+                                  border:Border.all(width:1.w,color:ColorManager.black50),
+                                  color:ColorManager.white
+                              ),
+                              child:Padding(
+                                padding:EdgeInsets.all(8.0),
+                                child: Column(
+                                  crossAxisAlignment:CrossAxisAlignment.start,
+                                  children: [
+                                    Container(
+                                      height:180.h,
+                                      width:double.maxFinite,
+                                      decoration:BoxDecoration(
+                                          borderRadius:BorderRadius.circular(8.r),
+                                          image:DecorationImage(image:NetworkImage("https://i.pravatar.cc/150?u=a042581f4e29026704d"),fit:BoxFit.fill)
+                                      ),
+                                      child: Padding(
+                                        padding: EdgeInsets.all(8.w),
+                                        child: Row(
+                                          crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                          mainAxisAlignment:
+                                          MainAxisAlignment.spaceBetween,
+                                          children: [
+                                            Container(
+                                              decoration: BoxDecoration(
+                                                borderRadius:
+                                                BorderRadius.circular(12.r),
+                                                color: ColorManager.gray,
+                                              ),
+                                              child: Padding(
+                                                padding: EdgeInsets.all(6.w),
+                                                child: Text(
+                                                  "40% Off",
+                                                  style: getMedium500Style10(
+                                                    color:
+                                                    ColorManager.black500,
+                                                  ),
                                                 ),
                                               ),
                                             ),
-                                          ),
-                                          Container(
-                                            decoration: BoxDecoration(
-                                              shape: BoxShape.circle,
-                                              color: ColorManager.gray,
-                                            ),
-                                            child: Padding(
-                                              padding: EdgeInsets.all(5.w),
-                                              child:  SvgPicture.asset(
-                                                IconManager.favourite,
-                                                height:16,
-                                                width:16,
+                                            Container(
+                                              decoration: BoxDecoration(
+                                                shape: BoxShape.circle,
+                                                color: ColorManager.gray,
+                                              ),
+                                              child: Padding(
+                                                padding: EdgeInsets.all(5.w),
+                                                child:  SvgPicture.asset(
+                                                  IconManager.favourite,
+                                                  height:16,
+                                                  width:16,
+                                                ),
                                               ),
                                             ),
-                                          ),
-                                        ],
+                                          ],
+                                        ),
                                       ),
                                     ),
-                                  ),
-                                  SizedBox(height:8.h),
-                                  Padding(
-                                    padding:EdgeInsets.all(4.w),
-                                    child: Column(
-                                      crossAxisAlignment:CrossAxisAlignment.start,
-                                      children: [
-                                        Text(
-                                          "Elina Jane",
-                                          style: getSemiBold600Style16(color: ColorManager.black500),
-                                        ),
-                                        SizedBox(height:4.h),
-                                        Row(
-                                          mainAxisAlignment:MainAxisAlignment.spaceBetween,
-                                          children: [
-                                            Row(
-                                              children: [
-                                                SvgPicture.asset(
-                                                  IconManager.event1,
-                                                  height:16,
-                                                  width:16,
-                                                  colorFilter: ColorFilter.mode(
-                                                    ColorManager.black300,
-                                                    BlendMode.srcIn,
+                                    SizedBox(height:8.h),
+                                    Padding(
+                                      padding:EdgeInsets.all(4.w),
+                                      child: Column(
+                                        crossAxisAlignment:CrossAxisAlignment.start,
+                                        children: [
+                                          Text(
+                                            "Elina Jane",
+                                            style: getSemiBold600Style16(color: ColorManager.black500),
+                                          ),
+                                          SizedBox(height:4.h),
+                                          Row(
+                                            mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                                            children: [
+                                              Row(
+                                                children: [
+                                                  SvgPicture.asset(
+                                                    IconManager.event1,
+                                                    height:16,
+                                                    width:16,
+                                                    colorFilter: ColorFilter.mode(
+                                                      ColorManager.black300,
+                                                      BlendMode.srcIn,
+                                                    ),
                                                   ),
-                                                ),
-                                                SizedBox(width:4.w),
-                                                Text(
-                                                  "Event Planner",
-                                                  style: getRegular400Style14(color: ColorManager.black300),
-                                                ),
-                                              ],
-                                            ),
-                                            Row(
-                                              children: [
-                                                SvgPicture.asset(
-                                                  IconManager.location1,
-                                                  height:16,
-                                                  width:16,
-                                                  colorFilter: ColorFilter.mode(
-                                                    ColorManager.black300,
-                                                    BlendMode.srcIn,
+                                                  SizedBox(width:4.w),
+                                                  Text(
+                                                    "Event Planner",
+                                                    style: getRegular400Style14(color: ColorManager.black300),
                                                   ),
-                                                ),
-                                                SizedBox(width:4.w),
-                                                Text(
-                                                  "New York, NY",
-                                                  style: getRegular400Style14(color: ColorManager.black300),
-                                                ),
-                                              ],
-                                            ),
-                                          ],
-                                        ) ,
-                                        SizedBox(height:10.h),
-                                        Row(
-                                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                                          children: [
-                                            Row(
-                                              children: [
-                                                SvgPicture.asset(
-                                                  IconManager.box,
-                                                  height:16,
-                                                  width:16,
-                                                  colorFilter: ColorFilter.mode(
-                                                    ColorManager.black500,
-                                                    BlendMode.srcIn,
+                                                ],
+                                              ),
+                                              Row(
+                                                children: [
+                                                  SvgPicture.asset(
+                                                    IconManager.location1,
+                                                    height:16,
+                                                    width:16,
+                                                    colorFilter: ColorFilter.mode(
+                                                      ColorManager.black300,
+                                                      BlendMode.srcIn,
+                                                    ),
                                                   ),
-                                                ),
-                                                SizedBox(width:4.w),
-                                                Text(
-                                                  "1",
-                                                  style: getSemiBold600Style16(color: ColorManager.black500),
-                                                ),
-                                              ],
-                                            ),
-                                            Row(
-                                              children: [
-                                                SvgPicture.asset(
-                                                  IconManager.star,
-                                                  height:16,
-                                                  width:16,
-                                                ),                                                SizedBox(width:4.w),
-                                                Text(
-                                                  "4.5",
-                                                  style: getMedium500Style14(color: ColorManager.black300),
-                                                ),
-                                              ],
-                                            ),
-                                          ],
-                                        )
-                                      ],
-                                    ),
-                                  )
-                                ],
+                                                  SizedBox(width:4.w),
+                                                  Text(
+                                                    "New York, NY",
+                                                    style: getRegular400Style14(color: ColorManager.black300),
+                                                  ),
+                                                ],
+                                              ),
+                                            ],
+                                          ) ,
+                                          SizedBox(height:10.h),
+                                          Row(
+                                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                            children: [
+                                              Row(
+                                                children: [
+                                                  SvgPicture.asset(
+                                                    IconManager.box,
+                                                    height:16,
+                                                    width:16,
+                                                    colorFilter: ColorFilter.mode(
+                                                      ColorManager.black500,
+                                                      BlendMode.srcIn,
+                                                    ),
+                                                  ),
+                                                  SizedBox(width:4.w),
+                                                  Text(
+                                                    "1",
+                                                    style: getSemiBold600Style16(color: ColorManager.black500),
+                                                  ),
+                                                ],
+                                              ),
+                                              Row(
+                                                children: [
+                                                  SvgPicture.asset(
+                                                    IconManager.star,
+                                                    height:16,
+                                                    width:16,
+                                                  ),                                                SizedBox(width:4.w),
+                                                  Text(
+                                                    "4.5",
+                                                    style: getMedium500Style14(color: ColorManager.black300),
+                                                  ),
+                                                ],
+                                              ),
+                                            ],
+                                          )
+                                        ],
+                                      ),
+                                    )
+                                  ],
+                                ),
                               ),
                             ),
                           ),
-                        ),
-                      );
-                    }),
+                        );
+                      }),
+                ),
 
             ],
           ),

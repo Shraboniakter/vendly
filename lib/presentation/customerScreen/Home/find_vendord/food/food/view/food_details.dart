@@ -33,7 +33,18 @@ class _FoodDetailsState extends State<FoodDetails> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorManager.white,
+      appBar:AppBar(
+        centerTitle:true,
+        leading: SizedBox(
+          height: 54.h,
+          width: 54.w,
+          child: CustomBackButton(context),
+        ),
+        title: Text(
+          textAlign:TextAlign.start,
+          "Details",
+        ),
+      ),
       body: SingleChildScrollView(
         scrollDirection: Axis.vertical,
         child: Column(
@@ -41,69 +52,39 @@ class _FoodDetailsState extends State<FoodDetails> {
           children: [
             SizedBox(
               height: 315.h,
-              child: PageView.builder(
-                controller: _pageController,
-                scrollDirection: Axis.horizontal,
-                itemCount: 4,
-                itemBuilder: (context, index) {
-                  return Container(
-                    height: 315.h,
-                    width: double.maxFinite,
-                    decoration: BoxDecoration(
-                      image: DecorationImage(
-                        image: NetworkImage(
-                          "https://i.pravatar.cc/150?u=a042581f4e29026704d",
+              child: Stack(
+                alignment: Alignment.bottomCenter,
+                children: [
+                  PageView.builder(
+                    controller: _pageController,
+                    itemCount: 4,
+                    itemBuilder: (context, index) {
+                      return Container(
+                        decoration: BoxDecoration(
+                          image: DecorationImage(
+                            image: NetworkImage(
+                                "https://i.pravatar.cc/150?u=a042581f4e29026704d"),
+                            fit: BoxFit.fill,
+                          ),
                         ),
-                        fit: BoxFit.fill,
+                      );
+                    },
+                  ),
+                  Positioned(
+                    bottom: 16.h,
+                    child: SmoothPageIndicator(
+                      controller: _pageController,
+                      count: 4,
+                      effect: ScrollingDotsEffect(
+                        dotHeight: 8.h,
+                        dotWidth: 8.w,
+                        spacing: 6,
+                        activeDotColor: ColorManager.purpleShade,
+                        dotColor: ColorManager.gray,
                       ),
                     ),
-                    child: Padding(
-                      padding: EdgeInsets.only(
-                        top: 57.w,
-                        left: 20.w,
-                        bottom: 16.w,
-                      ),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: [
-                          Row(
-                            children: [
-                              SizedBox(
-                                height: 54.h,
-                                width: 54.w,
-                                child: CustomBackButton(context),
-                              ),
-                              SizedBox(width: 89.w),
-                              Text(
-                                textAlign: TextAlign.start,
-                                "Details",
-                                style: getSemiBold600Style18(
-                                  color: ColorManager.white,
-                                ),
-                              ),
-                            ],
-                          ),
-                          Align(
-                            alignment: Alignment.center,
-                            child: SmoothPageIndicator(
-                              controller: _pageController,
-                              count: 4,
-                              axisDirection: Axis.horizontal,
-                              effect: ScrollingDotsEffect(
-                                dotHeight: 8.h,
-                                dotWidth: 8.w,
-                                spacing: 6,
-                                activeDotColor: ColorManager.purpleShade,
-                                dotColor: ColorManager.gray,
-                              ),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  );
-                },
+                  ),
+                ],
               ),
             ),
             Padding(

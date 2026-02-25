@@ -98,6 +98,7 @@ import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/vie
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_designer_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_designer_screen.dart';
 
+import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/graphic_disigner/view/graphic_specialties_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/luxury/view/luxury_booking.dart';
 import '../../presentation/customerScreen/Home/find_vendord/luxury/view/luxury_details.dart';

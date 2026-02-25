@@ -24,7 +24,7 @@ class MyApp extends StatelessWidget {
         darkTheme: AppTheme.dark,
         themeMode: ThemeMode.system,
         onGenerateRoute: AppRouter.getRoute,
-        initialRoute: RouteName.tradeLicense
+        initialRoute: RouteName.splashRoute
         ,
       ),
     );

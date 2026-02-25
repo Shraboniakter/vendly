@@ -68,7 +68,6 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
         ),
         title: Text(
           "Settings",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body: SingleChildScrollView(

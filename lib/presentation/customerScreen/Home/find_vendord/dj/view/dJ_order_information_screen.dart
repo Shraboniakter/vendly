@@ -39,9 +39,7 @@ class _DjOrderInformationScreenState extends State<DjOrderInformationScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ColorManager.white,
       appBar: AppBar(
-        backgroundColor: ColorManager.white,
         centerTitle: true,
         leading: SizedBox(
           height: 54.h,
@@ -50,7 +48,6 @@ class _DjOrderInformationScreenState extends State<DjOrderInformationScreen> {
         ),
         title: Text(
           "Order Informations",
-          style: getSemiBold600Style18(color: ColorManager.black700),
         ),
       ),
       body: SingleChildScrollView(

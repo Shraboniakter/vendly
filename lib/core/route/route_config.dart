@@ -118,6 +118,7 @@ class AppRouter {
       case RouteName.graphicBookingScreen:
         return MaterialPageRoute(builder: (_) => const GraphicBookingScreen());
       case RouteName.graphicInformationScreen:
+        return MaterialPageRoute(builder: (_) => const GraphicInformationScreen());
       case RouteName.eventPlannerDetailsScreen:
         return MaterialPageRoute(
           builder: (_) => const EventPlannerDetailsScreen(),

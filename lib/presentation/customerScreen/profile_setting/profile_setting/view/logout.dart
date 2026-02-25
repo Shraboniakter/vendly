@@ -57,8 +57,8 @@ class _LogoutState extends State<Logout> {
                     },
                     child: Container(
                       alignment:Alignment.center,
-                      height:43.h,
-                      width:140.w,
+                      // height:43.h,
+                      // width:140.w,
                       decoration:BoxDecoration(
                         borderRadius:BorderRadius.circular(99.r),
                         color:isSelected?ColorManager.purpleShade:Colors.transparent,
