@@ -3,10 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
-
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
-import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';

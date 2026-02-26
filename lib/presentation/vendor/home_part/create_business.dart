@@ -1,5 +1,7 @@
+// ignore_for_file: library_private_types_in_public_api, avoid_print
+
 import 'package:david_nlm_orderid/presentation/vendor/home_part/slider1.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/slider2Screen.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/slider2_screen.dart';
 import 'package:flutter/material.dart';
 
 class CreateBusiness extends StatefulWidget {
@@ -83,7 +85,7 @@ class _CreateBusinessState extends State<CreateBusiness> {
         ),
         value: true,
         onChanged: (v) {},
-        activeColor: Colors.deepPurpleAccent,
+        activeThumbColor: Colors.deepPurpleAccent,
       ),
       _label("Default Working Hours"),
       Row(
@@ -103,7 +105,7 @@ class _CreateBusinessState extends State<CreateBusiness> {
               controlAffinity: ListTileControlAffinity.trailing,
             ),
           )
-          .toList(),
+       ,
       SizedBox(height: 20),
       _nextButton(() => print("Business Created!")),
     ]);

@@ -21,27 +21,27 @@ import 'package:david_nlm_orderid/presentation/event_planner/home/milestones/scr
 import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/approved_payment_screen.dart';
 
 import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/create_payment_screen .dart';
-import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/payment_breakdown_Screen.dart';
+import 'package:david_nlm_orderid/presentation/event_planner/home/payment/screen/view/payment_breakdown_screen.dart';
 import 'package:david_nlm_orderid/presentation/event_planner/home/review_approval/view/review_approval_screen.dart';
 
-import 'package:david_nlm_orderid/presentation/vendor/home_part/accountVerify.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/account_verify.dart';
 import 'package:david_nlm_orderid/presentation/vendor/home_part/business.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/completeRefund.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/createAgreement.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/createBusiness.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/dashBoard.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/refundDetails.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/refundRequest.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/requestBooking.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/reviewContract.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/selectId.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/serviceContract.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/complete_refund.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/create_agreement.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/create_business.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/dash_board.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/refund_details.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/refund_request.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/request_booking.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/review_contract.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/select_id.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/service_contract.dart';
 import 'package:david_nlm_orderid/presentation/vendor/home_part/slider1.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/slider2Screen.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/slider3Screen.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/trabeLicense.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/slider2_screen.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/slider3_screen.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/trabe_license.dart';
 import 'package:david_nlm_orderid/presentation/vendor/home_part/transactions.dart';
-import 'package:david_nlm_orderid/presentation/vendor/home_part/unlockVendor.dart';
+import 'package:david_nlm_orderid/presentation/vendor/home_part/unlock_vendor.dart';
 
 import 'package:david_nlm_orderid/presentation/event_planner/home/service_contract/view/service_contract_screen.dart';
 
@@ -60,7 +60,7 @@ import '../../presentation/auth/signUp/view/sign_up_screen.dart';
 
 import '../../presentation/customerScreen/Home/find_vendord/agreemeent/view/agreement_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/all_reviews/view/all_reviews_screen.dart';
-import '../../presentation/customerScreen/Home/find_vendord/dj/view/dJ_order_information_screen.dart';
+import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_order_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_booking_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/dj/view/dj_screen.dart';
@@ -118,7 +118,7 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_details_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_information_screen.dart';
 import '../../presentation/customerScreen/Home/find_vendord/photographer/view/photographer_screen.dart';
-import '../../presentation/customerScreen/booking/screen/view/upcoming_booking_Screen.dart';
+import '../../presentation/customerScreen/booking/screen/view/upcoming_booking_screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
 import '../../presentation/customerScreen/notification/notification/view/notification_screen.dart';

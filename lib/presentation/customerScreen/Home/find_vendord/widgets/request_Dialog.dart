@@ -1,3 +1,6 @@
+
+// ignore_for_file: file_names
+
 import 'package:david_nlm_orderid/core/constansts/color_manger.dart';
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:flutter/material.dart';

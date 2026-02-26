@@ -65,7 +65,7 @@ class IconManager {
   static String block = '$baseUrl/bookmark-block-02.svg';
   static String alert = '$baseUrl/alert-01.svg';
   static String guest = '$baseUrl/guests.svg';
-  static String profile_icon = '$baseUrl/profile_icon.png';
+  static String profileIcon = '$baseUrl/profile_icon.png';
   static String camera = '$baseUrl/camera.png';
   static String delete = '$baseUrl/delete.png';
   //profile

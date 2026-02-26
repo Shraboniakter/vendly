@@ -1,3 +1,5 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:david_nlm_orderid/presentation/widgets/custom_outlined_button.dart';
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
