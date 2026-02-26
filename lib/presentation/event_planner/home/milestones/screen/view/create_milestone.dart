@@ -376,7 +376,7 @@ class CreateMilestoneScreen extends StatelessWidget {
             CustomOutlinedButton(
               text: 'Add new categories',
               onTap: () {
-                print("Category Added!");
+               
               },
             ),
           ],

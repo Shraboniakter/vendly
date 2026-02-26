@@ -23,7 +23,7 @@ class CustomFromField extends StatelessWidget {
   final bool readOnly;
   final BoxConstraints? suffixIconConstraints;
 
-  CustomFromField({
+  const CustomFromField({
     super.key,
     this.hintText,
     this.labelText,

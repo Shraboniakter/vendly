@@ -66,7 +66,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                         shape: BoxShape.circle,
                         color: theme.colorScheme.surface,
                       ),
-                      child: Image.asset(IconManager.profile_icon),
+                      child: Image.asset(IconManager.profileIcon),
                     ),
                   ],
                 ),

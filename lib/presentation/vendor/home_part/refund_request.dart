@@ -66,7 +66,7 @@ class RefundRequest extends StatelessWidget {
                 Container(
                   width: double.infinity,
                   decoration: BoxDecoration(
-                    color: Color(0xff6F8FA),
+                    color: Color(0x0ff6F8FA),
                     borderRadius: BorderRadius.circular(12.r),
                   ),
                   child: Row(

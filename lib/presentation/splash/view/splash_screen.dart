@@ -31,7 +31,7 @@ class _SplashScreenState extends State<SplashScreen> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Image.asset(
-              isDarkMode ? ImageManager.dark_logo : ImageManager.light_logo,
+              isDarkMode ? ImageManager.darkLogo : ImageManager.lightLogo,
               height: 141.h,
               width: 141.w,
             ),

@@ -29,7 +29,7 @@ class LightTheme {
         statusBarIconBrightness: Brightness.dark,
         statusBarBrightness: Brightness.light,
       ),
-      color: ColorManager.primaryLight,
+      backgroundColor: ColorManager.primaryLight,
       elevation: 0,
       iconTheme: const IconThemeData(color: Colors.black),
       titleTextStyle: TextStyle(

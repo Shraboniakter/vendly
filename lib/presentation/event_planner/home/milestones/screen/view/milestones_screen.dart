@@ -8,7 +8,6 @@ class MilestonesScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final them = Theme.of(context);
     return Scaffold(
       appBar: AppBar(
         leading: CustomBackButton(context),

@@ -201,7 +201,7 @@ class _MakeupBookingInformationScreenState
                       style: getMedium500Style16(color: ColorManager.black700),
                     ),
                     SizedBox(height: 12.h),
-                    Container(
+                    SizedBox(
                       height: 202.h,
                       width: double.maxFinite,
                       child: Column(

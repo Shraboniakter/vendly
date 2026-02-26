@@ -1,5 +1,7 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
-import 'package:david_nlm_orderid/presentation/customerScreen/Home/find_vendord/widgets/request_Dialog.dart';
+import 'package:david_nlm_orderid/presentation/customerScreen/Home/find_vendord/widgets/request_dialog.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/constansts/color_manger.dart';

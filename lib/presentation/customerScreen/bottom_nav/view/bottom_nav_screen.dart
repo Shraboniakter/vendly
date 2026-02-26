@@ -1,3 +1,5 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -128,7 +130,7 @@ class BottomNavItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final selectedColor = const Color(0xff2490A9); // Active color
+    //final selectedColor = const Color(0xff2490A9); // Active color
     final unselectedColor = const Color(0xff777980); // Inactive color
     final activeIconColor = const Color(0xffFFFFFF); // Inactive color
     final containerColor = const Color(0xff8E5EF3); // Inactive color
