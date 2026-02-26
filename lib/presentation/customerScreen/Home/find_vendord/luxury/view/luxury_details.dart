@@ -9,6 +9,7 @@ import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 class LuxuryDetails extends StatefulWidget {
@@ -151,10 +152,9 @@ class _LuxuryDetailsState extends State<LuxuryDetails> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height:8.h),
-                  Text(
-                    textAlign:TextAlign.start,
-                    "Premium luxury rentals for weddings, corporate events, photoshoots, and special nights. Clean vehicles, professional drivers, and clear pricing—no surprises.",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "Premium luxury rentals for weddings, corporate events, photoshoots, and special nights. Clean vehicles, professional drivers, and clear pricing—no surprises.",
+                    trimLines: 2,
                   ),
                   SizedBox(height:20.h),
                   Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),

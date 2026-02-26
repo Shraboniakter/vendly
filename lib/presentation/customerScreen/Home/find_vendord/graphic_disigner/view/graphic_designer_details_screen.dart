@@ -7,6 +7,7 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 
@@ -157,10 +158,9 @@ class _GraphicDesignerDetailsScreenState
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height: 8.h),
-                  Text(
-                    textAlign: TextAlign.start,
-                    "Axis Brand Lab is a strategic brand design studio focused on building clear, confident identities for modern businesses. We blend research, design, and storytelling to create brands that...  Show More",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "Axis Brand Lab is a strategic brand design studio focused on building clear, confident identities for modern businesses. We blend research, design, and storytelling to create brands tha",
+                    trimLines: 2,
                   ),
                   SizedBox(height: 20.h),
                   Container(

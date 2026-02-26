@@ -2,6 +2,7 @@ import 'package:david_nlm_orderid/core/constansts/color_manger.dart';
 import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
 
 import '../../../../core/resource/style_manager.dart';
 import '../../../../core/route/route_name.dart';
@@ -59,14 +60,55 @@ class _SignUpScreenState extends State<SignUpScreen> {
                       style: theme.textTheme.bodyMedium,
                     ),
                     SizedBox(height: 28.h),
-                    Container(
-                      height: 100.h,
-                      width: 100.w,
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: theme.colorScheme.surface,
+                    Stack(
+                      children:[ Container(
+                        height: 100.h,
+                        width: 100.w,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: theme.colorScheme.surface,
+                        ),
+                        child: Image.asset(IconManager.profileIcon),
                       ),
-                      child: Image.asset(IconManager.profile_icon),
+                        Positioned(
+                          bottom:6.w,
+                          right:4.w,
+                          child: GestureDetector(
+                            onTap: () {
+                              // showModalBottomSheet(
+                              //   context: context,
+                              //   backgroundColor: Colors.transparent,
+                              //   isScrollControlled: true,
+                              //   builder: (context) {
+                              //     return Center(
+                              //       child: ChangePicture(),
+                              //     );
+                              //   },
+                              // );
+                            },
+                            child: Container(
+                              // height: 31.h,
+                              // width: 31.w,
+                              decoration: BoxDecoration(
+                                color: ColorManager.purpleShade,
+                                border: Border.all(
+                                  width: 3.w,
+                                  color: ColorManager.white,
+                                ),
+                                shape: BoxShape.circle,
+                              ),
+                              child: Padding(
+                                padding:EdgeInsets.all(8.0),
+                                child: SvgPicture.asset(
+                                  IconManager.add,
+                                  height: 14.h,
+                                  width: 14.w,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ]
                     ),
                   ],
                 ),

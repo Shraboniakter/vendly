@@ -7,6 +7,7 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 class DjDetailsScreen extends StatefulWidget {
@@ -149,10 +150,9 @@ class _DjDetailsScreenState extends State<DjDetailsScreen> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height:8.h),
-                  Text(
-                    textAlign:TextAlign.start,
-                    "DJ Arena offers professional DJ services designed to elevate every event. With expertly curated playlists, top-tier sound systems, and crowd-reading mastery, we create immersi...  Show More",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "DJ Arena offers professional DJ services designed to elevate every event. With expertly curated playlists, top-tier sound systems, and crowd-reading mastery, we create immersi",
+                    trimLines: 2,
                   ),
                   SizedBox(height:20.h),
                   Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),
