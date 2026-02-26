@@ -5,6 +5,8 @@ import '../../../../widgets/custom_outlined_button.dart';
 import '../../../../widgets/primary_button.dart';
 
 class ReviewApprovalScreen extends StatelessWidget {
+  const ReviewApprovalScreen({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -161,7 +163,7 @@ class ReviewApprovalScreen extends StatelessWidget {
             CustomOutlinedButton(
               text: 'Request Changes',
               onTap: () {
-                print("Category Added!");
+               
               },
             ),
           ],

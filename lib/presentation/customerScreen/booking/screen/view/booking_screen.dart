@@ -1,10 +1,15 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import '../../../../core/constansts/color_manger.dart';
-import '../../../../core/resource/style_manager.dart';
-import '../../../widgets/custom_back_button.dart';
+import '../../../../../core/constansts/color_manger.dart';
+import '../../../../../core/resource/style_manager.dart';
+
+import '../../../../../core/route/route_name.dart';
+import '../../../../widgets/custom_back_button.dart';
+
 
 class BookingScreen extends StatefulWidget {
   const BookingScreen({super.key});
@@ -198,19 +203,27 @@ class _BookingScreenState extends State<BookingScreen> {
                                   ),
                                 ),
                                 //  SizedBox(width:12.w),
-                                Container(
-                                  alignment:Alignment.center,
-                                  width:145.h,
-                                  height:43.h,
-                                  decoration:BoxDecoration(
-                                      borderRadius:BorderRadius.circular(99.r),
-                                      color:ColorManager.purpleShade
-                                  ),
-                                  child: Padding(
-                                    padding:EdgeInsets.all(12.w),
-                                    child: Text(
-                                      "View Details",
-                                      style: getMedium500Style12(color: ColorManager.white),
+                                InkWell(
+                                  onTap: (){
+                                    Navigator.pushNamed(
+                                      context,
+                                      RouteName.bookingRequestPendingScreen
+                                    );
+                                  },
+                                  child: Container(
+                                    alignment:Alignment.center,
+                                    width:145.h,
+                                    height:43.h,
+                                    decoration:BoxDecoration(
+                                        borderRadius:BorderRadius.circular(99.r),
+                                        color:ColorManager.purpleShade
+                                    ),
+                                    child: Padding(
+                                      padding:EdgeInsets.all(12.w),
+                                      child: Text(
+                                        "View Details",
+                                        style: getMedium500Style12(color: ColorManager.white),
+                                      ),
                                     ),
                                   ),
                                 ),

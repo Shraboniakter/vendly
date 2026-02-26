@@ -37,7 +37,7 @@ class DashBoard extends StatelessWidget {
                         fontWeight: FontWeight.w400,
                       ),
                     ),
-                    Container(
+                    SizedBox(
                       height: 48.h,
                       width: 48.w,
                       child: Image.asset('assets/images/dashboardP.png'),

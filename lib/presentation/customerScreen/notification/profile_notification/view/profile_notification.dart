@@ -70,7 +70,7 @@ class _ProfileNotificationState extends State<ProfileNotification> {
                           switchValue[index] = value;
                         });
                       },
-                      activeColor: ColorManager.white,
+                      activeThumbColor: ColorManager.white,
                       activeTrackColor: ColorManager.purpleShade,
                       inactiveThumbColor: ColorManager.black300,
                       inactiveTrackColor: ColorManager.black100,

@@ -30,7 +30,7 @@ class DarkTheme {
         statusBarIconBrightness: Brightness.light,
         statusBarBrightness: Brightness.dark,
       ),
-      color: ColorManager.primaryDark,
+      backgroundColor: ColorManager.primaryDark,
       elevation: 0,
       iconTheme: const IconThemeData(color: Colors.white),
       titleTextStyle: TextStyle(

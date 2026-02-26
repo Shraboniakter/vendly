@@ -109,6 +109,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                         ),
                       ]
+                    //  child: Image.asset(IconManager.profileIcon),
                     ),
                   ],
                 ),

@@ -17,6 +17,8 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const EmailVerification());
       case RouteName.forgotPasswordScreen:
         return MaterialPageRoute(builder: (_) => const ForgotPasswordScreen());
+        case RouteName.messageScreen:
+        return MaterialPageRoute(builder: (_) => const MessageScreen());
       case RouteName.forgotPasswordOtpScreen:
         return MaterialPageRoute(
           builder: (_) => const ForgotPasswordOtpScreen(),
@@ -56,7 +58,7 @@ class AppRouter {
       case RouteName.makeupPackage:
         return MaterialPageRoute(builder: (_) => const MakeupPackage());
       case RouteName.calendarScreen:
-        return MaterialPageRoute(builder: (_) =>  CalendarScreen());
+        return MaterialPageRoute(builder: (_) => CalendarScreen());
       case RouteName.makeupBookingDetailsScreen:
         return MaterialPageRoute(
           builder: (_) => const MakeupBookingDetailsScreen(),
@@ -118,7 +120,9 @@ class AppRouter {
       case RouteName.graphicBookingScreen:
         return MaterialPageRoute(builder: (_) => const GraphicBookingScreen());
       case RouteName.graphicInformationScreen:
-        return MaterialPageRoute(builder: (_) => const GraphicInformationScreen());
+        return MaterialPageRoute(
+          builder: (_) => const GraphicInformationScreen(),
+        );
       case RouteName.eventPlannerDetailsScreen:
         return MaterialPageRoute(
           builder: (_) => const EventPlannerDetailsScreen(),
@@ -202,6 +206,10 @@ class AppRouter {
       case RouteName.allReviewsScreen:
         return MaterialPageRoute(builder: (_) => const AllReviewsScreen());
       // profile
+      case RouteName.bookingRequestPendingScreen:
+        return MaterialPageRoute(
+          builder: (_) => const BookingRequestPendingScreen(),
+        );
       case RouteName.profileForgotPasswordScreen:
         return MaterialPageRoute(
           builder: (_) => const ProfileForgotPasswordScreen(),
@@ -218,15 +226,17 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const ProfileScreen());
       case RouteName.savedCreditCards:
         return MaterialPageRoute(builder: (_) => const SavedCreditCards());
-     case RouteName.profileNotification:
+      case RouteName.profileNotification:
         return MaterialPageRoute(builder: (_) => const ProfileNotification());
-       case RouteName.notificationScreen:
-        return MaterialPageRoute(builder: (_) =>const NotificationScreen());
-     case RouteName.additionalChargesScreen:
-        return MaterialPageRoute(builder: (_) =>const AdditionalChargesScreen());
-     case RouteName.helpSupport:
-        return MaterialPageRoute(builder: (_) =>const HelpSupport());
-     case RouteName.rewardLevelsScreen:
+      case RouteName.notificationScreen:
+        return MaterialPageRoute(builder: (_) => const NotificationScreen());
+      case RouteName.additionalChargesScreen:
+        return MaterialPageRoute(
+          builder: (_) => const AdditionalChargesScreen(),
+        );
+      case RouteName.helpSupport:
+        return MaterialPageRoute(builder: (_) => const HelpSupport());
+      case RouteName.rewardLevelsScreen:
         return MaterialPageRoute(builder: (_) => RewardLevelsScreen());
       case RouteName.rewardScreen:
         return MaterialPageRoute(builder: (_) => RewardsScreen());
@@ -237,11 +247,12 @@ class AppRouter {
       //Role Event
       case RouteName.addYourFirstEvent:
         return MaterialPageRoute(builder: (_) => const AddYourFirstEvent());
-
-      // case RouteName.eventBottomNavScreen:
-      //   return MaterialPageRoute(builder: (_) => const EventBottomNavScreen());
+      case RouteName.upcomingBookingScreen:
+        return MaterialPageRoute(builder: (_) => const UpcomingBookingScreen());
       case RouteName.bookingRequestScreen:
         return MaterialPageRoute(builder: (_) => const BookingRequestScreen());
+      case RouteName.completeBookingScreen:
+        return MaterialPageRoute(builder: (_) => const CompleteBookingScreen());
       case RouteName.createServiceScreen:
         return MaterialPageRoute(builder: (_) => CreateServiceScreen());
       case RouteName.cancelEventScreen:
@@ -301,10 +312,10 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => AccountVerify());
       case RouteName.business:
         return MaterialPageRoute(builder: (_) => Business());
-        case RouteName.completeRefund:
+      case RouteName.completeRefund:
         return MaterialPageRoute(builder: (_) => CompleteRefund());
       case RouteName.createAgreement:
-        return MaterialPageRoute(builder: (_) =>CreateAgreement());
+        return MaterialPageRoute(builder: (_) => CreateAgreement());
 
       case RouteName.createBusiness:
         return MaterialPageRoute(builder: (_) => CreateBusiness());
@@ -313,7 +324,7 @@ class AppRouter {
       case RouteName.refundDetails:
         return MaterialPageRoute(builder: (_) => RefundDetailScreen());
       case RouteName.refundRequest:
-        return MaterialPageRoute(builder: (_) =>RefundRequest());
+        return MaterialPageRoute(builder: (_) => RefundRequest());
       case RouteName.reviewContract:
         return MaterialPageRoute(builder: (_) => ReviewContract());
       case RouteName.serviceContract:
@@ -336,15 +347,6 @@ class AppRouter {
 
       case RouteName.tradeLicense:
         return MaterialPageRoute(builder: (_) => const TradeLicense());
-
-
-
-
-
-
-
-
-
 
       default:
         return unDefineRoute();

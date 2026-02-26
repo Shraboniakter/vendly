@@ -211,7 +211,7 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
                       isDarkMode = value;
                     });
                   },
-                  activeColor: ColorManager.white,
+                  activeThumbColor: ColorManager.white,
                   activeTrackColor: ColorManager.purpleShade,
                   inactiveThumbColor: ColorManager.black300,
                   inactiveTrackColor: ColorManager.black100,
