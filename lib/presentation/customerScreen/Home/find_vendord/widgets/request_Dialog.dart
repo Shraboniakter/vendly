@@ -48,12 +48,12 @@ class RequestDialog extends StatelessWidget {
                 SizedBox(height:24.h),
                 PrimaryButton(
                   padding:EdgeInsets.symmetric(vertical:16.w), title:"Go Back to Home", onTap:(){
-                  Navigator.pushNamed(context, RouteName.agreementScreen);
+                  Navigator.pushNamed(context, RouteName.customerBottomNavScreen);
                 }),
                 SizedBox(height:24.h),
                 GestureDetector(
                   onTap:(){
-                    Navigator.pop(context);
+                    Navigator.pushNamed(context, RouteName.messageScreen);
                   },
                   child: Container(
                     alignment:Alignment.center,

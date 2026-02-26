@@ -121,6 +121,7 @@ import '../../presentation/customerScreen/Home/find_vendord/photographer/view/ph
 import '../../presentation/customerScreen/booking/screen/view/upcoming_booking_screen.dart';
 import '../../presentation/customerScreen/bottom_nav/view/bottom_nav_screen.dart';
 import '../../presentation/customerScreen/message/message_chat/view/message_chat.dart';
+import '../../presentation/customerScreen/message/message_scrreen/view/message_screen.dart';
 import '../../presentation/customerScreen/notification/notification/view/notification_screen.dart';
 import '../../presentation/customerScreen/notification/profile_notification/view/profile_notification.dart';
 import '../../presentation/customerScreen/profile_setting/additional_charges/view/additional_charges_screen.dart';

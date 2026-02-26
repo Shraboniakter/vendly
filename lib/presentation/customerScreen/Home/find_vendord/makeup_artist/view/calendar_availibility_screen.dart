@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:table_calendar/table_calendar.dart';
 
+import '../../../../../../core/route/route_name.dart';
+
 class CalendarScreen extends StatefulWidget {
   const CalendarScreen({super.key});
 
@@ -177,7 +179,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
 
 
             PrimaryButton(title: "Continue", onTap:(){
-
+              Navigator.pushReplacementNamed(context, RouteName.makeupBookingDetailsScreen);
             }),
 
             SizedBox(height: 20),

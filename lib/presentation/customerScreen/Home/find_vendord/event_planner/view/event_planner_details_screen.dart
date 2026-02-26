@@ -7,6 +7,7 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 class EventPlannerDetailsScreen extends StatefulWidget {
@@ -155,10 +156,9 @@ class _EventPlannerDetailsScreenState extends State<EventPlannerDetailsScreen> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height: 8.h),
-                  Text(
-                    textAlign: TextAlign.start,
-                    "GrandLine Events is a full-service event studio dedicated to crafting seamless, elegant, and unforgettable experiences. From concept to completion, we specialize in planni...  Show More",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "GrandLine Events is a full-service event studio dedicated to crafting seamless, elegant, and unforgettable experiences. From concept to completion, we specialize in planni",
+                    trimLines: 2,
                   ),
                   SizedBox(height: 20.h),
                   Container(

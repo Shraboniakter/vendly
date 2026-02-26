@@ -8,6 +8,7 @@ import '../../../../../../../core/resource/style_manager.dart';
 import '../../../../../../../core/route/route_name.dart';
 import '../../../../../../widgets/custom_back_button.dart';
 import '../../../../../../widgets/custom_dropdown_button.dart';
+import '../../../widgets/expandable_text.dart';
 
 class CateringDetails extends StatefulWidget {
   const CateringDetails({super.key});
@@ -149,10 +150,9 @@ class _CateringDetailsState extends State<CateringDetails> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height:8.h),
-                  Text(
-                    textAlign:TextAlign.start,
-                    "The Hungry Catering is where bold flavors and good company come together. We serve freshly prepared comfort food inspired by local favorites and global tastes, made with quality...  Show More",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "The Hungry Catering is where bold flavors and good company come together. We serve freshly prepared comfort food inspired by local favorites and global tastes, made with quality",
+                    trimLines: 2,
                   ),
                   SizedBox(height:20.h),
                   Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),

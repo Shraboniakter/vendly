@@ -7,6 +7,7 @@ import '../../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../../core/resource/style_manager.dart';
 import '../../../../../../../core/route/route_name.dart';
 import '../../../../../../widgets/custom_back_button.dart';
+import '../../../widgets/expandable_text.dart';
 
 class FoodDetails extends StatefulWidget {
   const FoodDetails({super.key});
@@ -153,10 +154,9 @@ class _FoodDetailsState extends State<FoodDetails> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height: 8.h),
-                  Text(
-                    textAlign: TextAlign.start,
-                    "Food Hub is your go-to destination for delicious meals and refreshing beverages, bringing together a variety of flavors under one roof for quick, satisfying dining rom quick bites to..",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "Food Hub is your go-to destination for delicious meals and refreshing beverages, bringing together a variety of flavors under one roof for quick, satisfying dining rom quick bites to.",
+                    trimLines: 2,
                   ),
                   SizedBox(height: 20.h),
                   Container(

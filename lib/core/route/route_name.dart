@@ -82,6 +82,7 @@ class RouteName {
   static const String cateringInformation = "/CateringInformation";
   static const String eventPlannerScreen = "/eventPlannerScreen";
   static const String allReviewsScreen = "/AllReviewsScreen";
+  static const String messageScreen = "/MessageScreen";
   // profile
   static const String profileForgotPasswordScreen =
       "/ProfileForgotPasswordScreen";

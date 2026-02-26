@@ -7,6 +7,7 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 class EventRentalsDetailsScreen extends StatefulWidget {
@@ -149,10 +150,9 @@ class _EventRentalsDetailsScreenState extends State<EventRentalsDetailsScreen> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height:8.h),
-                  Text(
-                    textAlign:TextAlign.start,
-                    "Elegant Event Spaces offers a refined dining experience where sophistication meets comfort. Our restaurant is designed for those who appreciate exquisite cuisine, attenti...  Show More",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "Elegant Event Spaces offers a refined dining experience where sophistication meets comfort. Our restaurant is designed for those who appreciate exquisite cuisine, attenti",
+                    trimLines: 2,
                   ),
                   SizedBox(height:20.h),
                   Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),

@@ -319,9 +319,17 @@ class _PhotographerInformationScreenState extends State<PhotographerInformationS
                   context: context,
                   isScrollControlled: true,
                   backgroundColor: Colors.transparent,
-                  builder: (_) => SingleChildScrollView(
-                    child: Payment(),
-                  ),
+                  builder: (context) {
+                    return DraggableScrollableSheet(
+                      initialChildSize: 0.85,
+                      minChildSize: 0.5,
+                      maxChildSize: 0.95,
+                      expand: false,
+                      builder: (_, controller) {
+                        return Payment(scrollController: controller);
+                      },
+                    );
+                  },
                 );
               },
             ),

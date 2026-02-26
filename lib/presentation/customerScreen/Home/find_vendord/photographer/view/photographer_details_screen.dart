@@ -9,6 +9,7 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 class PhotographerDetailsScreen extends StatefulWidget {
@@ -152,10 +153,9 @@ class _PhotographerDetailsScreenState extends State<PhotographerDetailsScreen> {
                       style: getSemiBold600Style16(color: ColorManager.black700),
                     ),
                     SizedBox(height:8.h),
-                    Text(
-                      textAlign:TextAlign.start,
-                      "Pink Petals Studio is a modern beauty and salon destination dedicated to enhancing natural elegance with care and creativity. Specializing in hair, nails, and makeup services..  Show More",
-                      style: getRegular400Style14(color: ColorManager.black300),
+                    ExpandableText(
+                      text: "Pink Petals Studio is a modern beauty and salon destination dedicated to enhancing natural elegance with care and creativity. Specializing in hair, nails, and makeup services",
+                      trimLines: 2,
                     ),
                     SizedBox(height:20.h),
                     Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),

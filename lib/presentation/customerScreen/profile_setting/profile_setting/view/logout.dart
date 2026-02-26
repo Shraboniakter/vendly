@@ -11,9 +11,9 @@ class Logout extends StatefulWidget {
 }
 
 class _LogoutState extends State<Logout> {
-  //============== Gender selected ============
+  //============== button selected ============
   int selectedIndex = 1;
-  //============== gender title ===============
+  //============== button title ===============
   List<String>genderTitle=["Cancel","Yes, Log Out"];
   @override
   Widget build(BuildContext context) {
@@ -25,7 +25,7 @@ class _LogoutState extends State<Logout> {
           borderRadius:BorderRadius.only(topLeft:Radius.circular(16.r),topRight:Radius.circular(16.r))
       ),
       child:Padding(
-        padding:EdgeInsets.symmetric(vertical:20.w,horizontal:40.w),
+        padding:EdgeInsets.only(top:5.w,left:40.w,right:40.w,bottom:10),
         child: Column(
           crossAxisAlignment:CrossAxisAlignment.center,
           children: [
@@ -35,46 +35,60 @@ class _LogoutState extends State<Logout> {
                 Navigator.pop(context);
               }, icon:Icon(Icons.clear,size:20.sp,)),
             ),
-            Text(
-              "Are you sure you want to Logout?",
-              style: getSemiBold600Style18(color: ColorManager.black700),
+            Align(
+              alignment:Alignment.center,
+              child: Text(
+                maxLines:2,
+                textAlign:TextAlign.center,
+                "Are you sure you want to Logout?",
+                style: getSemiBold600Style18(color: ColorManager.black700),
+              ),
             ),
             SizedBox(height:8.w),
             Text(
               "Thank you and see you again",
               style: getRegular400Style14(color: ColorManager.black300),
             ),
-            SizedBox(height:40.w),
+            SizedBox(height:20.w),
             Row(
-                mainAxisAlignment:MainAxisAlignment.spaceBetween,
-                children:List.generate(2,(index){
-                  bool isSelected = selectedIndex == index;
-                  return GestureDetector(
+              children: List.generate(2, (index) {
+                bool isSelected = selectedIndex == index;
+
+                return Expanded(
+                  child: GestureDetector(
                     onTap: () {
                       setState(() {
                         selectedIndex = index;
                       });
                     },
                     child: Container(
-                      alignment:Alignment.center,
-                      // height:43.h,
-                      // width:140.w,
-                      decoration:BoxDecoration(
-                        borderRadius:BorderRadius.circular(99.r),
-                        color:isSelected?ColorManager.purpleShade:Colors.transparent,
-                        border:Border.all(width:1.w,color:ColorManager.purpleShade),
+                      alignment: Alignment.center,
+                      margin: EdgeInsets.symmetric(horizontal: 6.w),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(99.r),
+                        color: isSelected
+                            ? ColorManager.purpleShade
+                            : Colors.transparent,
+                        border: Border.all(
+                          width: 1.w,
+                          color: ColorManager.purpleShade,
+                        ),
                       ),
-                      child:Padding(
-                        padding:EdgeInsets.symmetric(horizontal:16.w,vertical:12.w),
-                        child: Text(
-                          genderTitle[index],
-                          style: getMedium500Style16(color:isSelected? ColorManager.white: ColorManager.black700),
+                      padding: EdgeInsets.symmetric(vertical: 12.h,horizontal: 6.w),
+                      child: Text(
+                        genderTitle[index],
+                        textAlign: TextAlign.center,
+                        style: getMedium500Style16(
+                          color: isSelected
+                              ? ColorManager.white
+                              : ColorManager.black700,
                         ),
                       ),
                     ),
-                  );
-                })
-            ),
+                  ),
+                );
+              }),
+            )
           ],
         ),
       ),

@@ -57,12 +57,7 @@ class _CateringBookingState extends State<CateringBooking> {
                 child: Row(
                   mainAxisSize:MainAxisSize.min,
                   children: [
-                    Image(
-                      image: AssetImage(ImageManager.booking),
-                      height: 24.h,
-                      width: 24.w,
-                      color: ColorManager.purpleShade,
-                    ),
+                    SvgPicture.asset(IconManager.calendar1,height:20.h,width:20.w,),
                     SizedBox(width: 8.w),
                     Text(
                       "31 Dec 2025",
