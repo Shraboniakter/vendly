@@ -28,7 +28,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
-          child: CustomBackButton(context),
+          child: CustomBackButton(context,onPressed: () {
+            Navigator.pop(context);
+          },),
         ),
         title: Text("Profile"),
       ),

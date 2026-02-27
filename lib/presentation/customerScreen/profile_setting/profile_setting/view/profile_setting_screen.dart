@@ -1,6 +1,9 @@
 import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
 import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
+import 'package:david_nlm_orderid/presentation/customerScreen/bottom_nav/viewmodel/bottom_nav_bar_viewmodel.dart'
+    show customerNavBarProvider;
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -10,14 +13,15 @@ import '../../../../../core/route/route_name.dart';
 import '../../../../widgets/custom_back_button.dart';
 import 'logout.dart';
 
-class ProfileSettingScreen extends StatefulWidget {
+class ProfileSettingScreen extends ConsumerStatefulWidget {
   const ProfileSettingScreen({super.key});
 
   @override
-  State<ProfileSettingScreen> createState() => _ProfileSettingScreenState();
+  ConsumerState<ProfileSettingScreen> createState() =>
+      _ProfileSettingScreenState();
 }
 
-class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
+class _ProfileSettingScreenState extends ConsumerState<ProfileSettingScreen> {
   //===DarkMode
   bool isDarkMode = true;
 
@@ -64,11 +68,14 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
-          child: CustomBackButton(context),
+          child: CustomBackButton(
+            context,
+            onPressed: () {
+              ref.read(customerNavBarProvider.notifier).onTabIndex(0);
+            },
+          ),
         ),
-        title: Text(
-          "Settings",
-        ),
+        title: Text("Settings"),
       ),
       body: SingleChildScrollView(
         scrollDirection: Axis.vertical,
@@ -125,11 +132,23 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
               physics: NeverScrollableScrollPhysics(),
               itemBuilder: (context, index) {
                 return GestureDetector(
-                  onTap:(){
-                    index==0?Navigator.pushReplacementNamed(context, RouteName.profileScreen):
-                    index==1?Navigator.pushReplacementNamed(context, RouteName.paymentsPayoutScreen):
-                    index==2?Navigator.pushReplacementNamed(context, RouteName.additionalChargesScreen):SizedBox.shrink();
-                    index==3?Navigator.pushReplacementNamed(context, RouteName.helpSupport):SizedBox.shrink();
+                  onTap: () {
+                    index == 0
+                        ? Navigator.pushNamed(context, RouteName.profileScreen)
+                        : index == 1
+                        ? Navigator.pushNamed(
+                            context,
+                            RouteName.paymentsPayoutScreen,
+                          )
+                        : index == 2
+                        ? Navigator.pushNamed(
+                            context,
+                            RouteName.additionalChargesScreen,
+                          )
+                        : SizedBox.shrink();
+                    index == 3
+                        ? Navigator.pushNamed(context, RouteName.helpSupport)
+                        : SizedBox.shrink();
                   },
                   child: ListTile(
                     contentPadding: EdgeInsets.zero,
@@ -167,9 +186,19 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
               physics: NeverScrollableScrollPhysics(),
               itemBuilder: (context, index) {
                 return GestureDetector(
-                  onTap:(){
-                    index==0?Navigator.pushReplacementNamed(context, RouteName.profileNotification):SizedBox.shrink();
-                    index==1?Navigator.pushReplacementNamed(context, RouteName.rewardLevelsScreen):SizedBox.shrink();
+                  onTap: () {
+                    index == 0
+                        ? Navigator.pushNamed(
+                            context,
+                            RouteName.profileNotification,
+                          )
+                        : SizedBox.shrink();
+                    index == 1
+                        ? Navigator.pushNamed(
+                            context,
+                            RouteName.rewardLevelsScreen,
+                          )
+                        : SizedBox.shrink();
                   },
                   child: ListTile(
                     contentPadding: EdgeInsets.zero,
@@ -182,11 +211,11 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
                       manageRequestsTitle[index],
                       style: getMedium500Style16(color: ColorManager.black400),
                     ),
-                    trailing:Icon(
-                        Icons.arrow_forward_ios_rounded,
-                        size: 20.sp,
-                        color: ColorManager.black300,
-                      ),
+                    trailing: Icon(
+                      Icons.arrow_forward_ios_rounded,
+                      size: 20.sp,
+                      color: ColorManager.black300,
+                    ),
                   ),
                 );
               },
@@ -231,9 +260,18 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
               physics: NeverScrollableScrollPhysics(),
               itemBuilder: (context, index) {
                 return GestureDetector(
-                  onTap:(){
-                    index==0?Navigator.pushReplacementNamed(context, RouteName.changePasswordScreen):
-                    index==1?Navigator.pushReplacementNamed(context, RouteName.profileForgotPasswordScreen):SizedBox.shrink();
+                  onTap: () {
+                    index == 0
+                        ? Navigator.pushNamed(
+                            context,
+                            RouteName.changePasswordScreen,
+                          )
+                        : index == 1
+                        ? Navigator.pushNamed(
+                            context,
+                            RouteName.profileForgotPasswordScreen,
+                          )
+                        : SizedBox.shrink();
                   },
                   child: ListTile(
                     contentPadding: EdgeInsets.zero,
@@ -266,7 +304,7 @@ class _ProfileSettingScreenState extends State<ProfileSettingScreen> {
             ),
             SizedBox(height: 16.h),
             GestureDetector(
-              onTap:(){
+              onTap: () {
                 showModalBottomSheet(
                   context: context,
                   backgroundColor: Colors.transparent,
