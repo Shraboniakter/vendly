@@ -39,6 +39,7 @@ class _DjOrderInformationScreenState extends State<DjOrderInformationScreen> {
     IconManager.date,
     IconManager.clock,
   ];
+  DraggableScrollableController controller=DraggableScrollableController();
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -305,6 +306,7 @@ class _DjOrderInformationScreenState extends State<DjOrderInformationScreen> {
                 backgroundColor: Colors.transparent,
                 builder: (context) {
                   return DraggableScrollableSheet(
+                    controller: controller,
                     initialChildSize: 0.85,
                     minChildSize: 0.5,
                     maxChildSize: 0.95,

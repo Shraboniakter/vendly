@@ -82,6 +82,7 @@ class _UpcomingBookingScreenState extends State<UpcomingBookingScreen> {
             ],
           ),
           child: ListView(
+            shrinkWrap: true,
             controller: scrollController,
             padding: EdgeInsets.symmetric(horizontal: 20.w),
             children: [
@@ -110,7 +111,7 @@ class _UpcomingBookingScreenState extends State<UpcomingBookingScreen> {
                     Row(
                       children: [
                         CircleAvatar(
-                          radius: 30,
+                          radius: 30.h,
                           backgroundImage: AssetImage(
                             "assets/images/Ellipse 1.png",
                           ),
@@ -143,7 +144,7 @@ class _UpcomingBookingScreenState extends State<UpcomingBookingScreen> {
                           ],
                         ),
                         Spacer(),
-
+                    
                         Row(
                           children: [
                             Icon(Icons.star, color: Colors.amber, size: 18),
