@@ -1,6 +1,4 @@
 import 'package:david_nlm_orderid/core/constansts/icon_manager.dart';
-import 'package:david_nlm_orderid/core/constansts/image_manager.dart';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
