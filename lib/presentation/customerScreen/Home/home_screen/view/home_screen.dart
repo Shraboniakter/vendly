@@ -55,10 +55,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 
     return Scaffold(
       body: SafeArea(
-        child:Column(
+        child: Column(
           children: [
             Padding(
-              padding:EdgeInsets.symmetric(horizontal:20.w,vertical:3.w),
+              padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 3.w),
               child: ListTile(
                 contentPadding: EdgeInsets.zero,
                 leading: Container(
@@ -90,10 +90,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                       ),
                     ),
                     SizedBox(width: 4.w),
-                    Text(
-                      "New York, NY",
-                      style: theme.textTheme.titleSmall,
-                    ),
+                    Text("New York, NY", style: theme.textTheme.titleSmall),
                   ],
                 ),
                 trailing: GestureDetector(
@@ -202,7 +199,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                       MainAxisAlignment.spaceBetween,
                                   children: [
                                     Column(
-                                      mainAxisAlignment: MainAxisAlignment.center,
+                                      mainAxisAlignment:
+                                          MainAxisAlignment.center,
                                       crossAxisAlignment:
                                           CrossAxisAlignment.start,
                                       children: [
@@ -252,8 +250,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     ),
                     SizedBox(height: 20.h),
                     Text(
-                      "Categories",
-                      style: getSemiBold600Style16(color: ColorManager.black700),
+                      "Our Services",
+                      style: getSemiBold600Style16(
+                        color: ColorManager.black700,
+                      ),
                     ),
                     SizedBox(height: 16.h),
                     SizedBox(
@@ -364,7 +364,9 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     SizedBox(height: 20.h),
                     Text(
                       "Popular Services",
-                      style: getSemiBold600Style16(color: ColorManager.black700),
+                      style: getSemiBold600Style16(
+                        color: ColorManager.black700,
+                      ),
                     ),
                     SizedBox(height: 16.h),
                     SizedBox(
@@ -413,9 +415,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                         children: [
                                           Container(
                                             decoration: BoxDecoration(
-                                              borderRadius: BorderRadius.circular(
-                                                12.r,
-                                              ),
+                                              borderRadius:
+                                                  BorderRadius.circular(12.r),
                                               color: ColorManager.gray,
                                             ),
                                             child: Padding(
