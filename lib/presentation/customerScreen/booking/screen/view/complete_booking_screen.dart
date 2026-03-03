@@ -63,12 +63,21 @@ class _CompleteBookingScreenState extends ConsumerState<CompleteBookingScreen> {
                       style: TextStyle(fontWeight: FontWeight.bold),
                     ),
                     subtitle: Text("Completed on 31 Dec 2025"),
-                    trailing: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(Icons.star, color: Colors.orange, size: 20),
-                        Text(" 4.6 (124)"),
-                      ],
+                    trailing: GestureDetector(
+                      onTap:(){
+                        Navigator.pushNamed(
+                          context,
+                          RouteName
+                              .allReviewsScreen,
+                        );
+                      },
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(Icons.star, color: Colors.orange, size: 20),
+                          Text(" 4.6 (124)"),
+                        ],
+                      ),
                     ),
                   ),
                   Container(

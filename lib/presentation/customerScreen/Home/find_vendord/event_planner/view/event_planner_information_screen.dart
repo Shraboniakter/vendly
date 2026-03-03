@@ -20,11 +20,12 @@ class EventPlannerInformationScreen extends StatefulWidget {
 
 class _EventPlannerInformationScreenState extends State<EventPlannerInformationScreen> {
   //===========================service =======================
-  List<String> title = ["Services", "Vendor", "Type", "Dates", "Time"];
+  List<String> title = ["Services", "Vendor", "Type", "Guests","Dates", "Time"];
   List<String> subtitle = [
-    "Wedding Bridal Makeup",
-    "Velvet Glow Parlor",
-    "Location",
+    "Wedding Ceremony",
+    "Elina Jane",
+    "Home",
+    "150",
     "Wed, 31 Dec 2025",
     "09:00 AM-12:00 PM",
   ];
@@ -32,6 +33,7 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
     IconManager.box1,
     IconManager.vendor,
     IconManager.type,
+    IconManager.guest,
     IconManager.date,
     IconManager.clock,
   ];
@@ -83,7 +85,7 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          "Wedding Ceremony",
+                          "Wedding Event",
                           style: getBold700Style16(
                             color: ColorManager.black700,
                           ),
@@ -317,24 +319,6 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
                       ),
                     ),
                     SizedBox(height: 10.h),
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        Text(
-                          "Per Guest Price",
-                          style: getMedium500Style14(
-                            color: ColorManager.black400,
-                          ),
-                        ),
-                        Text(
-                          "\$100.00",
-                          style: getBold700Style14(
-                            color: ColorManager.black700,
-                          ),
-                        ),
-                      ],
-                    ),
                     SizedBox(height: 7.h),
                     Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -347,7 +331,7 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
                           ),
                         ),
                         Text(
-                          "\$200.00",
+                          "\$50.00",
                           style: getBold700Style14(
                             color: ColorManager.black700,
                           ),
@@ -366,7 +350,7 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
                           ),
                         ),
                         Text(
-                          "\$200.00",
+                          "\$100.00",
                           style: getBold700Style14(
                             color: ColorManager.black700,
                           ),
@@ -374,24 +358,18 @@ class _EventPlannerInformationScreenState extends State<EventPlannerInformationS
                       ],
                     ),
                     SizedBox(height: 7.h),
-                    Container(
-                      height: 1.h,
-                      width: double.maxFinite,
-                      color: ColorManager.black50,
-                    ),
-                    SizedBox(height: 7.h),
                     Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Text(
-                          "Total price",
+                          "Total Budget",
                           style: getMedium500Style14(
                             color: ColorManager.black400,
                           ),
                         ),
                         Text(
-                          "\$300.00",
+                          "\$120000.00",
                           style: getBold700Style14(
                             color: ColorManager.black700,
                           ),

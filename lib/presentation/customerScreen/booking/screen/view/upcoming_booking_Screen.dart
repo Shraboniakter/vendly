@@ -128,29 +128,38 @@ class _UpcomingBookingScreenState extends State<UpcomingBookingScreen> {
                                   ),
                                 ),
                                 40.horizontalSpace,
-                                Row(
-                                  children: [
-                                    Icon(
-                                      Icons.star,
-                                      color: Colors.amber,
-                                      size: 18,
-                                    ),
-                                    4.horizontalSpace,
-                                    Text(
-                                      "4.6",
-                                      style: TextStyle(
-                                        fontWeight: FontWeight.bold,
+                                GestureDetector(
+                                  onTap:(){
+                                    Navigator.pushNamed(
+                                      context,
+                                      RouteName
+                                          .allReviewsScreen,
+                                    );
+                                  },
+                                  child: Row(
+                                    children: [
+                                      Icon(
+                                        Icons.star,
+                                        color: Colors.amber,
+                                        size: 18,
                                       ),
-                                    ),
-                                    4.horizontalSpace,
-                                    Text(
-                                      "(124)",
-                                      style: TextStyle(
-                                        color: Colors.grey,
-                                        fontSize: 12,
+                                      4.horizontalSpace,
+                                      Text(
+                                        "4.6",
+                                        style: TextStyle(
+                                          fontWeight: FontWeight.bold,
+                                        ),
                                       ),
-                                    ),
-                                  ],
+                                      4.horizontalSpace,
+                                      Text(
+                                        "(124)",
+                                        style: TextStyle(
+                                          color: Colors.grey,
+                                          fontSize: 12,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
                                 ),
                               ],
                             ),

@@ -19,6 +19,10 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => const ForgotPasswordScreen());
         case RouteName.messageScreen:
         return MaterialPageRoute(builder: (_) => const MessageScreen());
+        case RouteName.complaintFile:
+        return MaterialPageRoute(builder: (_) => const ComplaintFile());
+        case RouteName.customerRefundDetails:
+        return MaterialPageRoute(builder: (_) => const CustomerRefundDetails());
       case RouteName.forgotPasswordOtpScreen:
         return MaterialPageRoute(
           builder: (_) => const ForgotPasswordOtpScreen(),
