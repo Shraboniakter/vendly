@@ -262,7 +262,7 @@ class _EventPlannerDetailsScreenState extends State<EventPlannerDetailsScreen> {
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
                                     Text(
-                                      "Wedding Ceremony",
+                                      "Wedding event",
                                       style: getSemiBold600Style14(
                                         color: ColorManager.black700,
                                       ),
@@ -300,7 +300,7 @@ class _EventPlannerDetailsScreenState extends State<EventPlannerDetailsScreen> {
                               crossAxisAlignment: CrossAxisAlignment.end,
                               children: [
                                 Text(
-                                  "\$100",
+                                  "\$100K-\$120K",
                                   style: getSemiBold600Style18(
                                     color: ColorManager.purpleShade,
                                   ),
@@ -359,7 +359,7 @@ class _EventPlannerDetailsScreenState extends State<EventPlannerDetailsScreen> {
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
                                     Text(
-                                      "Essential Event",
+                                      "Birthday event",
                                       style: getSemiBold600Style14(
                                         color: ColorManager.black700,
                                       ),
@@ -397,7 +397,7 @@ class _EventPlannerDetailsScreenState extends State<EventPlannerDetailsScreen> {
                               crossAxisAlignment: CrossAxisAlignment.end,
                               children: [
                                 Text(
-                                  "\$100",
+                                  "\$100K-\$120K",
                                   style: getSemiBold600Style18(
                                     color: ColorManager.purpleShade,
                                   ),

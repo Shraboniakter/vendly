@@ -98,7 +98,7 @@ class _EventPlannerSpecialtiesState extends State<EventPlannerSpecialties> {
                     children: [
                       Flexible(
                         child: Text(
-                          "Wedding Ceremony",
+                          "Wedding Event",
                           style: getSemiBold600Style18(color: ColorManager.black700),
                         ),
                       ),
@@ -128,7 +128,7 @@ class _EventPlannerSpecialtiesState extends State<EventPlannerSpecialties> {
                   ),
                   SizedBox(height:8.h),
                   Text(
-                    "\$100", style: getSemiBold600Style18(color: ColorManager.purpleShade),
+                    "\$100K-\$120K", style: getSemiBold600Style18(color: ColorManager.purpleShade),
                   ),
                   SizedBox(height:20.h),
                   Container(
@@ -148,8 +148,41 @@ class _EventPlannerSpecialtiesState extends State<EventPlannerSpecialties> {
                           ),
                           SizedBox(height:8.h),
                           Text(
-                            "GrandLine Events is a full-service event studio",
+                            "We provide professional event management for wedding, birthday, and anniversary etc.",
                             style: getRegular400Style14(color: ColorManager.black300),
+                          ),
+                          SizedBox(height:8.h),
+                          Row(
+                            children: [
+                               SvgPicture.asset(IconManager.power,height:16.h,width:16.w,),
+                              SizedBox(width:4.w),
+                              Text(
+                                "Catering",
+                                style: getRegular400Style14(color: ColorManager.black400),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height:8.h),
+                          Row(
+                            children: [
+                              SvgPicture.asset(IconManager.power,height:16.h,width:16.w,),
+                              SizedBox(width:4.w),
+                              Text(
+                                "Decor",
+                                style: getRegular400Style14(color: ColorManager.black400),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height:8.h),
+                          Row(
+                            children: [
+                              SvgPicture.asset(IconManager.power,height:16.h,width:16.w,),
+                              SizedBox(width:4.w),
+                              Text(
+                                "Photography",
+                                style: getRegular400Style14(color: ColorManager.black400),
+                              ),
+                            ],
                           ),
                         ],
                       ),

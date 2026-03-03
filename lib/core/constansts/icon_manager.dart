@@ -68,6 +68,7 @@ class IconManager {
   static String profileIcon = '$baseUrl/profile_icon.png';
   static String camera = '$baseUrl/camera.png';
   static String delete = '$baseUrl/delete.png';
+  static String power = '$baseUrl/Power.svg';
   //profile
   static String file = '$baseUrl/file.png';
   static String creditCard = '$baseUrl/creditCard.png';

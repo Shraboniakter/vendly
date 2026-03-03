@@ -26,4 +26,5 @@ class ImageManager {
   static const String darkLogo = '$baseUrl/dark_logo.png';
   static const String lightLogo = '$baseUrl/light_logo.png';
   static const String creditCard = '$baseUrl/creditCard.png';
+  static const String complaint1 = '$baseUrl/Complaint1.png';
 }
