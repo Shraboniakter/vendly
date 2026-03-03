@@ -1,8 +1,6 @@
-
+import 'package:david_nlm_orderid/presentation/widgets/custom_back_button.dart';
+import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
-
-import '../../../../widgets/custom_back_button.dart';
-import '../../../../widgets/primary_button.dart';
 
 class CompleteBookingScreen extends StatelessWidget {
   const CompleteBookingScreen({super.key});

@@ -6,7 +6,6 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/route/route_name.dart';
 import '../../../../widgets/primary_button.dart';
 
-
 class UpcomingBookingScreen extends StatefulWidget {
   const UpcomingBookingScreen({super.key});
 
