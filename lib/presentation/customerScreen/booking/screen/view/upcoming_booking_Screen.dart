@@ -1,5 +1,3 @@
-
-
 // ignore_for_file: file_names
 
 import '../../../../widgets/custom_back_button.dart';
@@ -103,7 +101,6 @@ class _UpcomingBookingScreenState extends State<UpcomingBookingScreen> {
                 decoration: BoxDecoration(
                   color: Color(0xffF6F8FA),
                   borderRadius: BorderRadius.circular(20),
-
                 ),
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
@@ -120,12 +117,42 @@ class _UpcomingBookingScreenState extends State<UpcomingBookingScreen> {
                         Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(
-                              "Adam Smith",
-                              style: TextStyle(
-                                fontWeight: FontWeight.bold,
-                                fontSize: 18,
-                              ),
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              children: [
+                                Text(
+                                  "Adam Smith",
+                                  style: TextStyle(
+                                    fontWeight: FontWeight.bold,
+                                    fontSize: 18,
+                                  ),
+                                ),
+                                40.horizontalSpace,
+                                Row(
+                                  children: [
+                                    Icon(
+                                      Icons.star,
+                                      color: Colors.amber,
+                                      size: 18,
+                                    ),
+                                    4.horizontalSpace,
+                                    Text(
+                                      "4.6",
+                                      style: TextStyle(
+                                        fontWeight: FontWeight.bold,
+                                      ),
+                                    ),
+                                    4.horizontalSpace,
+                                    Text(
+                                      "(124)",
+                                      style: TextStyle(
+                                        color: Colors.grey,
+                                        fontSize: 12,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ],
                             ),
                             Row(
                               children: [
@@ -143,35 +170,22 @@ class _UpcomingBookingScreenState extends State<UpcomingBookingScreen> {
                             ),
                           ],
                         ),
-                        Spacer(),
-                    
-                        Row(
-                          children: [
-                            Icon(Icons.star, color: Colors.amber, size: 18),
-                            Text(
-                              " 4.6",
-                              style: TextStyle(fontWeight: FontWeight.bold),
-                            ),
-                            Text(
-                              " (124)",
-                              style: TextStyle(
-                                color: Colors.grey,
-                                fontSize: 12,
-                              ),
-                            ),
-                          ],
-                        ),
+
+                        // Spacer(),
                       ],
                     ),
 
                     SizedBox(height: 20),
 
-                    PrimaryButton(title: "Message", onTap: () {
-                      Navigator.pushNamed(
+                    PrimaryButton(
+                      title: "Message",
+                      onTap: () {
+                        Navigator.pushNamed(
                           context,
-                          RouteName.completeBookingScreen
-                      );
-                    }),
+                          RouteName.completeBookingScreen,
+                        );
+                      },
+                    ),
                   ],
                 ),
               ),
