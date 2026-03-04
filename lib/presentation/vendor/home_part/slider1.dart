@@ -1,3 +1,5 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:david_nlm_orderid/core/route/route_name.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

@@ -202,7 +202,7 @@ class _MakeupBookingInformationScreenState
                       style: getMedium500Style16(color: ColorManager.black700),
                     ),
                     SizedBox(height: 12.h),
-                    Container(
+                    SizedBox(
                       height: 202.h,
                       width: double.maxFinite,
                       child: Column(
@@ -413,9 +413,17 @@ class _MakeupBookingInformationScreenState
                 context: context,
                 isScrollControlled: true,
                 backgroundColor: Colors.transparent,
-                builder: (_) => SingleChildScrollView(
-                  child: Payment(),
-                ),
+                builder: (context) {
+                  return DraggableScrollableSheet(
+                    initialChildSize: 0.85,
+                    minChildSize: 0.5,
+                    maxChildSize: 0.95,
+                    expand: false,
+                    builder: (_, controller) {
+                      return Payment(scrollController: controller);
+                    },
+                  );
+                },
               );
             }),
             SizedBox(height: 24.h),

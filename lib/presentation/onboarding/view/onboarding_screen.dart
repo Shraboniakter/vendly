@@ -81,19 +81,26 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                   SizedBox(width: 10.w),
                   GestureDetector(
                     onTap: () {
-                      _pageController.animateToPage(
-                        ref
-                                .read(onboadingProvider.notifier)
-                                .onboadDataList
-                                .length -
-                            1,
-                        duration: const Duration(milliseconds: 300),
-                        curve: Curves.easeInOut,
-                      );
+                      Navigator.pushNamed(context, RouteName.userSelection);
+                      // _pageController.animateToPage(
+                      //   ref
+                      //           .read(onboadingProvider.notifier)
+                      //           .onboadDataList
+                      //           .length -
+                      //       1,
+                      //   duration: const Duration(milliseconds: 300),
+                      //   curve: Curves.easeInOut,
+                      // );
                     },
                     child: Text(
                       'Skip',
-                      style: getMedium500Style14(color: ColorManager.white),
+                      style: getMedium500Style14(color: ref.watch(onboadingProvider).index ==
+                      ref
+                              .read(onboadingProvider.notifier)
+                              .onboadDataList
+                              .length -
+                          1
+                  ? ColorManager.blackColor: ColorManager.white),
                     ),
                   ),
                 ],

@@ -1,9 +1,19 @@
+<<<<<<< HEAD
 
+=======
+// ignore_for_file: library_private_types_in_public_api
+
+import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
+>>>>>>> main
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:table_calendar/table_calendar.dart';
 
+<<<<<<< HEAD
 import '../../../../../widgets/primary_button.dart';
+=======
+import '../../../../../../core/route/route_name.dart';
+>>>>>>> main
 
 class CalendarScreen extends StatefulWidget {
   const CalendarScreen({super.key});
@@ -177,7 +187,7 @@ class _CalendarScreenState extends State<CalendarScreen> {
 
 
             PrimaryButton(title: "Continue", onTap:(){
-
+              Navigator.pushReplacementNamed(context, RouteName.makeupBookingDetailsScreen);
             }),
 
             SizedBox(height: 20),

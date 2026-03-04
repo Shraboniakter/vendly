@@ -1,10 +1,21 @@
+import 'package:david_nlm_orderid/core/extension/num_extension.dart';
 import 'package:david_nlm_orderid/presentation/widgets/custom_back_button.dart';
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-class CompleteBookingScreen extends StatelessWidget {
+import '../../../../../core/route/route_name.dart';
+import '../../../bottom_nav/viewmodel/bottom_nav_bar_viewmodel.dart';
+
+class CompleteBookingScreen extends ConsumerStatefulWidget {
   const CompleteBookingScreen({super.key});
 
+  @override
+  ConsumerState<CompleteBookingScreen> createState() =>
+      _CompleteBookingScreenState();
+}
+
+class _CompleteBookingScreenState extends ConsumerState<CompleteBookingScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -38,7 +49,6 @@ class CompleteBookingScreen extends StatelessWidget {
               ),
             ),
 
-
             _buildCard(
               child: Column(
                 children: [
@@ -53,12 +63,21 @@ class CompleteBookingScreen extends StatelessWidget {
                       style: TextStyle(fontWeight: FontWeight.bold),
                     ),
                     subtitle: Text("Completed on 31 Dec 2025"),
-                    trailing: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(Icons.star, color: Colors.orange, size: 20),
-                        Text(" 4.6 (124)"),
-                      ],
+                    trailing: GestureDetector(
+                      onTap:(){
+                        Navigator.pushNamed(
+                          context,
+                          RouteName
+                              .allReviewsScreen,
+                        );
+                      },
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(Icons.star, color: Colors.orange, size: 20),
+                          Text(" 4.6 (124)"),
+                        ],
+                      ),
                     ),
                   ),
                   Container(
@@ -73,7 +92,6 @@ class CompleteBookingScreen extends StatelessWidget {
                 ],
               ),
             ),
-
 
             _buildCard(
               child: Column(
@@ -92,7 +110,6 @@ class CompleteBookingScreen extends StatelessWidget {
                 ],
               ),
             ),
-
 
             _buildCard(
               child: Column(
@@ -126,19 +143,33 @@ class CompleteBookingScreen extends StatelessWidget {
                         borderRadius: BorderRadius.circular(8),
                         borderSide: BorderSide.none,
                       ),
+                      enabledBorder: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(8),
+                        borderSide: BorderSide.none,
+                      ),
+                      focusedBorder: OutlineInputBorder(
+                        borderRadius: BorderRadius.circular(8),
+                        borderSide: BorderSide.none,
+                      ),
                     ),
                     maxLines: 3,
                   ),
                 ],
               ),
             ),
-            PrimaryButton(title: "Book Again", onTap: () {}),
+            PrimaryButton(
+              title: "Book Again",
+              onTap: () {
+                ref.read(customerNavBarProvider.notifier).onTabIndex(2);
+                Navigator.pushNamed(context, RouteName.customerBottomNavScreen);
+              },
+            ),
+            20.verticalSpace,
           ],
         ),
       ),
     );
   }
-
 
   Widget _buildCard({required Widget child}) {
     return Container(

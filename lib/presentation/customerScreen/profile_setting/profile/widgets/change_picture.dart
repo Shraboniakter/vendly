@@ -22,14 +22,14 @@ class _ChangePictureState extends State<ChangePicture> {
         color:ColorManager.white,
       ),
       child:Padding(
-        padding:EdgeInsets.all(20.w),
+        padding:EdgeInsets.only(top:10.w,bottom:20.w,right:20.w,left:20.w),
         child: Column(
           crossAxisAlignment:CrossAxisAlignment.center,
           children: [
             Align(
               alignment:Alignment.topRight,
                 child: IconButton(onPressed:(){Navigator.pop(context);}, icon:Icon(Icons.clear,size:20.sp,))),
-            SizedBox(height:12.h),
+          //  SizedBox(height:5.h),
             Text(
               "Change your picture",
               style: getSemiBold600Style18(color: ColorManager.black700),

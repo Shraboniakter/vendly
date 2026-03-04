@@ -54,14 +54,13 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     final selectedIndex = ref.watch(homeSelection);
 
     return Scaffold(
-      body: SingleChildScrollView(
-        padding: EdgeInsets.symmetric(vertical: 12.w),
-        scrollDirection: Axis.vertical,
-        child: SafeArea(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              ListTile(
+      body: SafeArea(
+        child: Column(
+          children: [
+            Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 3.w),
+              child: ListTile(
+                contentPadding: EdgeInsets.zero,
                 leading: Container(
                   height: 56.h,
                   width: 56.w,
@@ -77,7 +76,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 ),
                 title: Text(
                   "Hello Nazanin!",
-                  style:theme.textTheme.headlineLarge
+                  style: theme.textTheme.headlineLarge,
                 ),
                 subtitle: Row(
                   children: [
@@ -91,14 +90,15 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                       ),
                     ),
                     SizedBox(width: 4.w),
-                    Text(
-                      "New York, NY",
-                        style:theme.textTheme.titleSmall                    ),
+                    Text("New York, NY", style: theme.textTheme.titleSmall),
                   ],
                 ),
                 trailing: GestureDetector(
-                  onTap:(){
-                    Navigator.pushReplacementNamed(context, RouteName.notificationScreen);
+                  onTap: () {
+                    Navigator.pushReplacementNamed(
+                      context,
+                      RouteName.notificationScreen,
+                    );
                   },
                   child: Container(
                     decoration: BoxDecoration(
@@ -116,9 +116,12 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                   ),
                 ),
               ),
-              SizedBox(height: 12.h),
-              Padding(
-                padding: EdgeInsets.symmetric(horizontal: 20.w),
+            ),
+            SizedBox(height: 12.h),
+            Expanded(
+              child: SingleChildScrollView(
+                scrollDirection: Axis.vertical,
+                padding: EdgeInsets.all(20.w),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -247,7 +250,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     ),
                     SizedBox(height: 20.h),
                     Text(
-                      "Categories",
+                      "Our Services",
                       style: getSemiBold600Style16(
                         color: ColorManager.black700,
                       ),
@@ -446,7 +449,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                                   ),
                                   SizedBox(height: 4.h),
                                   Row(
-                                    mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                                    mainAxisAlignment:
+                                        MainAxisAlignment.spaceBetween,
                                     children: [
                                       Flexible(
                                         child: Text(
@@ -525,8 +529,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                   ],
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

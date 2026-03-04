@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
-
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
-import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
@@ -61,12 +59,7 @@ class _LuxuryBookingState extends State<LuxuryBooking> {
                 child: Row(
                   mainAxisSize:MainAxisSize.min,
                   children: [
-                    Image(
-                      image: AssetImage(ImageManager.booking),
-                      height: 24.h,
-                      width: 24.w,
-                      color: ColorManager.purpleShade,
-                    ),
+                    SvgPicture.asset(IconManager.calendar1,height:20.h,width:20.w,),
                     SizedBox(width: 8.w),
                     Text(
                       "31 Dec 2025",

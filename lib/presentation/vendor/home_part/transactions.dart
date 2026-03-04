@@ -348,7 +348,7 @@ class TransactionItem extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 20),
-      child: Container(
+      child: SizedBox(
         height: 52.h,
         child: Row(
           children: [

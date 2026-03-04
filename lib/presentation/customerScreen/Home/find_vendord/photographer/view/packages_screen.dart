@@ -149,7 +149,7 @@ class _PackagesScreenState extends State<PackagesScreen> {
                    width:double.maxFinite,
                    decoration:BoxDecoration(
                      borderRadius:BorderRadius.circular(16.r),
-                     color:theme.colorScheme.secondary
+                     color:ColorManager.gray
                    ),
                    child:Padding(
                      padding:EdgeInsets.all(16.w),

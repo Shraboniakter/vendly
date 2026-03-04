@@ -23,7 +23,8 @@ class ImageManager {
   static const String applePay = '$baseUrl/ApplePay.png';
   static const String visa = '$baseUrl/Visa.png';
   static const String mastercard = '$baseUrl/Mastercard.png';
-  static const String dark_logo = '$baseUrl/dark_logo.png';
-  static const String light_logo = '$baseUrl/light_logo.png';
+  static const String darkLogo = '$baseUrl/dark_logo.png';
+  static const String lightLogo = '$baseUrl/light_logo.png';
   static const String creditCard = '$baseUrl/creditCard.png';
+  static const String complaint1 = '$baseUrl/Complaint1.png';
 }

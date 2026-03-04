@@ -112,7 +112,7 @@ class BookingRequestScreen extends StatelessWidget {
             CustomOutlinedButton(
               text: 'Cancel Request',
               onTap: () {
-                print("Category Added!");
+          
               },
             ),
             const SizedBox(height: 20),

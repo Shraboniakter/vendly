@@ -1,3 +1,5 @@
+// ignore_for_file: file_names, library_private_types_in_public_api
+
 import 'package:david_nlm_orderid/presentation/widgets/common_input_field.dart';
 import 'package:david_nlm_orderid/presentation/widgets/field_label.dart';
 
@@ -9,6 +11,8 @@ import '../../../../../widgets/custom_outlined_button.dart';
 import '../../../../../widgets/primary_button.dart';
 
 class CreatePaymentScreen extends StatefulWidget {
+  const CreatePaymentScreen({super.key});
+
   @override
   _CreatePaymentScreenState createState() => _CreatePaymentScreenState();
 }
@@ -77,7 +81,7 @@ class _CreatePaymentScreenState extends State<CreatePaymentScreen> {
                   breakdowns.add(breakdowns.length + 1);
                 });
 
-                print("Category Added!");
+    
               },
             ),
 

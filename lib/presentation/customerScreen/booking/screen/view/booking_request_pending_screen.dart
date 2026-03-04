@@ -1,3 +1,5 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:david_nlm_orderid/presentation/widgets/custom_outlined_button.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -100,18 +102,27 @@ class BookingRequestPendingScreen extends StatelessWidget {
                     ],
                   ),
                   Spacer(),
-                  Row(
-                    children: [
-                      Icon(Icons.star, color: Colors.amber, size: 20),
-                      Text(
-                        " 4.6",
-                        style: TextStyle(fontWeight: FontWeight.bold),
-                      ),
-                      Text(
-                        " (124)",
-                        style: TextStyle(color: Colors.grey, fontSize: 12),
-                      ),
-                    ],
+                  GestureDetector(
+                    onTap:(){
+                      Navigator.pushNamed(
+                        context,
+                        RouteName
+                            .allReviewsScreen,
+                      );
+                    },
+                    child: Row(
+                      children: [
+                        Icon(Icons.star, color: Colors.amber, size: 20),
+                        Text(
+                          " 4.6",
+                          style: TextStyle(fontWeight: FontWeight.bold),
+                        ),
+                        Text(
+                          " (124)",
+                          style: TextStyle(color: Colors.grey, fontSize: 12),
+                        ),
+                      ],
+                    ),
                   ),
                 ],
               ),

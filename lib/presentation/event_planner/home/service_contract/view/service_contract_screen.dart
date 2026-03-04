@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 
+=======
+// ignore_for_file: deprecated_member_use
+
+import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
+>>>>>>> main
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -185,7 +191,7 @@ class _ServiceContractScreenState extends State<ServiceContractScreen> {
                 Expanded(child: Text(rule, style: TextStyle(fontSize: 12.sp, color: Colors.black54))),
               ],
             ),
-          )).toList(),
+          )),
         ],
       ),
     );

@@ -1,3 +1,6 @@
+
+// ignore_for_file: file_names
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
@@ -37,6 +40,7 @@ class _DjOrderInformationScreenState extends State<DjOrderInformationScreen> {
     IconManager.date,
     IconManager.clock,
   ];
+  DraggableScrollableController controller=DraggableScrollableController();
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -301,9 +305,18 @@ class _DjOrderInformationScreenState extends State<DjOrderInformationScreen> {
                 context: context,
                 isScrollControlled: true,
                 backgroundColor: Colors.transparent,
-                builder: (_) => SingleChildScrollView(
-                  child: Payment(),
-                ),
+                builder: (context) {
+                  return DraggableScrollableSheet(
+                    controller: controller,
+                    initialChildSize: 0.85,
+                    minChildSize: 0.5,
+                    maxChildSize: 0.95,
+                    expand: false,
+                    builder: (_, controller) {
+                      return Payment(scrollController: controller);
+                    },
+                  );
+                },
               );
             }),
             SizedBox(height: 24.h),

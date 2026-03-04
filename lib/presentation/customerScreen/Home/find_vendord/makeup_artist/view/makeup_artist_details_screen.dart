@@ -7,6 +7,7 @@ import '../../../../../../core/constansts/icon_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 class MakeupArtistDetailsScreen extends StatefulWidget {
@@ -150,10 +151,9 @@ class _MakeupArtistDetailsScreenState extends State<MakeupArtistDetailsScreen> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height:8.h),
-                  Text(
-                    textAlign:TextAlign.start,
-                    "Velvet Glow Parlor is a refined beauty destination where luxury meets care. We specialize in enhancing your natural beauty through personalized services, premium...  Show More",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "Velvet Glow Parlor is a refined beauty destination where luxury meets care. We specialize in enhancing your natural beauty through personalized services, premium",
+                    trimLines: 2,
                   ),
                   SizedBox(height:20.h),
                   Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),

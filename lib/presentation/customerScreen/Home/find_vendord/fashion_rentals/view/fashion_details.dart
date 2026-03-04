@@ -4,10 +4,10 @@ import 'package:flutter_svg/svg.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
-import '../../../../../../core/constansts/image_manager.dart';
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
+import '../../widgets/expandable_text.dart';
 
 
 class FashionDetails extends StatefulWidget {
@@ -149,10 +149,9 @@ class _FashionDetailsState extends State<FashionDetails> {
                     style: getSemiBold600Style16(color: ColorManager.black700),
                   ),
                   SizedBox(height:8.h),
-                  Text(
-                    textAlign:TextAlign.start,
-                    "Rent premium outfits for weddings, parties, proms, and photoshoots. Cleaned and inspected before every booking, with clear sizing and pickup options.",
-                    style: getRegular400Style14(color: ColorManager.black300),
+                  ExpandableText(
+                    text: "Rent premium outfits for weddings, parties, proms, and photoshoots. Cleaned and inspected before every booking, with clear sizing and pickup options.",
+                    trimLines: 2,
                   ),
                   SizedBox(height:20.h),
                   Container(height:1.h,width:double.maxFinite,color:ColorManager.black50,),

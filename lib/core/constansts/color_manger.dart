@@ -74,6 +74,8 @@ class ColorManager {
   static const Color greyDarkText = Color(0xffD1D1D6);
 
   static const Color grey300 = Color(0xFF707076);
+  static const Color green700 = Color(0xFF116557);
+  static const Color green100 = Color(0xFFD3F4EF);
 
   static const LinearGradient primaryGradient = LinearGradient(
     colors: [

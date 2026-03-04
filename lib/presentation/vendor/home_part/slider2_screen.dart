@@ -1,4 +1,10 @@
+<<<<<<< HEAD:lib/presentation/vendor/home_part/slider2Screen.dart
 
+=======
+// ignore_for_file: deprecated_member_use
+
+import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
+>>>>>>> main:lib/presentation/vendor/home_part/slider2_screen.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

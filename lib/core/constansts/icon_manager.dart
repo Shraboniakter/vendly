@@ -65,9 +65,10 @@ class IconManager {
   static String block = '$baseUrl/bookmark-block-02.svg';
   static String alert = '$baseUrl/alert-01.svg';
   static String guest = '$baseUrl/guests.svg';
-  static String profile_icon = '$baseUrl/profile_icon.png';
+  static String profileIcon = '$baseUrl/profile_icon.png';
   static String camera = '$baseUrl/camera.png';
   static String delete = '$baseUrl/delete.png';
+  static String power = '$baseUrl/Power.svg';
   //profile
   static String file = '$baseUrl/file.png';
   static String creditCard = '$baseUrl/creditCard.png';
@@ -82,4 +83,6 @@ class IconManager {
   static String security = '$baseUrl/security.svg';
   static String logout = '$baseUrl/logout.svg';
   static String honourStar = '$baseUrl/honourStar.svg';
+  static String calendar1 = '$baseUrl/calendar.svg';
+  static String add = '$baseUrl/add.svg';
 }

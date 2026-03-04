@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../widgets/businessCard.dart';
+import '../../widgets/business_card.dart';
 
 class Business extends StatelessWidget {
   const Business({super.key});
