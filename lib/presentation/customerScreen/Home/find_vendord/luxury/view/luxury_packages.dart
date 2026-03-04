@@ -1,20 +1,14 @@
-
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import '../../../../../../core/constansts/color_manger.dart';
 import '../../../../../../core/constansts/icon_manager.dart';
-<<<<<<< HEAD
 
-=======
->>>>>>> main
 import '../../../../../../core/resource/style_manager.dart';
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/custom_back_button.dart';
 import '../../../../../widgets/primary_button.dart';
-
-
 
 class LuxuryPackages extends StatefulWidget {
   const LuxuryPackages({super.key});
@@ -37,23 +31,21 @@ class _LuxuryPackagesState extends State<LuxuryPackages> {
     _pageController.dispose();
     super.dispose();
   }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar:AppBar(
-        centerTitle:true,
+      appBar: AppBar(
+        centerTitle: true,
         leading: SizedBox(
           height: 54.h,
           width: 54.w,
           child: CustomBackButton(context),
         ),
-        title: Text(
-          textAlign:TextAlign.start,
-          "Details",
-        ),
+        title: Text(textAlign: TextAlign.start, "Details"),
       ),
-      body:SingleChildScrollView(
-        scrollDirection:Axis.vertical,
+      body: SingleChildScrollView(
+        scrollDirection: Axis.vertical,
         child: Column(
           children: [
             SizedBox(
@@ -69,7 +61,8 @@ class _LuxuryPackagesState extends State<LuxuryPackages> {
                         decoration: BoxDecoration(
                           image: DecorationImage(
                             image: NetworkImage(
-                                "https://i.pravatar.cc/150?u=a042581f4e29026704d"),
+                              "https://i.pravatar.cc/150?u=a042581f4e29026704d",
+                            ),
                             fit: BoxFit.fill,
                           ),
                         ),
@@ -94,18 +87,20 @@ class _LuxuryPackagesState extends State<LuxuryPackages> {
               ),
             ),
             Padding(
-              padding:EdgeInsets.all(20.w),
+              padding: EdgeInsets.all(20.w),
               child: Column(
-                crossAxisAlignment:CrossAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Row(
-                    mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Row(
                         children: [
                           Text(
                             "Lamborghini Huracán",
-                            style: getSemiBold600Style18(color: ColorManager.black700),
+                            style: getSemiBold600Style18(
+                              color: ColorManager.black700,
+                            ),
                           ),
                         ],
                       ),
@@ -114,106 +109,129 @@ class _LuxuryPackagesState extends State<LuxuryPackages> {
                           children: [
                             SvgPicture.asset(
                               IconManager.star,
-                              height:16,
-                              width:16,
-                            ),                            // SizedBox(width:4.w),
+                              height: 16,
+                              width: 16,
+                            ), // SizedBox(width:4.w),
                             Text(
                               "4.6",
-                              style: getSemiBold600Style12(color: ColorManager.black700),
+                              style: getSemiBold600Style12(
+                                color: ColorManager.black700,
+                              ),
                             ),
                             GestureDetector(
-                              onTap:(){
-                                Navigator.pushNamed(context, RouteName.allReviewsScreen);
+                              onTap: () {
+                                Navigator.pushNamed(
+                                  context,
+                                  RouteName.allReviewsScreen,
+                                );
                               },
                               child: Text(
                                 "(124 Reviews)",
-                                style: getRegular400Style12(color: ColorManager.black300),
+                                style: getRegular400Style12(
+                                  color: ColorManager.black300,
+                                ),
                               ),
-                            )
+                            ),
                           ],
                         ),
                       ),
                     ],
                   ),
-                  SizedBox(height:8.h),
+                  SizedBox(height: 8.h),
                   Text(
                     "\$50",
-                    style: getSemiBold600Style18(color: ColorManager.purpleShade),),
-                  SizedBox(height:20.h),
-                  Container(
-                    width:double.maxFinite,
-                    decoration:BoxDecoration(
-                        borderRadius:BorderRadius.circular(16.r),
-                        color:ColorManager.gray
+                    style: getSemiBold600Style18(
+                      color: ColorManager.purpleShade,
                     ),
-                    child:Padding(
-                      padding:EdgeInsets.all(16.w),
+                  ),
+                  SizedBox(height: 20.h),
+                  Container(
+                    width: double.maxFinite,
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(16.r),
+                      color: ColorManager.gray,
+                    ),
+                    child: Padding(
+                      padding: EdgeInsets.all(16.w),
                       child: Column(
-                        crossAxisAlignment:CrossAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
                             "Description",
-                            style: getSemiBold600Style16(color: ColorManager.black700),
+                            style: getSemiBold600Style16(
+                              color: ColorManager.black700,
+                            ),
                           ),
-                          SizedBox(height:8.h),
+                          SizedBox(height: 8.h),
                           Text(
-                            textAlign:TextAlign.start,
+                            textAlign: TextAlign.start,
                             "Premium luxury rentals for weddings, corporate events, photoshoots, and special nights. Clean vehicles, professional drivers, and clear pricing—no surprises.",
-                            style: getRegular400Style14(color: ColorManager.black300),
+                            style: getRegular400Style14(
+                              color: ColorManager.black300,
+                            ),
                           ),
                         ],
                       ),
                     ),
                   ),
-                  SizedBox(height:20.h),
+                  SizedBox(height: 20.h),
                   Container(
-                    width:double.maxFinite,
-                    decoration:BoxDecoration(
-                        borderRadius:BorderRadius.circular(16.r),
-                        color:ColorManager.gray
+                    width: double.maxFinite,
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(16.r),
+                      color: ColorManager.gray,
                     ),
-                    child:Padding(
-                      padding:EdgeInsets.all(16.w),
+                    child: Padding(
+                      padding: EdgeInsets.all(16.w),
                       child: Column(
-                        crossAxisAlignment:CrossAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Row(
-                            mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
                               Text(
                                 "Cancellation Policy:",
-                                style: getMedium500Style14(color: ColorManager.black400),
+                                style: getMedium500Style14(
+                                  color: ColorManager.black400,
+                                ),
                               ),
                               Row(
                                 children: [
                                   Text(
                                     "Moderate",
-                                    style: getSemiBold600Style16(color: ColorManager.black700),
+                                    style: getSemiBold600Style16(
+                                      color: ColorManager.black700,
+                                    ),
                                   ),
-                                  SizedBox(width:6.w),
+                                  SizedBox(width: 6.w),
                                   SvgPicture.asset(
                                     IconManager.information,
-                                    height:16,
-                                    width:16,
+                                    height: 16,
+                                    width: 16,
                                     colorFilter: ColorFilter.mode(
                                       ColorManager.purpleShade,
                                       BlendMode.srcIn,
                                     ),
-                                  ),                                ],
+                                  ),
+                                ],
                               ),
                             ],
                           ),
-                          SizedBox(height:8.h),
+                          SizedBox(height: 8.h),
                           Row(
-                            mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
                               Text(
                                 "Min Service Duration:",
-                                style: getMedium500Style14(color: ColorManager.black400),
+                                style: getMedium500Style14(
+                                  color: ColorManager.black400,
+                                ),
                               ),
                               Text(
                                 "4 hour",
-                                style: getSemiBold600Style14(color: ColorManager.black300),
+                                style: getSemiBold600Style14(
+                                  color: ColorManager.black300,
+                                ),
                               ),
                             ],
                           ),
@@ -221,31 +239,34 @@ class _LuxuryPackagesState extends State<LuxuryPackages> {
                       ),
                     ),
                   ),
-                  SizedBox(height:20.h),
+                  SizedBox(height: 20.h),
                   Align(
-                    alignment:Alignment.centerRight,
+                    alignment: Alignment.centerRight,
                     child: Container(
-                      decoration:BoxDecoration(
-                          borderRadius:BorderRadius.circular(100.r),
-                          border:Border.all(width:0.5.w,color:ColorManager.normal200),
-                          color:ColorManager.white
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(100.r),
+                        border: Border.all(
+                          width: 0.5.w,
+                          color: ColorManager.normal200,
+                        ),
+                        color: ColorManager.white,
                       ),
-                      child:Padding(
-                        padding:EdgeInsets.all(10.w),
+                      child: Padding(
+                        padding: EdgeInsets.all(10.w),
                         child: Row(
-                          mainAxisSize:MainAxisSize.min,
+                          mainAxisSize: MainAxisSize.min,
                           children: [
                             Container(
-                              decoration:BoxDecoration(
-                                  shape:BoxShape.circle,
-                                  color:ColorManager.purpleShade
+                              decoration: BoxDecoration(
+                                shape: BoxShape.circle,
+                                color: ColorManager.purpleShade,
                               ),
                               child: Padding(
-                                padding:EdgeInsets.all(8.w),
+                                padding: EdgeInsets.all(8.w),
                                 child: SvgPicture.asset(
                                   IconManager.question,
-                                  height:20,
-                                  width:20,
+                                  height: 20,
+                                  width: 20,
                                   colorFilter: ColorFilter.mode(
                                     ColorManager.white,
                                     BlendMode.srcIn,
@@ -253,27 +274,30 @@ class _LuxuryPackagesState extends State<LuxuryPackages> {
                                 ),
                               ),
                             ),
-                            SizedBox(width:8.w),
+                            SizedBox(width: 8.w),
                             Text(
                               "Do you have any\nquestion?",
-                              style: getSemiBold600Style12(color: ColorManager.black400),
+                              style: getSemiBold600Style12(
+                                color: ColorManager.black400,
+                              ),
                             ),
                           ],
                         ),
                       ),
                     ),
                   ),
-                  SizedBox(height:23.h),
+                  SizedBox(height: 23.h),
                   PrimaryButton(
-                      padding:EdgeInsets.symmetric(vertical:16.w),
-                      title:"Book Service", onTap:(){
-                    Navigator.pushNamed(context, RouteName.luxuryBooking);
-                  }),
-                  SizedBox(height:20.h),
-
+                    padding: EdgeInsets.symmetric(vertical: 16.w),
+                    title: "Book Service",
+                    onTap: () {
+                      Navigator.pushNamed(context, RouteName.luxuryBooking);
+                    },
+                  ),
+                  SizedBox(height: 20.h),
                 ],
               ),
-            )
+            ),
           ],
         ),
       ),

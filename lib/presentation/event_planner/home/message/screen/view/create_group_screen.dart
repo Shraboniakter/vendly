@@ -1,15 +1,9 @@
-<<<<<<< HEAD
-
-=======
-// ignore_for_file: deprecated_member_use
-
 import 'package:david_nlm_orderid/presentation/widgets/primary_button.dart';
->>>>>>> main
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../../../../../../core/route/route_name.dart';
-import '../../../../../widgets/primary_button.dart';
 
 class CreateGroupScreen extends StatefulWidget {
   const CreateGroupScreen({super.key});
@@ -124,11 +118,8 @@ class _CreateGroupScreenState extends State<CreateGroupScreen> {
                   SizedBox(height: 15.h),
 
                   InkWell(
-                    onTap: (){
-                      Navigator.pushNamed(
-                        context,
-                        RouteName.groupScreen
-                      );
+                    onTap: () {
+                      Navigator.pushNamed(context, RouteName.groupScreen);
                     },
                     child: _vendorListItem(
                       "Wedding Event",
@@ -136,8 +127,16 @@ class _CreateGroupScreenState extends State<CreateGroupScreen> {
                       true,
                     ),
                   ),
-                  _vendorListItem("Corporate Event", "It’s annual conference", true),
-                  _vendorListItem("Birthday Party", "Rayan’s 5th birthday party", true),
+                  _vendorListItem(
+                    "Corporate Event",
+                    "It’s annual conference",
+                    true,
+                  ),
+                  _vendorListItem(
+                    "Birthday Party",
+                    "Rayan’s 5th birthday party",
+                    true,
+                  ),
                   _vendorListItem(
                     "Cultural Event",
                     "Hey, It’s winter music night",

@@ -1,18 +1,12 @@
 import 'package:flutter/material.dart';
-<<<<<<< HEAD
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-=======
+
+
 import 'package:intl/intl.dart';
 import 'package:table_calendar/table_calendar.dart';
->>>>>>> main
+
 import '../../../../../../core/route/route_name.dart';
 import '../../../../../widgets/primary_button.dart';
-<<<<<<< HEAD
 
-
-
-=======
->>>>>>> main
 class EventCalendarScreen extends StatefulWidget {
   const EventCalendarScreen({super.key});
 
@@ -21,16 +15,18 @@ class EventCalendarScreen extends StatefulWidget {
 }
 
 class _EventCalendarScreenState extends State<EventCalendarScreen> {
-
   DateTime _focusedDay = DateTime(2026, 1, 1);
   DateTime? _selectedDay = DateTime(2026, 1, 3);
   String _selectedTime = "10:30 AM";
 
   final List<String> timeSlots = [
-    "09:00 AM", "10:30 AM", "11:00 AM",
-    "12:30 PM", "02:00 PM", "03:00 PM"
+    "09:00 AM",
+    "10:30 AM",
+    "11:00 AM",
+    "12:30 PM",
+    "02:00 PM",
+    "03:00 PM",
   ];
-
 
   final List<String> bookedSlots = ["11:00 AM", "03:00 PM"];
 
@@ -67,7 +63,6 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-
             Container(
               padding: EdgeInsets.symmetric(vertical: 12, horizontal: 16),
               decoration: BoxDecoration(
@@ -78,8 +73,10 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
                 children: [
                   Icon(Icons.info_outline, color: Color(0xFF7B61FF), size: 18),
                   SizedBox(width: 8),
-                  Text("Vendor is available Sat-Sun only",
-                      style: TextStyle(color: Colors.black54, fontSize: 13)),
+                  Text(
+                    "Vendor is available Sat-Sun only",
+                    style: TextStyle(color: Colors.black54, fontSize: 13),
+                  ),
                 ],
               ),
             ),
@@ -98,16 +95,24 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
               headerStyle: HeaderStyle(
                 formatButtonVisible: false,
                 titleCentered: true,
-                titleTextStyle: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
+                titleTextStyle: TextStyle(
+                  fontSize: 17,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
               calendarStyle: CalendarStyle(
-                selectedDecoration: BoxDecoration(color: Color(0xFF7B61FF), shape: BoxShape.circle),
-                todayDecoration: BoxDecoration(color: Color(0xFF7B61FF).withValues(alpha: 0.2), shape: BoxShape.circle),
+                selectedDecoration: BoxDecoration(
+                  color: Color(0xFF7B61FF),
+                  shape: BoxShape.circle,
+                ),
+                todayDecoration: BoxDecoration(
+                  color: Color(0xFF7B61FF).withValues(alpha: 0.2),
+                  shape: BoxShape.circle,
+                ),
                 defaultTextStyle: TextStyle(color: Colors.black),
                 weekendTextStyle: TextStyle(color: Colors.redAccent),
               ),
             ),
-
 
             Row(
               children: [
@@ -118,9 +123,11 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
             ),
 
             SizedBox(height: 25),
-            Text("Time", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+            Text(
+              "Time",
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            ),
             SizedBox(height: 15),
-
 
             GridView.builder(
               shrinkWrap: true,
@@ -138,17 +145,23 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
                 bool isBooked = bookedSlots.contains(time);
 
                 return GestureDetector(
-                  onTap: isBooked ? null : () => setState(() => _selectedTime = time),
+                  onTap: isBooked
+                      ? null
+                      : () => setState(() => _selectedTime = time),
                   child: Container(
                     alignment: Alignment.center,
                     decoration: BoxDecoration(
-                      color: isSelected ? Color(0xFF7B61FF) : (isBooked ? Color(0xFFFFEBEE) : Color(0xFFF1EFFF)),
+                      color: isSelected
+                          ? Color(0xFF7B61FF)
+                          : (isBooked ? Color(0xFFFFEBEE) : Color(0xFFF1EFFF)),
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Text(
                       time.split(' ')[0],
                       style: TextStyle(
-                        color: isSelected ? Colors.white : (isBooked ? Colors.red[200] : Color(0xFF7B61FF)),
+                        color: isSelected
+                            ? Colors.white
+                            : (isBooked ? Colors.red[200] : Color(0xFF7B61FF)),
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -169,12 +182,19 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
                 child: Row(
                   children: [
                     Expanded(
-                      child: _buildInfoItem(Icons.calendar_today_outlined, "Date",
-                          DateFormat('dd MMM yyyy').format(_selectedDay!)),
+                      child: _buildInfoItem(
+                        Icons.calendar_today_outlined,
+                        "Date",
+                        DateFormat('dd MMM yyyy').format(_selectedDay!),
+                      ),
                     ),
                     VerticalDivider(color: Colors.grey.shade300, thickness: 1),
                     Expanded(
-                      child: _buildInfoItem(Icons.access_time, "Time", _selectedTime),
+                      child: _buildInfoItem(
+                        Icons.access_time,
+                        "Time",
+                        _selectedTime,
+                      ),
                     ),
                   ],
                 ),
@@ -183,10 +203,15 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
 
             SizedBox(height: 20),
 
-
-            PrimaryButton(title: "Continue", onTap:(){
-              Navigator.pushReplacementNamed(context, RouteName.eventPlannerBookingScreen);
-            }),
+            PrimaryButton(
+              title: "Continue",
+              onTap: () {
+                Navigator.pushReplacementNamed(
+                  context,
+                  RouteName.eventPlannerBookingScreen,
+                );
+              },
+            ),
 
             SizedBox(height: 20),
           ],
@@ -198,7 +223,11 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
   Widget _buildLegend(Color color, String label) {
     return Row(
       children: [
-        Container(width: 8, height: 8, decoration: BoxDecoration(color: color, shape: BoxShape.circle)),
+        Container(
+          width: 8,
+          height: 8,
+          decoration: BoxDecoration(color: color, shape: BoxShape.circle),
+        ),
         SizedBox(width: 6),
         Text(label, style: TextStyle(fontSize: 12, color: Colors.black54)),
       ],
@@ -219,7 +248,10 @@ class _EventCalendarScreenState extends State<EventCalendarScreen> {
         SizedBox(height: 4),
         Padding(
           padding: EdgeInsets.only(left: 20),
-          child: Text(value, style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15)),
+          child: Text(
+            value,
+            style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
+          ),
         ),
       ],
     );
